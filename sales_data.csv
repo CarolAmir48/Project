@@ -1,0 +1,1541 @@
+order_id,order_date,customer_name,email,country,category,product,quantity,unit_price,discount_pct,payment_method,shipping_days,rating
+2094,"Feb 03, 2025",Ahmed Johnson,ahmed.johnson@yahoo.com,uae,Sports,Yoga Mat,1,19.79,15,credit card,5,
+2286,08/02/2025,Carlos Rossi,carlos.rossi@gmail.com,IN,Sport,Football,2,22.36,0,Credit Card,6,5
+2290,"Jan 31, 2025",Wei Hassan,wei.hassan@yahoo.com,uae,Home,Coffee Maker,1,69.05,5,PayPal,7,3
+1441,"May 16, 2026",Maria Hassan,maria.hassan@outlook.com,Germany,Home ,Bedding Set,2,$89.60,25,Debit Card,4,
+1351,08-10-2025,Wei Smith,wei.smith@yahoo.com,DE,Clothing,Sneakers,5,72.27,20,Debit Card,11,3
+1626,"Apr 22, 2025",Hans Chen,hans.chen@outlook.com,india,Home,Desk Lamp,1,25.1,0,credit card,7,5
+1131,2025-11-03,Fatima Ibrahim,fatima.ibrahim@gmail.com,IN,Clothing,T-Shirt,2,22.13,0,Paypal,12,5
+2490,2025-10-13,Maria Ibrahim,maria.ibrahim@gmail.com,UAE,HOME,Desk Lamp,1,32.11,10,Paypal,5,5
+1120,14/05/2025,Fatima Lopez,fatima.lopez@outlook.com,Egypt,Electronics,Smartwatch,2,181.65,0,Cash on Delivery,2,5
+2224,"Nov 29, 2025",Ahmed Muller,ahmed.mulleryahoo.com,India,Sports,Football,1,21.58,5,cash on delivery,4,5
+1861,2025-07-24,Fatima Lopez,fatima.lopez@yahoo.com,Germany,Sports,Tent,,133.61,15,Debit Card,4,4
+1428,24/07/2026,Yusuf Hassan,yusuf.hassan@gmail.com,UK,Sport,Dumbbells,3,38.13,,Debit Card,8,2
+2195,07/03/2025,Wei Chen,wei.chen@outlook.com,uk,Home ,Coffee Maker,2,,15,cash on delivery,4,5
+1558,"Apr 07, 2025",Fatima Patel,,Great Britain,Clothing,Sneakers,3,62.16,0,Paypal,10,4
+1520,"Oct 07, 2025",Ahmed Chen,ahmed.chen@yahoo.com,germany,Electronics,Webcam,3,39.0,0,Paypal,6,3
+1119,2025-11-08,Carlos Rossi,carlos.rossi@gmail.com,Great Britain,electronics,Tablet,6,305.3,0,credit card,11,5
+1939,2026-04-13,Sara Mohamed,sara.mohamed@outlook.com,US,Sports,Yoga Mat,2,22.28,0,Cash on Delivery,2,4
+2288,19/12/2025,yusuf hassan,yusuf.hassanyahoo.com,india,Home ,Coffee Maker,1,74.91,0,Debit Card,6,5
+1205,2026-02-01,Carlos Garcia,carlos.garcia@yahoo.com,usa,Home,Desk Lamp,5,31.53,25,credit card,8,4
+1511,03-07-2025,Omar Patel,omar.patel@yahoo.com,uae,Sports,Tent,5,135.8,20,Paypal,3,4
+2109,"Oct 03, 2025",Yusuf Smith,,EG,CLOTHING,Sneakers,2,78.57,10,credit card,3,5
+1932,"May 09, 2025",Aisha Singh,aisha.singh@gmail.com,egypt,Sports,Football,3,30.94,20,Credit Card,6,3
+1944,29/04/2026,Noah Chen,noah.chen@gmail.com,germany,Home,Bedding Set,1,86.01,25,cash on delivery,7,4
+2473,2026-07-27,raj lopez,raj.lopez@gmail.com,DE,Sport,Yoga Mat,4,21.7,20,Credit Card,8,4
+2335,12-15-2025,HANS SINGH,,USA,Electronics,Webcam,3,,0,PayPal,4,
+1104,15/04/2025,Aisha Rossi,aisha.rossi@yahoo.com,Eygpt,Electronics,Smartwatch,3,140.09,15,credit card,8,4
+2164,"Nov 24, 2025",Emily Khan,emily.khan@outlook.com,egypt,Electronics,Webcam,2,43.22,5,Credit Card,1,5
+1413,"Mar 31, 2026",sara ibrahim,sara.ibrahim@yahoo.com,US,Sports,Yoga Mat,2,22.5,0,PayPal,2,5
+1414,"Oct 09, 2025",Fatima Patel,fatima.patel@yahoo.com,EG,Sports,Yoga Mat,1,23.67,10,credit card,1,5
+1269,05-29-2025,Hans Patel,hans.patelyahoo.com,India,Electronics,Smartwatch,1,142.68,15,cash on delivery,9,5
+1266,02-27-2026,aisha singh,aisha.singh@outlook.com,egypt,Clothing,T-Shirt,4,17.07,25,Paypal,4,
+2236,06-12-2026,john singh,john.singh@yahoo.com,egypt,Home,Blender,2,57.36,0,credit card,2,5
+2455,"May 09, 2026",Carlos Ali,carlos.ali@gmail.com,UAE,Home,Blender,4,55.3,0,Paypal,3,4
+1157,"Aug 12, 2025",Raj Rossi,raj.rossioutlook.com,Germany,Clothng,T-Shirt,1,20.21,0,credit card,4,4
+1012,09-08-2025,Aisha Smith,aisha.smith@outlook.com,uae,Electronics,Tablet,1,391.26,0,PayPal,3,5
+1363,05-14-2025,Noah Patel,noah.patel@outlook.com,United Kingdom,Home,Blender,1,59.61,0,Debit Card,2,5
+1895,03-16-2026,Ahmed Mohamed,ahmed.mohamedgmail.com,Egypt,Clothing,T-Shirt,1,21.1,0,credit card,2,3
+2118,2025-09-13,Emily Smith,emily.smith@gmail.com,usa,Home,Desk Lamp,1,24.28,0,Cash on Delivery,5,5
+2375,01-27-2025,Emily Hassan,emily.hassan@outlook.com,USA,home,Desk Lamp,1,29.13,5,Debit Card,4,5
+1283,04-06-2026,Liam Ibrahim,,india,Electronics,Webcam,1,47.87,0,Paypal,1,5
+2334,11-06-2025,Liam Garcia,liam.garciagmail.com,egypt,Home,Bedding Set,2,93.38,0,Credit Card,2,3
+2113,14/11/2025,Aisha Brown,aisha.brown@gmail.com,US,Electronics,Smartwatch,1,169.09,25,Paypal,6,3
+2142,10-06-2025,Priya Ali,priya.ali@outlook.com,Egypt,Sports,Tent,1,102.19,25,Debit Card,11,5
+1582,09/09/2025,Ahmed Chen,ahmed.chen@yahoo.com,United Arab Emirates,electronics,Tablet,1,374.61,0,Cash on Delivery,5,5
+1620,26/10/2025,  Carlos Ibrahim ,carlos.ibrahim@yahoo.com,india,Electronics,Webcam,4,51.36,0,Paypal,2,
+1782,04-10-2025,Mona Johnson,mona.johnson@outlook.com,Great Britain,Sports,Yoga Mat,2,23.12,0,Credit Card,6,4
+1417,"Jan 29, 2026",Omar Hassan,omar.hassangmail.com,germany,Electronics,Smartwatch,3,146.77,20,cash on delivery,2,4
+1055,06/02/2026,Karim Patel,karim.patel@yahoo.com,United Kingdom,electronics,Webcam,1,47.4,10,cash on delivery,3,3
+1171,"Aug 08, 2025",Liam Muller,,DE,ELECTRONICS,Headphones,2,70.76,20,Credit Card,2,3
+1102,07-07-2025,John Brown,john.brown@outlook.com,usa,Clothing,Jeans,1,47.06,15,Cash on Delivery,8,4
+1778,"Feb 26, 2026",MONA GARCIA,mona.garcia@yahoo.com,Egypt,Sports,Football,2,28.11,15,credit card,6,5
+1022,2025-01-28,Yusuf Smith,yusuf.smith@gmail.com,usa,home,Bedding Set,1,$92.36,20,credit card,3,2
+1027,15/09/2025,layla patel,layla.patel@gmail.com,UAE,Clothing,Jeans,1,51.54,10,credit card,13,5
+1535,30/03/2026,PRIYA HASSAN,priya.hassan@gmail.com,India,Electronics,Headphones,4,55.52,5,Paypal,2,4
+1490,19/11/2025,Carlos Johnson,carlos.johnson@yahoo.com,US,Electronics,Smartwatch,5,180.16,0,cash on delivery,8,4
+2383,2025-05-23,Maria Singh,maria.singh@outlook.com,Great Britain,Electronics,Smartwatch,,149.35,0,cash on delivery,13,3
+2369,"Feb 01, 2025",Mona Smith,mona.smith@gmail.com,Eygpt,Home,Blender,1,49.49,0,Debit Card,3,4
+1016,"Apr 22, 2025",Noah Patel,noah.patel@yahoo.com,DE,Clothing,Jacket,2,82.44,5,Cash on Delivery,4,2
+1209,10/08/2026,Sophie Patel,sophie.patel@gmail.com,Great Britain,Electronics,Webcam,1,53.43,25,Credit Card,2,5
+2330,"Nov 30, 2025",Hans Patel,hans.patel@outlook.com,egypt,Home,Blender,1,,15,PayPal,3,5
+2308,05-20-2025,Fatima Brown,fatima.brown@gmail.com,United States,sports,Football,1,21.78,0,PayPal,3,4
+1644,06-29-2026,Priya Hassan,priya.hassan@gmail.com,UK,Home,Desk Lamp,4,31.23,20,PayPal,4,4
+1873,2026-06-25,Layla Chen,layla.chen@yahoo.com,uae,Clothing,T-Shirt,1,$17.67,25,Debit Card,7,
+1543,2026-03-08,Noah Khan,noah.khan@gmail.com,usa,Home,Desk Lamp,2,34.29,5,Paypal,6,4
+1108,01-05-2026,Omar Lopez,omar.lopez@outlook.com,United Kingdom,Sports,Yoga Mat,-1,24.89,25,Cash on Delivery,2,4
+1339,16/02/2026,ahmed mohamed,ahmed.mohamed@outlook.com,US,Sports,Tent,,126.72,0,Cash on Delivery,13,5
+1235,05-21-2025,CARLOS MULLER,carlos.muller@gmail.com,usa,clothing,Jacket,2,101.78,,Debit Card,2,5
+1590,"Oct 08, 2025",Priya Mohamed,priya.mohamed@outlook.com,UAE,Sports,Football,3,26.64,0,PayPal,3,1
+1375,2025-05-25,MARIA ALI,maria.ali@yahoo.com,UAE,Home ,Coffee Maker,,65.95,0,Paypal,-1,3
+2219,25/01/2025,Aisha Brown,aisha.brown@gmail.com,usa,clothing,Sneakers,4,$84.08,5,Debit Card,2,3
+1934,"Apr 07, 2025",SOPHIE MOHAMED,sophie.mohamed@gmail.com,Germany,Home,Bedding Set,1,68.86,5,Debit Card,7,4
+1707,2026-05-09,Sara Muller,sara.muller@outlook.com,Egypt,Electonics,Tablet,2,396.76,25,cash on delivery,9,2
+1320,02/02/2025,John Lopez,john.lopez@outlook.com,germany,Clothing,Sneakers,1,61.28,,credit card,2,4
+1079,08/04/2025,John Khan,john.khangmail.com,germany,Home,Bedding Set,2,,10,Credit Card,6,5
+1734,29/09/2025,Maria Muller,maria.muller@yahoo.com,uk,CLOTHING,T-Shirt,,18.56,25,cash on delivery,3,5
+1254,2026-06-23,Yusuf Khan,yusuf.khan@gmail.com,germany,HOME,Bedding Set,2,72.45,15,Cash on Delivery,3,4
+1176,2026-07-09,Hans Lopez,hans.lopez@yahoo.com,india,sports,Dumbbells,5,49.75,10,Cash on Delivery,4,
+1589,2025-06-01,John Johnson,john.johnson@yahoo.com,UAE,sports,Yoga Mat,2,$25.48,15,Debit Card,7,4
+1625,2026-03-13,Sara Johnson,sara.johnson@gmail.com,germany,Electronics,Headphones,3,,0,Debit Card,3,5
+2475,"Jul 13, 2025",Aisha Mohamed,aisha.mohamed@yahoo.com,EG,Home,Blender,3,56.71,15,cash on delivery,4,4
+1820,12-02-2025,Mona Hassan,,DE,CLOTHING,Jeans,2,39.25,0,Debit Card,2,2
+1254,2026-06-23,Yusuf Khan,yusuf.khan@gmail.com,germany,HOME,Bedding Set,2,72.45,15,Cash on Delivery,3,4
+1896,25/04/2025,FATIMA HASSAN,,germany,Sports,Football,1,27.87,10,Credit Card,13,4
+1045,06-18-2026,Sophie Singh,sophie.singh@gmail.com,DE,Electronics,Webcam,2,51.07,0,Cash on Delivery,3,3
+2024,02-09-2026,Liam Chen,liam.chen@outlook.com,egypt,Sports,Tent,4,137.25,20,Credit Card,7,5
+2343,"Jan 20, 2025",John Garcia,john.garcia@gmail.com,uk,Electronics,Webcam,3,51.66,5,Paypal,5,4
+1733,2026-06-05,Liam Smith,liam.smith@outlook.com,Great Britain,Sport,Football,1,29.69,5,Credit Card,1,5
+1214,10/05/2026,Carlos Lopez,carlos.lopez@outlook.com,United Kingdom,Electronics,Smartwatch,1,$139.81,20,Paypal,6,4
+2121,2025-08-02,Emily Johnson,emily.johnson@gmail.com,germany,Electronics,Tablet,4,$296.43,0,Credit Card,2,3
+1008,"May 16, 2025",Maria Muller,maria.muller@yahoo.com,germany,Sport,Tent,3,124.42,0,Credit Card,2,5
+1004,"Aug 06, 2025",Fatima Ibrahim,fatima.ibrahim@yahoo.com,uae,Home,Coffee Maker,1,78.59,5,Debit Card,14,3
+2098,05-13-2025,Fatima Hassan,fatima.hassan@yahoo.com,uae,Home,Blender,1,52.01,,Paypal,2,4
+2465,04-19-2025,MARIA CHEN,,Germany,Electonics,Smartwatch,4,129.24,5,Cash on Delivery,10,5
+1969,03/01/2026,Mona Smith,mona.smith@yahoo.com,Eygpt,Clothing,Jeans,,53.0,5,Credit Card,2,3
+1170,"Jul 03, 2026",Mona Lopez,mona.lopez@outlook.com,IN,SPORTS,Dumbbells,2,39.92,10,Credit Card,13,4
+1497,"Feb 20, 2026",Carlos Khan,carlos.khan@outlook.com,uae,Home,Bedding Set,1,99.89,15,Debit Card,7,4
+1959,2025-08-16,Fatima Brown,fatima.brown@yahoo.com,uae,Sports,Yoga Mat,1,26.42,20,Debit Card,4,4
+1632,"Oct 01, 2025",  Raj Smith ,raj.smith@yahoo.com,Egypt,Clothing,Sneakers,1,80.57,20,Debit Card,5,5
+2159,2026-06-10,Karim Garcia,karim.garcia@yahoo.com,United States,Electonics,Headphones,500,$56.04,25,Paypal,2,3
+2161,10-13-2025,Omar Hassan,omar.hassan@yahoo.com,Egypt,Home,Bedding Set,1,,0,Credit Card,-1,5
+2313,08/12/2025,Hans Hassan,hans.hassan@yahoo.com,EG,Clothing,Jacket,2,$115.09,5,cash on delivery,1,5
+1064,"Jun 07, 2025",Noah Lopez,noah.lopez@gmail.com,germany,Home,Blender,1,67.88,0,Credit Card,4,4
+1117,"Jan 02, 2025",  Aisha Ali ,aisha.ali@gmail.com,US,Electronics,Headphones,4,73.11,20,credit card,6,4
+1208,2026-03-29,KARIM MOHAMED,karim.mohamed@outlook.com,USA,Clothing,Jeans,1,39.24,0,Paypal,8,5
+2430,03/11/2025,  Aisha Chen ,,India,Electronics,Webcam,2,43.17,0,Debit Card,9,5
+1352,"Jun 17, 2025",John Lopez,john.lopez@yahoo.com,USA,HOME,Desk Lamp,3,29.75,,Cash on Delivery,2,4
+1073,16/08/2026,Sara Mohamed,sara.mohamed@outlook.com,Germany,Clothing,T-Shirt,3,19.42,5,credit card,1,4
+2393,"Dec 21, 2025",Priya Johnson,priya.johnson@yahoo.com,usa,electronics,Smartwatch,6,147.19,20,Cash on Delivery,10,4
+1402,"Jan 17, 2025",EMILY GARCIA,emily.garcia@outlook.com,Egypt,Home,Coffee Maker,1,60.76,20,Debit Card,4,2
+1407,06-29-2025,Noah Ibrahim,noah.ibrahim@outlook.com,United Kingdom,Electronics,Tablet,-1,378.77,25,PayPal,5,5
+1346,02-25-2025,sophie singh,sophie.singh@gmail.com,United States,Clothing,Jeans,1,51.49,0,Credit Card,6,5
+2272,19/01/2025,Fatima Chen,,germany,Clothng,Jeans,2,53.64,0,Debit Card,2,5
+2299,"May 10, 2026",KARIM HASSAN,karim.hassan@gmail.com,uk,Home,Coffee Maker,1,67.26,0,Credit Card,4,3
+2273,"Jun 18, 2025",  Raj Muller ,raj.muller@yahoo.com,United States,Clothing,T-Shirt,3,21.83,15,PayPal,6,5
+2351,03-19-2025,AHMED BROWN,ahmed.brown@gmail.com,Germany,Sports,Tent,2,127.58,5,PayPal,-1,2
+1654,19/04/2025,CARLOS ROSSI,carlos.rossi@gmail.com,UAE,home,Desk Lamp,3,24.46,0,Paypal,5,4
+2063,2025-04-06,Sara Ibrahim,sara.ibrahim@outlook.com,US,Clothing,T-Shirt,1,18.21,0,credit card,2,2
+2186,2026-08-08,Sara Singh,sara.singh@gmail.com,egypt,Electronics,Tablet,1,278.15,,Cash on Delivery,5,
+2011,08/03/2025,  Sophie Mohamed ,sophie.mohamed@outlook.com,usa,Home ,Blender,,48.48,0,cash on delivery,2,3
+2023,"Feb 21, 2025",ahmed khan,ahmed.khan@gmail.com,EG,Electronics,Smartwatch,1,140.5,15,credit card,2,2
+1816,2026-07-11,Raj Chen,,EG,Clothing,Jeans,4,,5,cash on delivery,11,2
+1268,05-06-2025,Liam Rossi,liam.rossi@yahoo.com,Germany,Clothing,T-Shirt,6,$16.56,25,cash on delivery,4,5
+1177,"May 04, 2025",LIAM PATEL,liam.patel@outlook.com,uk,Home,Blender,1,58.82,25,Debit Card,11,4
+2368,2026-01-24,mona ali,mona.ali@gmail.com,Germany,home,Bedding Set,1,93.91,5,Cash on Delivery,5,1
+2329,17/02/2026,Aisha Patel,aisha.patel@yahoo.com,United States,Clothing,T-Shirt,2,18.47,20,PayPal,3,5
+1972,22/10/2025,Sophie Hassan,sophie.hassan@gmail.com,United Kingdom,Electronics,Headphones,6,67.08,20,Debit Card,-1,5
+1982,2026-05-26,CARLOS CHEN,carlos.chen@yahoo.com,Great Britain,Clothing,T-Shirt,1,$19.35,20,Credit Card,3,5
+1194,09/06/2025,Wei Lopez,wei.lopez@gmail.com,Eygpt,clothing,T-Shirt,3,20.51,0,cash on delivery,4,
+1292,03-29-2026,fatima muller,fatima.muller@yahoo.com,DE,clothing,Jacket,,88.87,10,Paypal,5,5
+1594,2026-04-22,Hans Singh,hans.singh@gmail.com,usa,Clothing,Jacket,5,108.31,0,Cash on Delivery,14,3
+1124,2025-04-03,  Maria Mohamed ,maria.mohamed@outlook.com,India,Clothing,Jacket,5,107.99,15,Debit Card,2,3
+2184,26/09/2025,Raj Singh,raj.singh@yahoo.com,Germany,Electonics,Headphones,2,$74.45,10,PayPal,5,4
+1671,"Sep 18, 2025",Fatima Chen,,United States,Sports,Yoga Mat,6,18.98,20,PayPal,4,2
+1453,28/07/2026,fatima lopez,fatima.lopez@outlook.com,United Kingdom,Electronics,Tablet,5,314.04,10,Debit Card,4,1
+1258,02-22-2026,Yusuf Johnson,yusuf.johnson@yahoo.com,Eygpt,Electronics,Webcam,3,46.14,0,cash on delivery,2,4
+1872,01-03-2025,Wei Mohamed,wei.mohamed@yahoo.com,United Arab Emirates,Clothing,T-Shirt,3,20.32,0,PayPal,4,4
+1957,01-08-2026,Hans Patel,hans.patel@outlook.com,uae,Home,Bedding Set,2,8163.0,5,PayPal,13,1
+1566,"Sep 28, 2025",Carlos Muller,carlos.muller@gmail.com,US,Home,Blender,2,64.31,0,Cash on Delivery,2,5
+1612,2025-12-14,Wei Garcia,,Germany,Clothing,Jeans,1,50.83,0,cash on delivery,5,2
+1215,2025-11-16,Mona Muller,mona.muller@gmail.com,uk,Sports,Yoga Mat,1,21.1,0,Credit Card,1,4
+1799,2025-09-20,YUSUF ALI,yusuf.ali@gmail.com,United Kingdom,Home,Bedding Set,1,81.11,15,cash on delivery,12,
+1880,22/02/2026,Carlos Ibrahim,carlos.ibrahim@outlook.com,IN,Clothing,Jeans,3,42.13,25,Debit Card,8,4
+1144,05-01-2025,layla muller,layla.muller@gmail.com,India,HOME,Coffee Maker,1,62.93,25,cash on delivery,10,5
+2360,08/09/2025,Aisha Rossi,aisha.rossi@yahoo.com,india,Home,Desk Lamp,2,32.25,0,Cash on Delivery,3,5
+1485,"May 07, 2026",Sara Muller,sara.muller@outlook.com,US,Sport,Yoga Mat,2,19.59,10,Debit Card,5,4
+1848,2025-06-25,Emily Smith,emily.smith@yahoo.com,USA,Home,Bedding Set,5,85.35,5,Paypal,3,3
+1742,2026-06-05,Layla Muller,layla.muller@yahoo.com,uae,Clothing,Jeans,5,41.47,20,Paypal,2,
+1479,21/06/2026,Carlos Lopez,carlos.lopez@yahoo.com,India,Home,Desk Lamp,1,34.67,5,PayPal,3,5
+1350,11-02-2025,Raj Smith,raj.smithoutlook.com,india,Sports,Dumbbells,3,43.23,15,Debit Card,5,4
+2240,07/07/2026,Sophie Mohamed,sophie.mohamed@yahoo.com,UAE,Sports,Dumbbells,6,44.36,20,Debit Card,5,4
+2472,27/04/2026,Raj Khan,raj.khan@outlook.com,India,Clothing,Sneakers,3,66.19,5,PayPal,-1,5
+1424,07-19-2026,Maria Brown,maria.brown@yahoo.com,EG,Sports,Tent,1,115.43,,cash on delivery,8,4
+1436,12/02/2025,Yusuf Brown,yusuf.brown@outlook.com,USA,home,Bedding Set,1,83.57,0,Credit Card,3,5
+2008,22/05/2026,Yusuf Chen,yusuf.chen@outlook.com,United Arab Emirates,SPORTS,Football,1,26.5,10,Cash on Delivery,3,5
+1894,2026-01-29,RAJ GARCIA,raj.garcia@yahoo.com,Germany,Clothing,Sneakers,-1,73.97,0,Paypal,4,
+2038,2026-01-12,Karim Garcia,karim.garcia@yahoo.com,Eygpt,Electronics,Tablet,1,325.32,10,cash on delivery,2,4
+2287,2025-12-02,Fatima Garcia,fatima.garcia@yahoo.com,IN,Sport,Dumbbells,6,42.29,0,Credit Card,4,3
+2477,12/07/2026,  Priya Patel ,priya.patel@gmail.com,germany,Electronics,Smartwatch,1,173.06,20,PayPal,2,5
+2500,01-30-2026,hans patel,hans.patel@gmail.com,India,Clothing,Sneakers,2,80.73,15,Paypal,10,
+2014,"Jun 20, 2025",wei ibrahim,wei.ibrahimyahoo.com,Eygpt,Sports,Dumbbells,2,34.23,0,Cash on Delivery,4,3
+1508,2025-10-28,Liam Johnson,liam.johnson@gmail.com,UK,Sports,Dumbbells,6,47.33,5,Debit Card,9,4
+1853,2025-04-19,  Noah Patel ,noah.patel@yahoo.com,United Kingdom,Clothing,T-Shirt,1,19.49,5,PayPal,6,1
+1981,2025-04-26,John Ibrahim,john.ibrahimgmail.com,EG,Home,Blender,1,55.28,5,Cash on Delivery,3,5
+1420,06-15-2026,FATIMA MOHAMED,fatima.mohamed@outlook.com,UK,ELECTRONICS,Tablet,1,325.94,0,Paypal,2,4
+2495,"Mar 17, 2026",Raj Garcia,raj.garcia@gmail.com,Germany,Sports,Tent,2,,0,Debit Card,3,4
+2132,2025-03-02,AHMED MOHAMED,ahmed.mohamed@gmail.com,India,Electronics,Webcam,3,50.7,0,Credit Card,4,4
+2114,12-17-2025,Karim Ibrahim,karim.ibrahim@yahoo.com,germany,Sport,Yoga Mat,,21.67,10,PayPal,3,4
+1329,"Aug 23, 2026",Fatima Brown,fatima.brown@gmail.com,egypt,ELECTRONICS,Headphones,3,58.41,5,Paypal,5,
+1345,23/02/2025,Hans Patel,hans.patel@outlook.com,Eygpt,Home,Coffee Maker,6,72.88,20,cash on delivery,4,4
+1952,2025-04-04,Fatima Hassan,fatima.hassan@outlook.com,UAE,electronics,Headphones,3,71.36,0,Credit Card,9,1
+2007,08-13-2025,LIAM PATEL,liam.patel@yahoo.com,IN,Sport,Football,2,30.52,10,cash on delivery,4,5
+1570,"Sep 05, 2025",Karim Smith,,United Arab Emirates,Sports,Tent,1,123.42,0,Cash on Delivery,4,
+1284,02-09-2026,omar smith,,USA,clothing,Sneakers,2,77.66,20,Cash on Delivery,8,5
+2189,01-05-2025,Liam Khan,liam.khan@yahoo.com,uk,Sports,Yoga Mat,2,21.12,0,Debit Card,5,
+2053,2025-01-14,WEI KHAN,,UAE,Home,Bedding Set,1,,20,Credit Card,8,5
+2048,"Mar 26, 2026",KARIM LOPEZ,,uk,Clothing,Sneakers,2,72.37,25,PayPal,1,3
+1627,08-28-2025,karim patel,karim.patel@gmail.com,UAE,Electronics,Tablet,,399.13,0,cash on delivery,7,3
+1401,06-25-2026,Aisha Patel,aisha.patel@gmail.com,United States,home,Coffee Maker,4,80.6,5,credit card,7,3
+1097,13/07/2026,Raj Hassan,raj.hassan@yahoo.com,UK,Sports,Tent,1,108.68,10,Debit Card,6,5
+1781,05-01-2026,Layla Brown,layla.browngmail.com,germany,Electronics,Headphones,1,51.02,,PayPal,6,5
+1689,2026-02-02,Ahmed Muller,ahmed.mulleroutlook.com,india,Sports,Tent,1,149.6,0,PayPal,3,4
+1116,10-17-2025,Liam Ali,liam.ali@gmail.com,United Kingdom,Sports,Football,2,27.17,5,PayPal,7,4
+1993,2025-02-08,Sara Ali,,egypt,Sports,Football,3,26.86,10,Credit Card,8,5
+2320,18/08/2025,Mona Patel,mona.patel@yahoo.com,Great Britain,Electronics,Webcam,2,45.06,0,Paypal,4,
+2462,30/05/2026,Ahmed Ibrahim,ahmed.ibrahim@yahoo.com,germany,Sports,Football,1,26.99,0,cash on delivery,4,4
+1845,"Apr 26, 2025",Emily Mohamed,emily.mohamed@yahoo.com,India,Clothing,T-Shirt,3,20.64,15,Cash on Delivery,3,3
+2016,26/10/2025,Sara Smith,sara.smith@gmail.com,UAE,Clothing,Jeans,1,40.18,25,credit card,4,4
+1736,2025-06-17,Priya Chen,priya.chen@outlook.com,germany,Sports,Dumbbells,2,$43.24,15,Cash on Delivery,4,3
+2452,"Dec 25, 2025",liam rossi,liam.rossi@yahoo.com,IN,Clothing,Jeans,3,51.94,25,Paypal,6,4
+1521,02-12-2026,Raj Garcia,raj.garcia@outlook.com,Germany,Electronics,Webcam,2,41.86,0,credit card,4,2
+1145,2026-06-08,  Layla Ibrahim ,layla.ibrahim@gmail.com,Great Britain,Electronics,Headphones,4,70.52,10,Cash on Delivery,4,
+1302,"Mar 03, 2025",  Wei Mohamed ,wei.mohamed@outlook.com,UAE,Home,Desk Lamp,2,25.61,0,Paypal,3,4
+1239,"Jul 02, 2025",Noah Smith,noah.smith@gmail.com,US,CLOTHING,T-Shirt,1,20.28,0,Debit Card,2,4
+2080,28/06/2025,Ahmed Rossi,,DE,clothing,Jacket,1,113.62,15,Debit Card,5,4
+1287,25/04/2026,Aisha Patel,aisha.patel@yahoo.com,United Arab Emirates,Sports,Dumbbells,1,43.95,0,Credit Card,6,2
+1107,10-18-2025,raj mohamed,raj.mohamed@yahoo.com,Egypt,Electronics,Webcam,5,38.54,0,Paypal,4,1
+1970,2026-03-05,mona hassan,mona.hassan@gmail.com,India,Sports,Tent,1,106.07,0,Cash on Delivery,6,3
+1976,21/06/2026,SARA ALI,,germany,CLOTHING,Sneakers,1,70.5,25,credit card,8,5
+1122,"Jan 03, 2026",Raj Muller,raj.muller@outlook.com,USA,Home ,Blender,4,47.39,10,Paypal,2,5
+1065,2025-05-19,Sophie Smith,sophie.smith@yahoo.com,uk,Electonics,Tablet,4,386.09,0,Debit Card,7,
+1851,"Mar 19, 2025",Sophie Garcia,sophie.garcia@yahoo.com,Germany,Home,Desk Lamp,5,30.14,15,Cash on Delivery,5,5
+2421,2025-10-29,Liam Ibrahim,liam.ibrahim@yahoo.com,Eygpt,Clothing,Sneakers,2,64.18,25,credit card,3,5
+2155,06-29-2025,Noah Singh,noah.singh@outlook.com,usa,Clothing,Jacket,4,117.87,15,Cash on Delivery,7,2
+1498,2025-05-10,Maria Khan,maria.khan@gmail.com,uk,Sports,Tent,5,128.56,0,credit card,4,
+1864,01-04-2025,Maria Brown,maria.brown@outlook.com,United Kingdom,Electronics,Webcam,1,51.32,0,Credit Card,8,
+1313,28/06/2025,wei patel,wei.patel@outlook.com,US,Electronics,Headphones,1,70.95,0,Paypal,3,3
+2408,14/07/2025,Emily Mohamed,emily.mohamed@gmail.com,United Arab Emirates,Sports,Dumbbells,1,42.91,20,Cash on Delivery,6,5
+1835,05-03-2026,Raj Chen,raj.chen@yahoo.com,uae,Home,Blender,1,53.57,0,Cash on Delivery,3,5
+2425,06/06/2025,  Raj Hassan ,raj.hassan@yahoo.com,India,Sports,Tent,1,133.54,5,Paypal,6,2
+1013,2025-02-22,Yusuf Rossi,yusuf.rossi@gmail.com,United Kingdom,Sport,Tent,1,128.92,0,credit card,5,5
+1311,2025-09-01,yusuf lopez,yusuf.lopez@gmail.com,EG,CLOTHING,Sneakers,6,78.95,15,Paypal,8,4
+1924,11/04/2025,Ahmed Singh,ahmed.singh@gmail.com,India,Electronics,Headphones,1,61.91,25,PayPal,7,4
+2344,16/04/2025,priya mohamed,priya.mohamed@yahoo.com,UAE,Sports,Tent,2,126.77,0,cash on delivery,3,5
+2051,2025-09-17,Maria Khan,maria.khan@yahoo.com,United Kingdom,Electronics,Webcam,1,45.83,10,Credit Card,5,4
+1276,"Nov 21, 2025",john garcia,john.garcia@gmail.com,uk,Sports,Football,1,30.28,10,credit card,5,4
+2269,2026-05-06,Layla Singh,layla.singh@gmail.com,Great Britain,clothing,Sneakers,2,83.08,0,cash on delivery,1,1
+2069,05-05-2025,Sophie Muller,sophie.muller@gmail.com,Germany,Clothng,Jacket,5,114.29,,cash on delivery,4,4
+2382,12/08/2026,Layla Chen,layla.chen@yahoo.com,US,CLOTHING,Sneakers,1,74.8,0,Paypal,3,4
+1125,04-14-2025,aisha lopez,aisha.lopez@gmail.com,United Arab Emirates,Home,Blender,2,62.31,15,cash on delivery,3,4
+1273,03-16-2026,John Ali,john.ali@gmail.com,uae,SPORTS,Tent,2,141.71,5,PayPal,6,3
+1469,10/04/2025,Maria Hassan,maria.hassan@gmail.com,uae,Sports,Tent,1,132.47,20,Cash on Delivery,4,4
+1377,"Jan 16, 2026",carlos garcia,carlos.garcia@gmail.com,UK,Clothing,Jacket,1,86.93,5,cash on delivery,5,5
+1364,12-18-2025,  Hans Muller ,hans.muller@outlook.com,DE,Home,Bedding Set,2,96.64,0,Debit Card,10,2
+1020,09-11-2025,Priya Khan,priya.khan@yahoo.com,US,HOME,Bedding Set,1,96.58,0,Debit Card,3,5
+2237,08-11-2025,John Smith,john.smith@yahoo.com,India,Sports,Dumbbells,4,48.32,5,Credit Card,4,3
+2170,"Jun 24, 2025",John Chen,john.chen@yahoo.com,germany,Electronics,Webcam,4,38.81,10,cash on delivery,3,4
+2247,03-24-2026,omar brown,omar.brown@outlook.com,germany,Electronics,Smartwatch,1,186.1,10,cash on delivery,4,4
+1370,06-17-2025,liam khan,liam.khan@gmail.com,India,Electonics,Headphones,1,$53.47,20,cash on delivery,2,5
+1879,"Apr 20, 2026",AISHA MOHAMED,aisha.mohamed@yahoo.com,DE,CLOTHING,Jeans,5,51.72,0,Debit Card,5,4
+2493,09-20-2025,Fatima Brown,fatima.brown@outlook.com,india,Home,Coffee Maker,2,74.86,10,Credit Card,5,
+2304,"Aug 11, 2025",Maria Khan,maria.khan@gmail.com,usa,Clothng,T-Shirt,2,19.33,10,credit card,3,5
+2192,12-06-2025,raj rossi,raj.rossi@outlook.com,DE,ELECTRONICS,Smartwatch,4,185.6,10,Cash on Delivery,4,5
+1629,19/07/2025,carlos ali,carlos.ali@gmail.com,germany,ELECTRONICS,Webcam,1,49.45,25,credit card,2,4
+1541,31/08/2025,Hans Mohamed,hans.mohamed@gmail.com,Germany,Home,Desk Lamp,2,29.73,10,PayPal,2,4
+2168,"Sep 10, 2025",Mona Ibrahim,mona.ibrahim@outlook.com,Great Britain,electronics,Smartwatch,3,140.17,15,PayPal,9,3
+1738,"Aug 11, 2025",Priya Muller,priya.muller@gmail.com,egypt,Electronics,Smartwatch,,150.19,0,credit card,5,4
+1868,2025-10-15,Karim Hassan,karim.hassan@yahoo.com,United Kingdom,Home ,Desk Lamp,3,28.14,20,cash on delivery,-1,5
+1376,04-11-2026,Mona Brown,mona.brown@gmail.com,Eygpt,Clothing,Jeans,1,45.46,20,cash on delivery,3,5
+1567,05-11-2026,Mona Khan,,Eygpt,SPORTS,Yoga Mat,4,19.29,10,Debit Card,10,4
+1051,04-17-2026,Omar Chen,omar.chen@gmail.com,Eygpt,Home,Bedding Set,3,75.09,0,credit card,5,2
+1059,09/08/2025,Raj Patel,raj.patel@yahoo.com,UK,Electronics,Smartwatch,3,152.69,25,Debit Card,-1,5
+1465,"Jan 17, 2026",Liam Rossi,liam.rossi@yahoo.com,DE,Sport,Yoga Mat,1,20.02,10,Paypal,3,5
+1147,2026-01-03,John Khan,john.khan@gmail.com,EG,Home,Desk Lamp,3,31.69,5,Cash on Delivery,12,5
+1922,2025-07-27,Raj Brown,raj.brown@gmail.com,DE,Electronics,Tablet,1,346.65,0,Cash on Delivery,5,4
+2396,11/04/2026,layla ibrahim,layla.ibrahim@yahoo.com,United Arab Emirates,Home,Coffee Maker,1,$59.71,10,Debit Card,4,3
+1550,2026-01-17,Wei Chen,wei.chen@yahoo.com,United Kingdom,Home,Coffee Maker,4,79.43,5,Debit Card,2,4
+2346,"Dec 21, 2025",Fatima Brown,,India,Home,Bedding Set,3,70.33,10,Credit Card,5,5
+1645,10-02-2025,Emily Ibrahim,emily.ibrahim@yahoo.com,uk,Clothing,Jeans,1,49.66,10,Paypal,7,5
+1706,27/04/2026,Priya Smith,priya.smith@outlook.com,UK,electronics,Headphones,3,62.65,0,Credit Card,2,3
+1669,"Jan 11, 2026",Layla Smith,layla.smith@outlook.com,Eygpt,Electronics,Smartwatch,2,158.0,0,cash on delivery,3,4
+1776,30/09/2025,omar mohamed,omar.mohamed@outlook.com,DE,Electronics,Tablet,2,396.15,5,cash on delivery,5,3
+1240,21/07/2026,Omar Chen,omar.chen@yahoo.com,germany,HOME,Desk Lamp,3,31.98,5,Paypal,3,4
+2267,15/02/2025,Raj Brown,raj.brown@yahoo.com,india,Electronics,Smartwatch,2,130.84,5,Credit Card,2,5
+2059,"Apr 24, 2025",Sophie Lopez,sophie.lopez@gmail.com,egypt,Home,Desk Lamp,3,29.93,0,credit card,7,5
+1196,03-19-2026,fatima smith,fatima.smith@gmail.com,india,Home,Desk Lamp,2,28.26,0,Cash on Delivery,7,4
+1199,2025-10-05,Sophie Singh,sophie.singh@gmail.com,United Arab Emirates,Electronics,Headphones,4,58.02,20,Paypal,3,4
+1152,09-12-2025,Fatima Lopez,fatima.lopez@yahoo.com,IN,Home,Bedding Set,5,90.78,5,PayPal,3,4
+2238,01-08-2025,  John Singh ,john.singh@gmail.com,United Kingdom,Clothing,Jeans,1,54.21,0,Debit Card,6,4
+2257,2025-01-07,Fatima Muller,fatima.muller@gmail.com,EG,Home,Coffee Maker,,7709.0,0,PayPal,6,4
+1914,"Jul 26, 2025",RAJ CHEN,raj.chen@gmail.com,Egypt,sports,Yoga Mat,2,27.13,0,Debit Card,9,
+2058,2025-11-22,Noah Johnson,noah.johnson@outlook.com,USA,Sports,Football,2,24.69,0,Debit Card,7,4
+1908,03-21-2025,Karim Ibrahim,karim.ibrahimyahoo.com,uk,Electronics,Tablet,4,348.44,5,credit card,2,4
+2040,27/06/2025,  Mona Lopez ,mona.lopez@outlook.com,Egypt,Clothing,T-Shirt,3,21.32,10,PayPal,2,5
+2259,03-22-2025,John Singh,john.singh@gmail.com,United Arab Emirates,Sports,Dumbbells,1,39.06,10,Debit Card,4,5
+2358,01-23-2025,Hans Muller,hans.muller@gmail.com,Eygpt,Home,Coffee Maker,1,69.22,10,Cash on Delivery,2,5
+1315,"Mar 25, 2025",karim ali,karim.ali@yahoo.com,india,Sport,Tent,3,110.59,25,Cash on Delivery,6,
+1130,02-15-2025,  Sophie Khan ,sophie.khan@yahoo.com,uae,Electonics,Headphones,4,67.04,20,Cash on Delivery,12,4
+1840,2026-05-02,Yusuf Ibrahim,yusuf.ibrahim@gmail.com,india,Clothing,Jeans,,39.29,15,Debit Card,7,3
+1338,10/04/2025,PRIYA MULLER,priya.muller@outlook.com,Great Britain,Sports,Football,1,27.29,15,Paypal,14,5
+1250,"Jun 17, 2025",Yusuf Smith,yusuf.smith@outlook.com,DE,Home,Desk Lamp,2,34.25,20,Debit Card,2,4
+1905,"May 20, 2026",  Sophie Khan ,sophie.khan@gmail.com,UAE,sports,Tent,3,146.57,0,credit card,10,4
+2102,"Jul 06, 2025",Omar Johnson,omar.johnson@yahoo.com,india,sports,Tent,1,123.07,0,Cash on Delivery,7,3
+2294,2025-01-05,  Aisha Smith ,aisha.smith@outlook.com,Eygpt,clothing,T-Shirt,4,$17.47,0,Cash on Delivery,5,5
+2395,"Apr 30, 2025",mona khan,mona.khan@yahoo.com,Egypt,Electronics,Smartwatch,5,$166.80,25,Paypal,8,4
+1715,2025-03-09,Ahmed Chen,ahmed.chen@outlook.com,UAE,CLOTHING,T-Shirt,1,15.32,0,Paypal,9,4
+1573,"Feb 07, 2025",Noah Hassan,noah.hassan@gmail.com,IN,Electronics,Tablet,5,282.14,25,Debit Card,2,3
+1007,05/08/2025,Aisha Chen,aisha.chen@outlook.com,Germany,Clothing,Jeans,1,39.4,5,Debit Card,5,1
+1769,03-20-2025,Aisha Brown,aisha.brown@gmail.com,DE,Sports,Tent,1,149.59,0,Credit Card,2,4
+2399,"May 13, 2025",Hans Singh,hans.singh@yahoo.com,germany,Electronics,Webcam,1,40.54,5,Debit Card,3,4
+1174,09-07-2025,Sophie Singh,sophie.singh@outlook.com,UK,Sports,Dumbbells,1,44.83,15,credit card,4,4
+1399,02-23-2025,SARA ALI,sara.ali@yahoo.com,india,Home,Blender,2,67.1,0,Paypal,2,5
+1417,"Jan 29, 2026",Omar Hassan,omar.hassangmail.com,germany,Electronics,Smartwatch,3,146.77,20,cash on delivery,2,4
+1779,"Oct 23, 2025",Priya Singh,priya.singh@yahoo.com,India,Sport,Football,2,29.01,10,Credit Card,3,
+2404,10/03/2026,John Lopez,john.lopez@yahoo.com,germany,Home,Coffee Maker,2,64.86,25,Cash on Delivery,2,5
+2099,11/04/2026,Omar Singh,omar.singhgmail.com,Great Britain,Sports,Football,6,30.37,10,cash on delivery,14,
+2088,02/03/2026,Hans Muller,hans.muller@yahoo.com,usa,Sports,Yoga Mat,1,19.48,0,cash on delivery,11,5
+2348,24/05/2026,  John Johnson ,john.johnson@yahoo.com,india,Electronics,Smartwatch,4,180.51,0,credit card,3,5
+1291,2026-06-14,Omar Lopez,omar.lopez@gmail.com,egypt,Electonics,Tablet,4,325.67,10,Debit Card,6,4
+1716,11/12/2025,Raj Lopez,raj.lopez@gmail.com,United Kingdom,Electronics,Tablet,1,321.65,20,Paypal,12,4
+2258,10-15-2025,Ahmed Rossi,ahmed.rossi@outlook.com,UK,Sports,Dumbbells,2,45.08,15,PayPal,4,4
+1562,2025-09-30,Aisha Ibrahim,aisha.ibrahim@yahoo.com,United States,SPORTS,Tent,1,124.98,20,Credit Card,5,4
+1394,"May 23, 2026",Priya Chen,priya.chen@yahoo.com,United Arab Emirates,Sports,Yoga Mat,3,23.84,10,credit card,2,3
+1784,"Mar 23, 2026",John Lopez,john.lopez@gmail.com,Egypt,Home,Blender,2,51.49,10,PayPal,4,1
+2322,"Jan 13, 2026",Ahmed Singh,,Great Britain,Clothng,T-Shirt,4,18.68,15,Paypal,4,5
+1006,18/01/2026,Raj Muller,raj.muller@gmail.com,EG,Home ,Blender,4,,0,Cash on Delivery,2,4
+1853,2025-04-19,  Noah Patel ,noah.patel@yahoo.com,United Kingdom,Clothing,T-Shirt,1,19.49,5,PayPal,6,1
+1994,2025-07-11,Aisha Mohamed,aisha.mohamed@outlook.com,usa,Sports,Football,1,28.04,0,Cash on Delivery,1,3
+1525,"Jun 28, 2025",wei ibrahim,wei.ibrahimoutlook.com,USA,Sports,Tent,2,136.11,5,PayPal,13,2
+2215,"May 23, 2026",Noah Muller,noah.muller@yahoo.com,United States,Electronics,Webcam,1,51.86,20,cash on delivery,1,3
+1253,11/06/2026,EMILY MULLER,emily.muller@gmail.com,United Arab Emirates,Home,Bedding Set,2,71.07,0,Debit Card,1,4
+2284,10/08/2025,Raj Lopez,raj.lopez@outlook.com,egypt,sports,Tent,3,116.54,0,Cash on Delivery,6,3
+2012,28/09/2025,Raj Chen,raj.chen@yahoo.com,UK,Electronics,Tablet,2,,15,Credit Card,3,4
+2145,13/04/2026,  Layla Khan ,layla.khan@outlook.com,UAE,Home,Coffee Maker,1,73.91,5,cash on delivery,7,5
+1142,11-02-2025,Sophie Patel,sophie.patel@outlook.com,US,Sports,Football,1,28.75,20,Paypal,1,3
+1477,06-12-2025,Hans Patel,hans.patel@yahoo.com,United States,HOME,Coffee Maker,1,$61.94,5,Paypal,5,3
+2122,01-10-2026,Liam Brown,liam.brown@gmail.com,UK,Home ,Blender,2,,10,Credit Card,11,4
+1373,"Sep 09, 2025",Yusuf Brown,yusuf.brown@outlook.com,usa,Electronics,Webcam,3,$47.74,5,cash on delivery,6,3
+1159,08-22-2025,Yusuf Chen,,UAE,Electronics,Headphones,2,69.14,0,credit card,4,4
+2242,"May 22, 2026",Hans Ali,hans.ali@outlook.com,United States,Home,Desk Lamp,1,33.77,15,Debit Card,3,3
+1615,25/09/2025,Fatima Lopez,fatima.lopez@gmail.com,India,Sports,Tent,1,129.02,0,Credit Card,7,4
+1347,05-01-2025,Mona Chen,mona.chen@outlook.com,egypt,Sports,Tent,2,116.53,0,PayPal,6,4
+1249,"Mar 31, 2025",Carlos Khan,,United Arab Emirates,Sport,Dumbbells,2,45.46,20,PayPal,4,3
+2378,01-04-2025,Omar Khan,omar.khan@gmail.com,egypt,electronics,Headphones,2,61.65,,PayPal,4,4
+1649,2025-02-16,Karim Garcia,karim.garcia@gmail.com,EG,Electronics,Headphones,1,69.63,20,credit card,5,5
+1592,2025-11-10,  Hans Mohamed ,hans.mohamed@outlook.com,usa,Home,Blender,,58.74,20,Paypal,2,4
+1180,"Aug 09, 2026",omar ali,omar.ali@gmail.com,United Arab Emirates,sports,Football,3,30.13,15,credit card,7,4
+1463,02/07/2025,Noah Lopez,noah.lopez@gmail.com,egypt,Clothing,Sneakers,1,64.76,20,Cash on Delivery,2,4
+1360,2025-12-19,Maria Hassan,maria.hassan@yahoo.com,Eygpt,Sports,Football,1,24.07,20,Paypal,3,3
+1978,2025-12-08,John Rossi,john.rossi@yahoo.com,DE,Sports,Dumbbells,1,43.56,15,cash on delivery,6,4
+1255,2025-04-25,Ahmed Muller,ahmed.mulleryahoo.com,uae,Electronics,Webcam,1,,0,Paypal,-1,1
+1314,2025-03-08,John Ibrahim,john.ibrahim@gmail.com,uk,Sports,Dumbbells,3,48.74,5,Paypal,8,3
+1421,02-06-2025,Omar Chen,omar.chen@outlook.com,Germany,Home,Desk Lamp,2,24.97,5,cash on delivery,6,
+1225,2025-05-10,wei garcia,wei.garcia@yahoo.com,UAE,Clothing,Jeans,1,50.11,0,Cash on Delivery,3,5
+1610,2025-04-22,EMILY JOHNSON,emily.johnson@yahoo.com,US,Home,Coffee Maker,6,59.34,5,Cash on Delivery,11,4
+1630,17/06/2026,Liam Singh,liam.singh@yahoo.com,India,Electronics,Tablet,4,377.99,20,PayPal,9,2
+1674,06-12-2026,Mona Mohamed,,United Arab Emirates,Clothing,Sneakers,5,83.25,0,Credit Card,1,4
+2446,"May 24, 2025",Karim Johnson,karim.johnson@yahoo.com,IN,Clothing,Jeans,1,50.69,,Credit Card,-1,5
+1115,"Jan 08, 2026",John Smith,john.smith@gmail.com,uae,Sports,Dumbbells,2,39.15,15,Cash on Delivery,3,2
+1368,03-21-2026,John Ibrahim,john.ibrahim@yahoo.com,United States,sports,Dumbbells,1,44.36,0,credit card,9,5
+1526,"Nov 30, 2025",John Patel,john.patel@gmail.com,US,Sports,Tent,1,119.99,20,credit card,2,2
+2130,08/08/2025,Hans Patel,hans.patelgmail.com,germany,Sport,Yoga Mat,1,23.91,20,PayPal,2,3
+1076,06/10/2025,Layla Mohamed,layla.mohamed@gmail.com,India,Clothing,T-Shirt,1,$16.02,25,PayPal,2,5
+2141,2025-02-07,Ahmed Brown,ahmed.brown@outlook.com,egypt,Home ,Blender,1,55.47,10,Debit Card,1,3
+1003,01-25-2026,Sophie Singh,sophie.singh@gmail.com,UK,Clothng,Jeans,1,41.19,5,PayPal,6,5
+1387,"Jul 10, 2026",Priya Muller,priya.muller@gmail.com,IN,CLOTHING,Sneakers,4,70.18,20,Credit Card,-1,5
+1605,2026-06-26,John Hassan,john.hassan@outlook.com,UK,Sports,Dumbbells,3,37.0,20,credit card,3,5
+1014,2025-09-13,Noah Muller,noah.muller@yahoo.com,United States,Clothing,Sneakers,3,60.19,15,credit card,7,4
+1122,"Jan 03, 2026",Raj Muller,raj.muller@outlook.com,USA,Home ,Blender,4,47.39,10,Paypal,2,5
+1935,28/01/2026,hans muller,hans.muller@gmail.com,Great Britain,HOME,Bedding Set,1,86.64,0,Debit Card,4,
+1166,03/06/2025,Emily Lopez,emily.lopez@gmail.com,UK,Sports,Tent,2,124.99,20,Cash on Delivery,1,1
+1563,03/08/2026,Maria Singh,maria.singh@outlook.com,Great Britain,electronics,Webcam,1,39.02,20,Cash on Delivery,1,5
+1724,2025-06-09,Wei Ali,wei.ali@yahoo.com,UAE,Electronics,Headphones,5,61.12,15,Paypal,5,5
+1839,07-10-2025,Sara Khan,sara.khan@yahoo.com,DE,Clothing,Jeans,1,46.86,5,Debit Card,11,3
+1189,22/07/2026,omar brown,omar.brown@yahoo.com,Germany,Sports,Dumbbells,2,48.13,15,PayPal,7,3
+2469,07/04/2026,Priya Brown,priya.brown@yahoo.com,UAE,Home,Coffee Maker,4,$62.61,5,credit card,8,4
+1080,10-30-2025,  Karim Johnson ,karim.johnson@gmail.com,india,Sport,Tent,4,138.35,5,Debit Card,7,5
+2166,01-19-2025,Liam Khan,liam.khan@gmail.com,UAE,ELECTRONICS,Webcam,,38.26,15,credit card,12,4
+1409,"Jul 21, 2025",MONA IBRAHIM,mona.ibrahimgmail.com,usa,Sports,Tent,1,148.41,10,credit card,10,4
+1286,15/05/2026,SARA BROWN,,United Arab Emirates,SPORTS,Yoga Mat,5,23.05,15,cash on delivery,4,4
+1843,2026-01-16,Aisha Garcia,aisha.garcia@yahoo.com,United Kingdom,Electronics,Webcam,1,55.45,0,Cash on Delivery,3,
+1739,19/12/2025,Noah Mohamed,noah.mohamed@outlook.com,United States,Clothing,Sneakers,2,65.85,0,Debit Card,1,4
+1673,"Jun 26, 2026",MARIA SINGH,maria.singh@yahoo.com,germany,Home,Desk Lamp,1,28.4,0,Paypal,2,4
+1557,2026-05-19,Hans Lopez,hans.lopez@yahoo.com,DE,Electronics,Webcam,2,50.64,15,cash on delivery,11,5
+1672,2025-02-08,  Wei Mohamed ,wei.mohamed@outlook.com,uae,HOME,Desk Lamp,3,27.33,0,cash on delivery,3,3
+2405,"Dec 29, 2025",Priya Garcia,priya.garcia@gmail.com,UAE,Home,Desk Lamp,2,29.01,15,cash on delivery,12,5
+1811,2025-12-26,fatima hassan,fatima.hassan@gmail.com,IN,Electronics,Smartwatch,2,175.83,20,Cash on Delivery,14,5
+1519,2025-07-30,Aisha Hassan,aisha.hassan@outlook.com,usa,Clothng,Jacket,2,115.62,0,Paypal,2,3
+2187,"Jan 09, 2026",Wei Singh,wei.singh@outlook.com,United Kingdom,Sports,Football,3,27.2,25,PayPal,7,3
+2407,13/01/2026,sophie singh,,EG,clothing,Sneakers,1,68.09,25,PayPal,1,
+2176,01-15-2026,Liam Muller,liam.muller@outlook.com,Germany,Home,Coffee Maker,2,55.42,10,Credit Card,10,3
+2047,09-04-2025,Hans Chen,hans.chen@yahoo.com,Eygpt,Clothng,Jacket,3,102.52,20,credit card,8,5
+2282,"May 20, 2026",Noah Mohamed,noah.mohamed@yahoo.com,uae,Sports,Tent,4,131.71,10,Paypal,12,5
+1359,"May 17, 2025",Yusuf Patel,yusuf.patel@gmail.com,DE,Home,Desk Lamp,2,28.52,0,credit card,3,5
+1089,"Jul 14, 2026",Emily Ibrahim,emily.ibrahim@outlook.com,Egypt,Electronics,Webcam,2,40.72,0,Debit Card,6,1
+2095,10/03/2025,fatima patel,fatima.patel@yahoo.com,egypt,Clothing,T-Shirt,3,18.35,0,credit card,5,4
+1270,08-30-2025,Carlos Rossi,carlos.rossi@yahoo.com,United Arab Emirates,Electronics,Tablet,4,382.9,25,Debit Card,4,4
+1035,"Dec 07, 2025",Sophie Ibrahim,sophie.ibrahim@gmail.com,Germany,Sport,Yoga Mat,2,21.5,20,Cash on Delivery,4,5
+1439,14/08/2025,wei khan,wei.khan@gmail.com,USA,Clothng,T-Shirt,2,18.43,5,cash on delivery,6,1
+1743,06/05/2026,Omar Rossi,omar.rossi@outlook.com,germany,Electronics,Smartwatch,3,127.88,5,Credit Card,8,5
+1862,02-16-2025,YUSUF MULLER,yusuf.muller@yahoo.com,india,Electronics,Headphones,2,$71.06,5,PayPal,3,5
+1043,2026-01-03,fatima garcia,fatima.garcia@gmail.com,egypt,Electronics,Headphones,1,69.88,0,PayPal,7,3
+2464,2025-12-15,Sara Patel,sara.patel@gmail.com,United Arab Emirates,Sports,Dumbbells,1,36.27,15,Cash on Delivery,11,5
+2029,"Feb 24, 2025",Liam Singh,liam.singh@outlook.com,IN,HOME,Coffee Maker,2,78.5,25,PayPal,5,2
+1774,28/07/2025,Hans Chen,hans.chen@gmail.com,uae,Sports,Dumbbells,1,4036.0,20,Credit Card,5,5
+1039,2025-01-09,Karim Patel,karim.patel@yahoo.com,United Kingdom,clothing,Jacket,3,106.51,0,credit card,5,5
+2216,2026-03-27,Carlos Muller,carlos.muller@outlook.com,Eygpt,Sports,Tent,1,103.09,10,Credit Card,4,4
+1531,01-09-2026,Carlos Brown,,United Kingdom,Electronics,Smartwatch,1,169.53,20,Debit Card,3,
+1877,04-15-2026,maria hassan,maria.hassan@yahoo.com,UAE,Clothing,Sneakers,2,77.67,0,Debit Card,10,
+1617,"Jul 01, 2025",Hans Ibrahim,hans.ibrahim@outlook.com,USA,Sports,Football,3,23.67,0,Cash on Delivery,6,4
+1624,17/03/2025,Sophie Garcia,sophie.garcia@yahoo.com,EG,Clothing,Sneakers,1,85.84,15,credit card,6,5
+2234,"Dec 15, 2025",liam khan,liam.khan@yahoo.com,egypt,Electronics,Webcam,,56.21,25,Cash on Delivery,5,1
+1737,2026-07-04,Ahmed Ibrahim,ahmed.ibrahim@yahoo.com,Egypt,electronics,Smartwatch,3,156.53,0,cash on delivery,2,3
+2302,01-08-2025,MONA ALI,,USA,SPORTS,Yoga Mat,1,,25,Paypal,5,5
+1216,11-15-2025,RAJ KHAN,raj.khan@gmail.com,Eygpt,Electronics,Headphones,1,61.24,25,cash on delivery,5,4
+1135,2026-04-13,noah patel,noah.patel@yahoo.com,UAE,Electronics,Smartwatch,2,149.85,0,cash on delivery,-1,4
+2003,"Dec 04, 2025",raj mohamed,raj.mohamed@gmail.com,Great Britain,Home,Desk Lamp,2,29.79,0,Paypal,8,
+2163,16/07/2026,Sophie Singh,sophie.singh@yahoo.com,UAE,Home,Coffee Maker,,81.12,15,PayPal,7,5
+1795,2026-07-06,SOPHIE PATEL,sophie.patel@outlook.com,Germany,electronics,Headphones,3,64.82,0,Credit Card,1,5
+1465,"Jan 17, 2026",Liam Rossi,liam.rossi@yahoo.com,DE,Sport,Yoga Mat,1,20.02,10,Paypal,3,5
+1792,04-14-2026,Sophie Smith,sophie.smith@yahoo.com,uk,Clothing,T-Shirt,1,21.37,0,credit card,2,5
+1623,21/12/2025,Sara Ali,sara.ali@gmail.com,uae,Home,Desk Lamp,1,$29.84,20,credit card,5,4
+1109,14/03/2025,Fatima Ali,fatima.ali@gmail.com,United Kingdom,Sport,Dumbbells,3,44.27,0,Credit Card,5,1
+1054,06-12-2025,Noah Ibrahim,noah.ibrahim@yahoo.com,EG,Electronics,Tablet,3,284.1,10,Paypal,3,5
+1693,"Mar 10, 2025",MARIA ROSSI,maria.rossi@yahoo.com,DE,Clothing,Jacket,2,108.08,0,Credit Card,3,5
+2498,07-25-2025,Ahmed Lopez,ahmed.lopez@yahoo.com,India,Electronics,Headphones,1,58.04,25,Paypal,12,4
+2039,2025-11-29,Karim Hassan,,Egypt,CLOTHING,Jacket,2,95.32,0,Debit Card,7,4
+1943,"Nov 02, 2025",YUSUF MULLER,yusuf.muller@yahoo.com,US,Clothing,T-Shirt,2,20.55,15,Debit Card,3,5
+2461,08-20-2026,Sara Rossi,sara.rossi@outlook.com,india,Electronics,Webcam,1,52.46,20,Debit Card,3,3
+1337,2025-07-25,Emily Muller,emily.muller@yahoo.com,DE,Electronics,Smartwatch,1,132.29,0,Credit Card,-1,
+1026,2025-07-15,Maria Patel,maria.patel@outlook.com,uae,Sports,Tent,1,140.06,5,PayPal,4,3
+2196,2026-04-22,Yusuf Lopez,yusuf.lopezoutlook.com,USA,Sports,Yoga Mat,1,19.86,10,Paypal,3,2
+2200,"Aug 01, 2025",Fatima Brown,fatima.brown@yahoo.com,United Arab Emirates,Sports,Dumbbells,2,40.84,15,cash on delivery,3,
+1416,06-23-2026,John Patel,john.patel@outlook.com,Germany,Electonics,Headphones,1,71.45,0,Paypal,6,4
+1282,2026-07-19,sara brown,sara.brown@yahoo.com,uae,Home,Bedding Set,1,76.16,0,Paypal,2,5
+1361,16/04/2025,Carlos Rossi,carlos.rossi@outlook.com,Germany,Home,Blender,2,67.19,5,PayPal,2,2
+1150,2025-08-16,Liam Lopez,liam.lopez@yahoo.com,Egypt,Clothing,Sneakers,3,63.43,20,Paypal,2,4
+1167,2026-08-01,  Aisha Ali ,aisha.ali@outlook.com,United States,Sports,Dumbbells,4,46.71,0,Debit Card,5,
+2076,17/02/2026,HANS SMITH,hans.smith@yahoo.com,United Arab Emirates,Electronics,Headphones,1,65.38,15,PayPal,4,5
+1308,02-25-2025,  Priya Muller ,priya.muller@gmail.com,Eygpt,Electronics,Headphones,5,,20,Debit Card,3,5
+1440,08-26-2025,Hans Khan,hans.khan@yahoo.com,UK,Clothing,T-Shirt,4,22.23,10,Cash on Delivery,4,4
+1312,17/08/2025,  Sophie Mohamed ,sophie.mohamed@yahoo.com,Great Britain,Clothing,Sneakers,6,64.66,15,PayPal,1,4
+1197,2025-11-28,Layla Singh,layla.singh@yahoo.com,IN,Electronics,Tablet,1,293.66,25,Debit Card,5,4
+1710,2025-07-07,Sophie Ibrahim,sophie.ibrahim@outlook.com,US,Clothing,Sneakers,2,74.34,10,credit card,12,4
+1977,05-16-2026,Fatima Lopez,fatima.lopez@yahoo.com,Great Britain,Home,Coffee Maker,1,$59.40,10,Debit Card,6,5
+1356,07-02-2026,Maria Patel,,Germany,Clothing,Jeans,4,39.6,15,PayPal,11,4
+1094,"Jun 07, 2025",liam lopez,liam.lopez@gmail.com,UK,clothing,T-Shirt,2,16.65,20,Debit Card,2,
+1991,"Aug 17, 2026",Layla Chen,layla.chen@outlook.com,germany,SPORTS,Football,2,21.66,20,Paypal,5,3
+2254,"Mar 16, 2025",Hans Lopez,hans.lopez@yahoo.com,UK,SPORTS,Tent,3,107.1,0,Cash on Delivery,9,5
+1874,2025-02-02,Sophie Smith,sophie.smith@outlook.com,India,Home,Bedding Set,1,94.96,0,Credit Card,6,1
+2156,2026-04-12,Carlos Patel,carlos.patel@gmail.com,United Arab Emirates,Sports,Yoga Mat,1,19.61,,Debit Card,7,3
+2416,"Jun 07, 2026",Layla Lopez,layla.lopez@yahoo.com,DE,electronics,Headphones,2,62.16,25,Credit Card,1,
+1696,2026-05-06,Wei Rossi,wei.rossi@gmail.com,Eygpt,Home,Blender,5,52.64,5,cash on delivery,5,3
+1954,"Nov 28, 2025",Layla Rossi,layla.rossi@gmail.com,USA,Home ,Desk Lamp,1,34.96,25,PayPal,6,1
+1265,10/04/2026,Ahmed Singh,ahmed.singh@gmail.com,United Arab Emirates,Home,Coffee Maker,3,79.55,0,credit card,5,4
+1153,04-29-2025,Raj Khan,raj.khan@outlook.com,india,Sports,Yoga Mat,1,23.3,0,Debit Card,2,2
+1618,05-14-2025,  Priya Chen ,priya.chen@yahoo.com,Germany,Sports,Football,2,30.7,0,PayPal,4,5
+1172,"Jun 29, 2025",  Sophie Hassan ,sophie.hassan@outlook.com,USA,CLOTHING,Jeans,1,50.38,,Debit Card,12,2
+1933,02/01/2025,Liam Patel,liam.patel@gmail.com,egypt,Clothing,Jeans,6,,10,Credit Card,5,4
+2117,03-09-2025,John Ibrahim,john.ibrahim@gmail.com,IN,Home,Coffee Maker,1,76.08,5,PayPal,8,5
+1614,06-01-2026,aisha garcia,aisha.garcia@outlook.com,IN,Sports,Football,5,26.16,0,Credit Card,-1,
+2087,"Aug 05, 2026",Sophie Muller,sophie.muller@gmail.com,egypt,Electronics,Headphones,3,72.94,5,Paypal,7,
+2174,2025-12-04,Mona Johnson,mona.johnson@yahoo.com,egypt,Electronics,Headphones,2,60.87,0,Debit Card,3,5
+2021,19/03/2025,raj singh,raj.singh@gmail.com,UK,Clothing,Jeans,1,43.3,10,Credit Card,2,1
+2387,"Jul 07, 2026",Aisha Ali,aisha.ali@yahoo.com,UAE,Home ,Desk Lamp,2,31.93,25,Debit Card,3,3
+1700,"Feb 17, 2025",Yusuf Ibrahim,,United Arab Emirates,Home,Bedding Set,3,95.76,5,Debit Card,13,1
+2035,2025-09-06,Hans Mohamed,hans.mohamed@outlook.com,India,sports,Football,3,24.87,25,credit card,2,3
+1163,07-21-2025,OMAR PATEL,omar.patel@gmail.com,IN,Sports,Dumbbells,2,48.5,25,Credit Card,6,3
+2001,16/02/2026,mona smith,mona.smith@yahoo.com,uae,Electronics,Smartwatch,1,154.35,20,credit card,13,4
+1703,2025-11-06,RAJ ROSSI,raj.rossi@outlook.com,Eygpt,Home,Bedding Set,6,84.34,0,cash on delivery,4,4
+1461,2025-12-08,Omar Garcia,omar.garcia@gmail.com,usa,Electronics,Smartwatch,1,139.52,10,Cash on Delivery,2,3
+1990,2026-03-30,JOHN ALI,john.ali@gmail.com,US,HOME,Coffee Maker,3,60.88,0,Credit Card,3,5
+2332,10-07-2025,Layla Hassan,layla.hassangmail.com,DE,Sports,Football,1,2747.0,0,Credit Card,2,5
+2105,06-28-2026,Aisha Brown,aisha.brown@yahoo.com,IN,Electronics,Tablet,1,$293.34,10,Debit Card,9,4
+2321,2026-01-07,Fatima Mohamed,fatima.mohamed@gmail.com,DE,Clothing,Sneakers,2,67.55,10,credit card,6,1
+1980,09/04/2026,Maria Johnson,maria.johnson@outlook.com,IN,Home,Bedding Set,5,$70.05,25,Credit Card,4,5
+1213,02/07/2026,Mona Mohamed,mona.mohamed@outlook.com,uk,Electronics,Tablet,2,324.98,5,cash on delivery,4,
+2193,07-15-2026,Hans Muller,,usa,HOME,Desk Lamp,1,32.86,0,Debit Card,5,5
+2491,"Aug 26, 2025",  Fatima Lopez ,fatima.lopez@outlook.com,uae,Home,Desk Lamp,6,25.94,20,Credit Card,6,5
+1451,30/04/2026,Emily Hassan,emily.hassan@gmail.com,United States,clothing,Sneakers,1,83.99,0,PayPal,2,5
+1920,03-30-2025,Omar Muller,omar.muller@gmail.com,United Kingdom,Sports,Football,2,$29.47,20,Debit Card,5,4
+2449,11-04-2025,Omar Chen,,uae,Home ,Bedding Set,1,94.76,10,cash on delivery,14,4
+2250,02-19-2026,Noah Brown,noah.brown@outlook.com,Egypt,electronics,Tablet,2,287.7,5,cash on delivery,3,4
+1244,"May 06, 2025",Raj Singh,raj.singh@yahoo.com,uae,ELECTRONICS,Smartwatch,2,181.01,0,Credit Card,4,3
+2017,29/03/2025,Aisha Johnson,aisha.johnson@outlook.com,Egypt,Clothng,Sneakers,3,73.04,0,Cash on Delivery,3,4
+1827,15/11/2025,Wei Ali,,United Arab Emirates,Electronics,Tablet,5,350.25,20,Paypal,1,5
+1448,"May 24, 2025",Fatima Hassan,fatima.hassan@yahoo.com,United Arab Emirates,home,Bedding Set,1,86.04,10,cash on delivery,5,3
+2262,2026-02-04,Ahmed Brown,ahmed.brown@outlook.com,Germany,Sports,Dumbbells,5,35.73,0,Cash on Delivery,3,3
+1386,"May 09, 2025",MONA ALI,mona.ali@outlook.com,India,Sports,Dumbbells,5,39.57,0,cash on delivery,4,4
+2274,2025-08-26,  Emily Johnson ,emily.johnson@yahoo.com,United Arab Emirates,electronics,Headphones,3,74.2,20,PayPal,4,3
+1670,15/02/2026,layla patel,layla.patel@gmail.com,IN,Home ,Coffee Maker,2,66.32,10,Cash on Delivery,4,3
+2270,"Jul 19, 2026",Omar Patel,omar.patel@outlook.com,india,ELECTRONICS,Smartwatch,2,134.44,0,credit card,4,3
+1702,2026-01-08,Noah Muller,noah.muller@gmail.com,india,Sports,Yoga Mat,1,24.8,0,Credit Card,11,3
+1335,2025-06-15,LAYLA MULLER,layla.muller@outlook.com,India,Clothing,Sneakers,2,64.14,10,cash on delivery,4,4
+1478,06-09-2025,Priya Lopez,priya.lopez@yahoo.com,Germany,Sports,Tent,5,102.68,15,Credit Card,3,3
+1010,08/06/2025,Aisha Johnson,,UK,Electronics,Webcam,4,47.3,0,Credit Card,2,4
+2084,10-18-2025,fatima hassan,fatima.hassan@gmail.com,Egypt,Electronics,Webcam,3,$44.51,0,Debit Card,7,4
+1901,2026-07-15,Noah Singh,noah.singh@gmail.com,United Arab Emirates,Sport,Yoga Mat,,23.47,0,credit card,7,2
+2410,01-17-2025,liam mohamed,liam.mohamed@outlook.com,usa,Sports,Dumbbells,5,37.37,0,credit card,3,5
+1941,2025-05-26,Layla Rossi,layla.rossi@gmail.com,United States,Clothing,Jeans,1,43.25,15,Credit Card,3,5
+2096,05-31-2026,Carlos Singh,carlos.singh@outlook.com,Germany,Home,Desk Lamp,1,29.18,10,Debit Card,4,3
+1762,08-22-2026,Fatima Chen,fatima.chen@yahoo.com,uae,Clothing,Jeans,2,46.99,25,PayPal,5,5
+2275,27/07/2026,Fatima Garcia,fatima.garcia@outlook.com,United Arab Emirates,HOME,Bedding Set,4,,15,Cash on Delivery,5,3
+1483,06-08-2025,Emily Johnson,emily.johnson@gmail.com,US,Sports,Tent,1,139.43,10,Cash on Delivery,4,5
+2431,"Jun 25, 2026",Noah Muller,noah.muller@gmail.com,Eygpt,Home ,Desk Lamp,6,26.72,0,credit card,7,3
+1561,04/06/2026,JOHN ALI,john.ali@gmail.com,DE,Home,Bedding Set,6,$83.29,0,Debit Card,5,2
+1955,21/11/2025,Hans Ibrahim,hans.ibrahim@outlook.com,india,Sports,Tent,2,,0,PayPal,3,5
+1583,08-04-2026,  Aisha Ali ,aisha.ali@outlook.com,EG,Electronics,Webcam,2,45.56,20,cash on delivery,4,1
+2019,"Apr 08, 2026",Ahmed Khan,ahmed.khan@yahoo.com,UAE,Home ,Blender,1,$47.99,0,Paypal,1,5
+2052,02-17-2025,Sara Muller,sara.muller@yahoo.com,US,Home,Bedding Set,6,75.81,15,Paypal,6,4
+1997,2025-08-29,Raj Khan,raj.khanoutlook.com,India,Clothing,Jeans,5,44.3,0,Cash on Delivery,3,5
+1514,2025-01-02,Ahmed Lopez,ahmed.lopez@gmail.com,UK,Clothing,Jeans,2,49.71,5,cash on delivery,12,2
+1870,18/08/2026,Priya Rossi,priya.rossi@outlook.com,usa,Electronics,Smartwatch,1,,5,PayPal,7,3
+1029,"Aug 20, 2025",Sophie Ibrahim,sophie.ibrahim@outlook.com,India,Electronics,Smartwatch,,,0,Paypal,2,3
+1849,12-06-2025,Sara Ali,sara.ali@outlook.com,UK,Clothing,Sneakers,4,75.77,10,Credit Card,6,3
+1495,05-12-2025,Raj Lopez,raj.lopez@outlook.com,uae,Clothing,Jeans,1,,0,Cash on Delivery,3,2
+1745,2025-10-06,Mona Ibrahim,mona.ibrahim@outlook.com,US,Sports,Tent,1,$119.17,25,Paypal,7,5
+2341,"Jun 28, 2025",HANS ROSSI,hans.rossi@gmail.com,US,Clothing,Jacket,,86.79,25,Paypal,7,5
+1184,10-06-2025,  Raj Muller ,raj.muller@gmail.com,UK,Sports,Tent,,115.06,5,Credit Card,3,3
+2373,23/06/2025,Sophie Muller,sophie.muller@yahoo.com,United States,Clothing,Jacket,1,107.32,5,Credit Card,8,5
+1808,2026-08-03,Priya Khan,priya.khan@outlook.com,Egypt,Home,Bedding Set,3,95.84,10,credit card,-1,5
+2353,11/05/2025,Karim Lopez,karim.lopez@outlook.com,germany,Electronics,Webcam,5,51.13,25,Credit Card,4,4
+1794,2026-07-04,  Omar Mohamed ,,UK,Electronics,Smartwatch,2,177.5,0,Debit Card,4,3
+1365,04/03/2025,Fatima Khan,fatima.khan@outlook.com,india,Sports,Tent,1,131.15,0,Paypal,2,3
+1926,"Nov 22, 2025",sara lopez,sara.lopez@gmail.com,uae,clothing,Jacket,1,107.76,0,cash on delivery,3,5
+2136,2025-03-17,Raj Hassan,raj.hassan@yahoo.com,EG,Electonics,Smartwatch,2,167.67,20,Debit Card,2,3
+1821,2026-03-14,noah ali,noah.ali@outlook.com,United Arab Emirates,Electronics,Webcam,2,51.49,15,credit card,3,5
+1504,"Aug 03, 2026",Karim Brown,karim.brown@outlook.com,IN,Electonics,Headphones,3,53.82,15,Credit Card,5,5
+2328,"Jul 23, 2026",RAJ JOHNSON,raj.johnson@outlook.com,uae,Sports,Football,1,$23.57,15,credit card,3,5
+1925,2026-04-11,Maria Patel,maria.patel@yahoo.com,india,Clothing,Jeans,3,44.34,0,Paypal,7,4
+2433,28/02/2026,Sophie Ibrahim,sophie.ibrahim@gmail.com,Eygpt,Electronics,Webcam,500,$44.34,10,PayPal,4,4
+1112,02-12-2026,Priya Muller,priya.muller@outlook.com,IN,CLOTHING,Jacket,1,83.93,5,credit card,12,3
+2075,07-21-2025,RAJ HASSAN,raj.hassan@yahoo.com,US,Sports,Tent,2,149.36,15,Paypal,3,
+1807,2026-08-21,Ahmed Lopez,,Germany,Clothing,Jacket,2,117.05,0,Cash on Delivery,1,4
+1554,05-29-2025,Raj Singh,raj.singh@gmail.com,usa,Electronics,Webcam,6,54.1,0,cash on delivery,5,4
+1173,10-19-2025,Noah Rossi,noah.rossi@outlook.com,DE,Electronics,Tablet,2,294.4,0,Cash on Delivery,4,4
+1429,2025-11-21,  Raj Patel ,raj.patel@outlook.com,EG,Electronics,Smartwatch,1,148.48,25,Debit Card,2,2
+2204,"Mar 18, 2026",maria johnson,,UAE,Home,Bedding Set,2,79.27,25,credit card,1,5
+2371,"Apr 22, 2025",Aisha Singh,aisha.singh@outlook.com,egypt,clothing,Jeans,1,55.02,0,cash on delivery,2,4
+2157,06-20-2025,Raj Smith,raj.smith@gmail.com,USA,Electronics,Webcam,2,50.54,5,Credit Card,-1,4
+1164,02/09/2025,Priya Smith,priya.smith@gmail.com,usa,Home,Desk Lamp,2,26.25,0,Credit Card,3,3
+1299,03-28-2025,FATIMA MOHAMED,fatima.mohamed@gmail.com,EG,sports,Football,6,22.16,0,PayPal,3,
+1040,25/07/2025,Raj Ibrahim,raj.ibrahim@outlook.com,US,Sports,Football,1,28.72,0,Cash on Delivery,4,2
+2415,2025-09-08,Sophie Khan,sophie.khan@yahoo.com,Egypt,Electronics,Headphones,2,66.75,0,credit card,11,4
+1828,2025-07-26,Karim Khan,karim.khan@outlook.com,Egypt,Electronics,Tablet,1,276.15,10,cash on delivery,10,4
+2266,06-02-2025,Aisha Garcia,aisha.garcia@gmail.com,Egypt,Sports,Dumbbells,1,42.86,5,Cash on Delivery,3,
+1576,"Feb 09, 2026",Priya Khan,priya.khan@outlook.com,uae,Sports,Football,2,,25,Cash on Delivery,2,1
+2323,2026-01-28,Layla Brown,,India,Sports,Yoga Mat,1,23.87,10,Credit Card,8,1
+1452,11-16-2025,Priya Ali,priya.ali@gmail.com,United Kingdom,sports,Tent,,125.52,0,credit card,5,4
+1537,05-07-2026,Hans Garcia,hans.garcia@yahoo.com,United States,Electronics,Tablet,4,324.45,15,credit card,10,5
+2467,11-22-2025,Fatima Rossi,fatima.rossi@outlook.com,uae,Electronics,Tablet,2,306.63,25,Credit Card,7,3
+1829,"Apr 18, 2025",John Muller,john.muller@yahoo.com,EG,Electronics,Tablet,2,380.21,15,credit card,8,5
+2198,06-07-2026,Priya Chen,priya.chen@yahoo.com,UK,ELECTRONICS,Smartwatch,2,165.21,0,PayPal,3,2
+1415,02/01/2026,Noah Ibrahim,noah.ibrahim@yahoo.com,US,home,Coffee Maker,3,73.84,10,Debit Card,7,5
+1210,05-11-2026,Yusuf Mohamed,yusuf.mohamed@yahoo.com,United Kingdom,sports,Tent,,$125.64,5,Cash on Delivery,6,5
+2066,2025-10-22,Emily Muller,emily.muller@gmail.com,uk,Sports,Football,4,25.76,15,Credit Card,1,4
+1964,2026-02-17,Liam Rossi,liam.rossi@yahoo.com,uk,Electronics,Tablet,4,295.88,0,Credit Card,8,4
+2384,04-28-2025,Maria Smith,maria.smith@gmail.com,Egypt,Electronics,Tablet,4,389.36,5,PayPal,4,4
+1642,"Jul 10, 2026",Karim Patel,karim.patel@outlook.com,uk,Electronics,Headphones,2,$57.81,25,Debit Card,12,5
+2279,"Aug 10, 2026",  Sophie Singh ,,United Arab Emirates,ELECTRONICS,Headphones,3,70.22,25,Debit Card,3,4
+1426,12-11-2025,Mona Johnson,mona.johnson@yahoo.com,DE,ELECTRONICS,Headphones,5,64.28,10,credit card,8,5
+1275,02-23-2025,Maria Khan,maria.khan@outlook.com,IN,Electronics,Headphones,2,57.09,10,Credit Card,12,5
+1947,06/07/2026,Aisha Mohamed,aisha.mohamed@outlook.com,IN,Electronics,Webcam,4,39.98,0,Cash on Delivery,2,
+1473,"Mar 24, 2025",Ahmed Lopez,ahmed.lopez@gmail.com,EG,Electronics,Webcam,4,48.19,0,Cash on Delivery,4,5
+2134,2025-09-26,Priya Rossi,,Eygpt,sports,Tent,2,104.09,,Cash on Delivery,8,3
+2218,09/07/2026,Karim Ibrahim,karim.ibrahim@gmail.com,Eygpt,CLOTHING,Jeans,4,47.69,0,cash on delivery,6,4
+2201,"Oct 03, 2025",OMAR PATEL,omar.patel@gmail.com,US,Home,Bedding Set,1,83.37,,Debit Card,3,5
+1800,2026-06-06,  Wei Singh ,wei.singh@yahoo.com,India,Home,Blender,2,67.13,0,Debit Card,4,4
+2172,"Apr 11, 2025",SOPHIE CHEN,sophie.chen@outlook.com,UAE,ELECTRONICS,Webcam,1,47.39,0,PayPal,2,3
+1057,"Aug 08, 2026",Sophie Muller,sophie.muller@yahoo.com,United States,Clothing,Jacket,2,82.73,15,credit card,5,2
+2460,17/07/2025,HANS MOHAMED,hans.mohamed@gmail.com,egypt,Sports,Football,2,23.44,5,Credit Card,6,2
+1571,06-21-2026,Liam Hassan,liam.hassan@outlook.com,US,CLOTHING,T-Shirt,3,19.63,20,Paypal,2,4
+1011,"Mar 25, 2025",Mona Mohamed,mona.mohamed@yahoo.com,US,Sports,Dumbbells,1,$44.75,15,Credit Card,10,5
+1666,2026-05-09,Yusuf Ali,yusuf.ali@gmail.com,UK,Clothing,T-Shirt,3,$18.49,0,cash on delivery,4,5
+1595,2026-03-19,Priya Muller,priya.muller@gmail.com,DE,Electronics,Smartwatch,5,177.57,25,PayPal,-1,4
+2101,01-06-2026,Noah Chen,noah.chen@gmail.com,United States,Sports,Dumbbells,1,38.74,0,Debit Card,7,4
+1698,"Jul 26, 2026",FATIMA ALI,fatima.ali@gmail.com,Germany,Home ,Desk Lamp,1,34.07,10,Paypal,10,4
+2402,"Apr 02, 2025",EMILY SMITH,emily.smith@outlook.com,United Arab Emirates,Electronics,Headphones,1,51.09,10,PayPal,3,3
+1599,2025-01-05,Hans Hassan,hans.hassan@yahoo.com,United States,Electronics,Tablet,2,293.55,0,Debit Card,6,1
+1732,10-02-2025,Carlos Lopez,carlos.lopez@yahoo.com,Great Britain,Sports,Tent,1,148.19,5,PayPal,9,
+2479,"Jun 08, 2026",Mona Ibrahim,mona.ibrahim@outlook.com,United States,Sports,Yoga Mat,2,20.54,10,credit card,4,5
+2391,2026-01-06,Yusuf Ibrahim,yusuf.ibrahim@outlook.com,UAE,Sports,Football,1,21.6,25,Paypal,2,4
+1381,2025-05-24,MONA KHAN,mona.khan@yahoo.com,UAE,Sports,Football,2,26.37,15,cash on delivery,4,5
+1397,"May 08, 2025",Emily Mohamed,,Egypt,sports,Football,6,$22.56,0,Cash on Delivery,9,5
+1701,01-16-2025,raj muller,raj.muller@yahoo.com,usa,sports,Dumbbells,2,40.21,0,Credit Card,5,4
+1357,05-10-2026,WEI JOHNSON,wei.johnson@outlook.com,UK,Sports,Tent,1,$104.76,25,credit card,3,4
+2225,"May 01, 2026",Sara Hassan,sara.hassan@gmail.com,uk,Electronics,Tablet,2,375.85,15,PayPal,3,4
+1224,"Apr 26, 2026",Priya Ibrahim,priya.ibrahim@outlook.com,uk,Clothing,T-Shirt,2,,10,Credit Card,6,4
+1906,2025-10-22,Sara Singh,,germany,Electronics,Webcam,3,46.77,0,cash on delivery,4,4
+2447,19/03/2026,Yusuf Hassan,yusuf.hassan@yahoo.com,EG,Home,Coffee Maker,1,66.61,20,Debit Card,11,4
+2235,"Jul 03, 2025",KARIM JOHNSON,karim.johnson@gmail.com,uk,Clothing,Jacket,1,$116.94,,Cash on Delivery,5,5
+1712,2025-01-10,Raj Ibrahim,raj.ibrahim@yahoo.com,United Arab Emirates,Electronics,Headphones,1,72.35,0,Cash on Delivery,14,4
+2461,08-20-2026,Sara Rossi,sara.rossi@outlook.com,india,Electronics,Webcam,1,52.46,20,Debit Card,3,3
+1786,"Apr 20, 2026",Emily Chen,emily.chen@outlook.com,india,Home,Bedding Set,1,85.73,10,Credit Card,3,5
+1919,"Aug 08, 2026",Emily Johnson,emily.johnson@gmail.com,EG,SPORTS,Football,500,,25,Paypal,3,4
+2246,2026-01-10,Ahmed Garcia,ahmed.garcia@yahoo.com,germany,Home,Bedding Set,3,97.25,5,Cash on Delivery,5,5
+1175,05-03-2026,Noah Johnson,noah.johnson@yahoo.com,usa,Clothing,Jeans,4,51.49,5,cash on delivery,3,5
+2480,08-09-2026,Omar Muller,omar.muller@gmail.com,USA,Sports,Dumbbells,3,39.58,10,credit card,8,2
+1471,"Aug 29, 2025",Raj Smith,raj.smith@gmail.com,EG,Clothing,Jeans,6,52.05,20,Paypal,5,4
+1911,07-04-2026,Fatima Hassan,fatima.hassan@yahoo.com,india,Sports,Dumbbells,2,48.14,0,Cash on Delivery,8,5
+1156,06-07-2025,Karim Hassan,karim.hassan@outlook.com,DE,Home,Desk Lamp,1,32.58,5,PayPal,11,4
+1752,04-07-2026,Maria Mohamed,maria.mohamed@yahoo.com,uae,CLOTHING,Jeans,2,42.29,20,Credit Card,2,5
+1791,2025-02-23,SARA ALI,sara.ali@outlook.com,India,CLOTHING,Jacket,3,86.97,20,cash on delivery,6,3
+1852,"Oct 08, 2025",Liam Smith,liam.smith@outlook.com,Germany,Clothing,T-Shirt,2,$21.71,25,credit card,7,3
+1581,2026-05-10,Maria Khan,maria.khan@gmail.com,Eygpt,Home,Bedding Set,5,95.22,10,PayPal,5,4
+1403,"May 21, 2026",LAYLA SINGH,layla.singh@gmail.com,Egypt,Home,Blender,1,48.2,5,Paypal,9,5
+1635,"Jan 24, 2025",Priya Singh,priya.singh@gmail.com,Germany,Electronics,Smartwatch,1,184.75,0,Credit Card,3,5
+2181,"Jan 20, 2025",wei khan,wei.khan@outlook.com,United Kingdom,Home,Coffee Maker,,60.91,10,Cash on Delivery,4,
+1493,08-03-2025,Noah Mohamed,noah.mohamed@gmail.com,India,Clothing,Jacket,1,114.15,,Paypal,-1,
+1037,2026-03-21,layla khan,,EG,Home,Bedding Set,1,81.78,20,PayPal,5,5
+2337,2026-07-20,Sophie Singh,sophie.singh@outlook.com,USA,Home,Blender,1,62.98,0,Credit Card,3,5
+1934,"Apr 07, 2025",SOPHIE MOHAMED,sophie.mohamed@gmail.com,Germany,Home,Bedding Set,1,68.86,5,Debit Card,7,4
+2401,"Apr 03, 2026",Carlos Johnson,carlos.johnson@outlook.com,India,Clothing,Sneakers,3,85.23,0,cash on delivery,2,4
+1523,13/03/2025,Karim Brown,karim.brown@gmail.com,Egypt,Electronics,Webcam,1,$47.57,0,cash on delivery,6,
+1667,2025-06-12,Maria Patel,,EG,Sports,Tent,3,129.09,25,credit card,4,5
+1077,11-25-2025,Sara Ibrahim,sara.ibrahim@outlook.com,UAE,Clothing,Sneakers,1,84.2,,PayPal,14,4
+1755,"Jul 23, 2026",Omar Ibrahim,omar.ibrahim@gmail.com,uk,Clothing,Jacket,1,107.19,5,credit card,2,3
+1899,"Apr 03, 2025",HANS MULLER,hans.muller@yahoo.com,India,Home ,Blender,1,50.69,5,Paypal,3,4
+2233,"Mar 03, 2026",mona johnson,mona.johnson@yahoo.com,UAE,Clothing,Jacket,2,99.93,20,PayPal,4,4
+1616,2026-04-27,  Yusuf Johnson ,yusuf.johnson@outlook.com,india,ELECTRONICS,Smartwatch,1,135.05,0,Paypal,10,5
+1095,06/09/2025,fatima smith,fatima.smith@yahoo.com,usa,Home,Coffee Maker,3,63.04,15,cash on delivery,3,3
+1720,"Jul 31, 2026",Liam Rossi,liam.rossi@gmail.com,india,Home,Blender,,55.45,5,PayPal,4,5
+1307,06/02/2026,Liam Ali,liam.ali@gmail.com,United Arab Emirates,Electronics,Smartwatch,1,139.31,0,PayPal,5,2
+2104,2026-02-15,Fatima Mohamed,fatima.mohamed@yahoo.com,Eygpt,HOME,Blender,2,50.95,,PayPal,3,3
+2252,"Jul 14, 2025",Noah Hassan,noah.hassan@yahoo.com,uae,clothing,Sneakers,1,74.4,20,cash on delivery,7,4
+1212,2026-05-01,john khan,john.khan@yahoo.com,Great Britain,Sports,Yoga Mat,1,26.05,15,Cash on Delivery,5,
+1831,"Sep 15, 2025",hans muller,hans.muller@gmail.com,Eygpt,Sports,Yoga Mat,1,26.62,,PayPal,5,5
+1045,06-18-2026,Sophie Singh,sophie.singh@gmail.com,DE,Electronics,Webcam,2,51.07,0,Cash on Delivery,3,3
+2486,"Apr 17, 2025",Wei Mohamed,wei.mohamed@gmail.com,Eygpt,Clothing,Jacket,6,91.29,20,cash on delivery,4,4
+1545,"Mar 13, 2025",FATIMA BROWN,fatima.brown@yahoo.com,USA,Clothing,Sneakers,,63.95,10,cash on delivery,3,2
+1343,"Nov 17, 2025",MONA PATEL,mona.patel@gmail.com,germany,Home,Bedding Set,5,93.52,0,Cash on Delivery,5,4
+1398,03-23-2025,HANS MOHAMED,hans.mohamed@yahoo.com,UAE,Home,Desk Lamp,1,24.13,0,Credit Card,2,5
+1766,"Feb 11, 2026",Carlos Smith,carlos.smith@outlook.com,United Kingdom,Sports,Tent,3,$124.76,0,Paypal,-1,4
+1963,04-11-2026,JOHN BROWN,john.brown@gmail.com,India,Electronics,Webcam,1,42.25,0,credit card,6,3
+1218,23/12/2025,Priya Ali,priya.ali@outlook.com,UAE,Home,Coffee Maker,2,65.67,5,credit card,5,5
+1455,2025-07-18,Liam Rossi,liam.rossi@yahoo.com,IN,Home,Desk Lamp,2,34.33,0,Paypal,2,5
+1961,29/04/2025,Noah Ibrahim,noah.ibrahim@outlook.com,UAE,HOME,Blender,3,53.76,25,PayPal,10,3
+1694,"Feb 10, 2026",Hans Brown,hans.brown@gmail.com,US,home,Bedding Set,5,97.34,10,Credit Card,3,2
+2100,2025-08-11,Raj Ali,raj.aliyahoo.com,United Kingdom,Sports,Yoga Mat,3,22.7,15,Cash on Delivery,8,
+2307,2025-10-13,John Singh,john.singh@outlook.com,india,HOME,Coffee Maker,3,65.4,0,Paypal,11,2
+1475,2026-07-01,Sophie Khan,sophie.khan@gmail.com,UAE,Home,Coffee Maker,2,73.88,25,credit card,4,2
+2277,"Mar 19, 2026",  John Johnson ,john.johnsonoutlook.com,Germany,Home,Desk Lamp,,24.17,5,Debit Card,5,4
+2306,2025-12-02,Raj Khan,raj.khan@yahoo.com,Great Britain,Sports,Yoga Mat,5,21.39,20,credit card,8,3
+1728,"Mar 28, 2025",NOAH LOPEZ,noah.lopez@outlook.com,uk,Electronics,Webcam,1,55.63,5,credit card,6,4
+1241,2026-06-01,Yusuf Brown,yusuf.brown@outlook.com,USA,Electronics,Webcam,1,$55.35,10,credit card,3,5
+2482,05/04/2025,John Muller,john.muller@yahoo.com,india,Home,Coffee Maker,2,62.85,10,Debit Card,4,
+1263,2025-11-30,Sophie Singh,sophie.singh@outlook.com,Eygpt,Electronics,Tablet,1,320.35,0,Cash on Delivery,7,2
+1923,25/02/2026,Priya Hassan,priya.hassan@gmail.com,United States,Sports,Yoga Mat,5,,0,Paypal,6,4
+1185,2025-08-27,John Hassan,john.hassan@yahoo.com,germany,sports,Yoga Mat,4,,0,credit card,2,5
+2311,01-23-2025,Yusuf Lopez,yusuf.lopez@gmail.com,india,Electronics,Headphones,6,66.02,0,Paypal,8,5
+1793,2026-04-08,Sophie Hassan,sophie.hassan@outlook.com,uk,Electronics,Tablet,1,373.74,,Cash on Delivery,7,3
+1160,01/07/2026,John Patel,john.patel@outlook.com,uk,Electronics,Smartwatch,1,134.89,20,credit card,5,5
+1692,"Jul 05, 2026",Karim Patel,karim.patel@gmail.com,Germany,Clothing,Jacket,3,105.26,0,Credit Card,4,1
+1806,07-17-2025,Fatima Brown,,egypt,Sports,Tent,1,135.33,0,Debit Card,7,1
+1128,04-06-2025,Karim Mohamed,karim.mohamedoutlook.com,usa,Clothing,T-Shirt,1,16.03,5,Credit Card,4,4
+1837,18/04/2026,Maria Patel,maria.patel@gmail.com,United Arab Emirates,Home,Coffee Maker,2,$75.35,0,Paypal,4,4
+2030,2026-06-14,Raj Mohamed,raj.mohamed@gmail.com,Eygpt,Electonics,Webcam,4,42.05,15,Paypal,4,3
+2230,2025-03-25,Mona Rossi,mona.rossi@gmail.com,United Kingdom,Home,Coffee Maker,3,60.79,15,Cash on Delivery,12,3
+1755,"Jul 23, 2026",Omar Ibrahim,omar.ibrahim@gmail.com,uk,Clothing,Jacket,1,107.19,5,credit card,2,3
+2441,"Aug 03, 2025",Hans Garcia,hans.garcia@outlook.com,egypt,Electronics,Smartwatch,1,167.39,0,PayPal,4,2
+2123,2026-05-13,Mona Ali,mona.ali@outlook.com,EG,Clothing,Jacket,1,103.98,0,credit card,5,5
+2090,2025-12-17,Carlos Chen,,United Kingdom,ELECTRONICS,Smartwatch,2,160.66,0,PayPal,6,3
+1846,"Jun 11, 2025",Emily Brown,emily.brown@gmail.com,Germany,Home,Desk Lamp,3,27.14,20,credit card,2,5
+1358,2026-02-25,hans hassan,hans.hassan@outlook.com,uk,Home,Coffee Maker,2,78.45,10,Credit Card,2,4
+1434,"Jun 27, 2026",yusuf lopez,yusuf.lopez@outlook.com,EG,Home,Desk Lamp,1,34.93,15,cash on delivery,11,5
+1875,2026-03-06,Yusuf Ibrahim,yusuf.ibrahim@gmail.com,Germany,CLOTHING,Sneakers,1,70.87,0,PayPal,5,5
+1780,"Jun 17, 2025",JOHN KHAN,john.khan@yahoo.com,Egypt,Clothing,Jacket,1,101.07,0,credit card,7,
+1301,2025-10-03,Maria Muller,maria.muller@gmail.com,egypt,CLOTHING,Jacket,-1,101.29,5,Credit Card,5,4
+2447,19/03/2026,Yusuf Hassan,yusuf.hassan@yahoo.com,EG,Home,Coffee Maker,1,66.61,20,Debit Card,11,4
+2000,2025-12-31,Layla Chen,layla.chen@yahoo.com,india,Sports,Tent,1,143.75,5,Cash on Delivery,4,3
+1161,16/09/2025,Layla Smith,layla.smith@outlook.com,india,Electronics,Tablet,1,357.98,5,Debit Card,6,4
+1280,02/08/2025,Fatima Muller,fatima.muller@outlook.com,EG,Sports,Tent,5,137.32,0,PayPal,4,2
+1188,"May 09, 2025",Maria Lopez,maria.lopez@outlook.com,DE,Clothing,T-Shirt,1,20.26,0,cash on delivery,3,1
+1496,06-17-2026,John Lopez,john.lopez@outlook.com,Eygpt,Electonics,Smartwatch,,186.27,0,Debit Card,8,3
+2354,30/06/2026,Karim Khan,karim.khangmail.com,USA,Home,Bedding Set,1,71.74,15,Paypal,7,4
+2352,05-23-2026,  Carlos Patel ,,UK,Electronics,Headphones,1,58.06,0,credit card,1,3
+1272,05/05/2026,Wei Smith,wei.smith@yahoo.com,germany,Clothing,Sneakers,5,84.04,5,Debit Card,1,1
+1886,2026-08-21,Mona Johnson,,United Kingdom,HOME,Bedding Set,2,$76.80,0,Credit Card,7,4
+2338,2025-10-19,Omar Johnson,omar.johnson@yahoo.com,IN,Clothing,T-Shirt,1,17.35,15,PayPal,2,5
+1524,2025-08-18,MONA BROWN,mona.brown@outlook.com,IN,Sports,Football,1,28.11,5,Paypal,6,4
+1015,04-17-2026,Aisha Rossi,aisha.rossi@gmail.com,germany,HOME,Desk Lamp,,34.63,20,Credit Card,6,5
+1717,"Mar 26, 2026",Wei Hassan,wei.hassan@gmail.com,uae,Clothing,Jeans,2,50.17,10,Credit Card,3,5
+1101,2025-03-06,Raj Smith,raj.smith@gmail.com,DE,Home,Coffee Maker,2,71.14,15,Credit Card,4,4
+1748,2025-12-27,Noah Khan,noah.khan@yahoo.com,germany,Sports,Yoga Mat,1,24.96,20,Credit Card,12,4
+1408,26/07/2026,Aisha Khan,,UK,Electronics,Webcam,2,43.75,0,Paypal,1,3
+2154,"Jun 20, 2025",Priya Khan,priya.khan@gmail.com,egypt,Electronics,Tablet,5,394.18,25,Credit Card,2,4
+2365,2026-01-13,  Raj Ali ,raj.ali@outlook.com,UK,Clothing,Jeans,1,40.65,15,PayPal,5,5
+1809,2026-02-21,  John Rossi ,john.rossi@yahoo.com,United States,Home,Blender,1,48.79,0,cash on delivery,3,3
+2483,"Oct 24, 2025",Sophie Ibrahim,,United States,Electonics,Tablet,1,321.59,0,PayPal,7,5
+2376,2025-12-15,Emily Singh,emily.singh@outlook.com,uae,Electonics,Smartwatch,3,152.22,0,PayPal,5,4
+1754,"Aug 04, 2026",Aisha Chen,aisha.chen@gmail.com,Egypt,Clothng,Jacket,3,84.8,5,Credit Card,7,4
+1601,12/05/2025,Mona Ali,,USA,electronics,Webcam,1,40.64,0,cash on delivery,5,5
+1332,07-26-2025,Hans Ali,hans.ali@yahoo.com,germany,Sports,Dumbbells,3,,0,PayPal,7,4
+1804,2025-10-14,Ahmed Hassan,ahmed.hassan@yahoo.com,UK,Clothing,Jeans,6,$43.12,5,Cash on Delivery,8,4
+2128,"Feb 20, 2025",Karim Khan,karim.khan@outlook.com,india,Electronics,Tablet,1,316.37,5,cash on delivery,4,5
+1690,"Jun 18, 2025",Omar Smith,omar.smith@gmail.com,usa,Home,Blender,3,56.21,20,Paypal,8,4
+1328,03-09-2025,KARIM LOPEZ,karim.lopez@gmail.com,Germany,Clothing,Jacket,2,117.19,20,Debit Card,6,5
+1187,"Aug 30, 2025",liam hassan,liam.hassan@yahoo.com,USA,Electronics,Webcam,1,50.64,0,Credit Card,3,
+2217,"Jan 30, 2025",Layla Patel,layla.patel@outlook.com,india,Electronics,Tablet,,355.96,5,PayPal,3,3
+1060,03/03/2026,Omar Brown,omar.brown@gmail.com,IN,Electronics,Webcam,1,$53.97,20,Credit Card,13,3
+1611,"Oct 30, 2025",Raj Khan,raj.khan@outlook.com,egypt,Electronics,Webcam,2,45.35,0,Credit Card,2,3
+1427,01-16-2025,Wei Ali,wei.ali@outlook.com,EG,Home,Bedding Set,3,89.1,0,cash on delivery,2,4
+1759,2025-03-11,Yusuf Muller,yusuf.muller@gmail.com,DE,Home,Bedding Set,3,$75.97,0,Credit Card,3,4
+1517,"Mar 13, 2026",YUSUF CHEN,yusuf.chen@gmail.com,DE,SPORTS,Football,,26.23,10,Debit Card,7,5
+2331,2026-06-12,Carlos Chen,carlos.chen@yahoo.com,Germany,HOME,Blender,1,51.14,20,Paypal,9,5
+2268,"Feb 05, 2025",Aisha Patel,aisha.patel@gmail.com,USA,Electronics,Headphones,1,70.33,10,Debit Card,4,4
+1891,2026-05-15,Priya Patel,priya.patel@outlook.com,India,Electronics,Headphones,2,65.39,10,Credit Card,8,2
+1031,"May 28, 2026",Sophie Ali,sophie.ali@yahoo.com,Egypt,CLOTHING,T-Shirt,3,22.5,10,Cash on Delivery,5,5
+1024,2025-09-06,Aisha Rossi,aisha.rossi@gmail.com,EG,SPORTS,Football,2,2194.0,0,PayPal,8,5
+2125,"Apr 02, 2026",omar garcia,omar.garcia@gmail.com,India,Electronics,Headphones,5,52.06,20,cash on delivery,7,5
+1747,04-17-2026,Mona Brown,mona.brown@yahoo.com,United States,Home,Blender,1,49.29,20,Credit Card,3,3
+1564,11/06/2025,Karim Brown,,Egypt,clothing,T-Shirt,1,17.96,25,cash on delivery,6,5
+2131,2025-11-25,Sara Lopez,sara.lopez@gmail.com,egypt,Sports,Tent,,132.29,25,Paypal,2,4
+1021,"Jan 21, 2025",Hans Hassan,hans.hassan@yahoo.com,DE,Clothing,Sneakers,2,65.64,0,Paypal,4,5
+2281,"Jun 05, 2026",Omar Hassan,omar.hassan@outlook.com,US,Sports,Tent,4,143.38,10,cash on delivery,8,5
+2210,01-23-2025,Omar Smith,omar.smith@gmail.com,United Kingdom,Home,Coffee Maker,2,70.11,0,Credit Card,6,3
+1647,05-17-2026,Fatima Rossi,fatima.rossi@gmail.com,United Arab Emirates,Home ,Blender,1,46.92,0,PayPal,9,5
+2255,"Nov 22, 2025",omar smith,omar.smith@outlook.com,Egypt,Electronics,Smartwatch,3,179.31,5,credit card,9,4
+2212,30/03/2025,Priya Ali,priya.ali@gmail.com,UK,Clothing,T-Shirt,2,19.3,0,Credit Card,5,5
+1491,2025-05-08,Emily Brown,emily.brown@outlook.com,USA,SPORTS,Football,1,28.75,5,Credit Card,3,
+1088,15/08/2025,Ahmed Garcia,ahmed.garcia@outlook.com,United States,Home,Blender,4,55.11,25,credit card,5,5
+1741,21/07/2026,Raj Singh,raj.singh@gmail.com,DE,SPORTS,Football,1,26.59,20,Paypal,4,4
+2388,2025-06-13,Liam Mohamed,liam.mohamed@gmail.com,United States,Electronics,Tablet,5,363.95,10,Cash on Delivery,10,4
+1506,07-15-2026,Fatima Muller,fatima.muller@gmail.com,uk,Clothng,Jacket,1,112.24,0,cash on delivery,6,4
+1638,19/05/2026,layla singh,layla.singh@outlook.com,IN,Home,Coffee Maker,3,75.64,25,Credit Card,3,4
+1577,2025-07-23,Carlos Chen,carlos.chen@gmail.com,UAE,Home,Coffee Maker,1,61.61,5,Paypal,9,3
+1300,2026-02-04,Liam Smith,liam.smith@yahoo.com,Egypt,CLOTHING,Jeans,2,51.79,,Credit Card,4,
+2012,28/09/2025,Raj Chen,raj.chen@yahoo.com,UK,Electronics,Tablet,2,,15,Credit Card,3,4
+1389,09-28-2025,  Yusuf Singh ,,uk,home,Blender,6,67.85,5,Cash on Delivery,5,4
+1598,2025-11-22,  Emily Mohamed ,emily.mohamed@gmail.com,IN,ELECTRONICS,Tablet,3,$388.01,0,Debit Card,9,5
+1802,05/02/2025,Aisha Johnson,aisha.johnson@outlook.com,usa,Sports,Football,,30.87,5,Credit Card,-1,3
+1202,29/05/2025,Liam Ali,liam.ali@outlook.com,USA,Home,Coffee Maker,,80.24,10,Debit Card,2,3
+1833,02/05/2025,Mona Rossi,mona.rossi@yahoo.com,USA,home,Desk Lamp,4,$32.04,10,cash on delivery,8,4
+1411,09-06-2025,John Mohamed,,Germany,Sport,Yoga Mat,3,22.77,25,Credit Card,8,2
+2137,05-09-2025,Fatima Singh,fatima.singh@gmail.com,DE,CLOTHING,Jacket,1,83.16,10,PayPal,2,2
+1904,03-28-2025,Wei Patel,wei.patel@yahoo.com,Great Britain,electronics,Smartwatch,1,160.57,0,credit card,1,5
+2083,"Nov 06, 2025",AHMED GARCIA,ahmed.garcia@gmail.com,DE,electronics,Tablet,2,365.38,25,Cash on Delivery,6,5
+1500,"Mar 08, 2026",sophie lopez,sophie.lopezyahoo.com,IN,Home,Blender,2,67.06,0,Cash on Delivery,2,4
+1507,13/06/2025,liam hassan,liam.hassan@outlook.com,uae,Home,Blender,3,55.51,5,cash on delivery,2,5
+1936,2025-11-28,Emily Patel,emily.patel@yahoo.com,US,Home,Bedding Set,,96.0,0,PayPal,3,5
+1472,"Nov 22, 2025",Maria Rossi,maria.rossi@yahoo.com,United States,Sports,Football,4,,,Debit Card,6,5
+1288,01-03-2026,noah singh,,Germany,Clothing,T-Shirt,2,19.35,15,Cash on Delivery,7,5
+2298,2025-12-07,Sara Brown,sara.brown@gmail.com,uk,Sport,Tent,5,132.12,10,credit card,4,5
+2185,2025-06-24,Hans Khan,hans.khan@outlook.com,UK,Home,Blender,6,51.7,15,cash on delivery,7,4
+2485,07-01-2026,Sophie Mohamed,sophie.mohamed@yahoo.com,UK,Electronics,Headphones,2,63.27,0,Credit Card,-1,5
+2292,2025-08-09,Carlos Smith,carlos.smith@gmail.com,Germany,Home,Blender,2,56.06,0,Credit Card,2,4
+1341,"Jun 22, 2025",Layla Khan,layla.khan@gmail.com,uae,ELECTRONICS,Headphones,3,61.44,0,Paypal,10,4
+1648,19/08/2026,WEI MULLER,wei.muller@yahoo.com,uk,Sports,Yoga Mat,1,21.58,0,PayPal,3,3
+1810,"Apr 02, 2026",Emily Chen,emily.chen@gmail.com,United Arab Emirates,Home,Desk Lamp,1,26.32,20,Debit Card,2,4
+1876,10-15-2025,Carlos Lopez,carlos.lopez@yahoo.com,uk,Sports,Yoga Mat,1,19.41,10,credit card,8,5
+1449,19/05/2025,Priya Patel,priya.patel@gmail.com,Germany,ELECTRONICS,Tablet,1,,0,PayPal,5,4
+2191,26/11/2025,  Emily Ali ,emily.ali@outlook.com,USA,Sports,Dumbbells,3,44.41,0,PayPal,9,1
+1788,"Aug 08, 2026",Carlos Garcia,carlos.garcia@outlook.com,DE,Electronics,Smartwatch,2,139.21,20,Debit Card,2,5
+2081,27/09/2025,Omar Rossi,omar.rossi@yahoo.com,US,Home,Coffee Maker,1,80.26,10,Paypal,2,4
+1067,08/05/2025,aisha smith,aisha.smith@outlook.com,india,Electronics,Tablet,5,297.13,10,cash on delivery,2,4
+2453,2026-04-25,Liam Lopez,liam.lopez@outlook.com,DE,Home,Desk Lamp,2,$30.14,5,PayPal,4,4
+2314,06/06/2025,Layla Chen,layla.chen@yahoo.com,usa,Electronics,Tablet,1,399.79,0,credit card,1,3
+1600,07/10/2025,  Hans Brown ,hans.brown@yahoo.com,US,home,Blender,2,55.65,10,Paypal,3,
+1336,19/12/2025,  Wei Patel ,wei.patel@outlook.com,usa,Electonics,Headphones,3,52.68,20,credit card,6,5
+2190,"Aug 15, 2026",  Carlos Smith ,carlos.smith@gmail.com,uae,Electronics,Headphones,1,72.63,0,Paypal,10,4
+1298,01-26-2025,raj singh,raj.singh@outlook.com,IN,Electonics,Smartwatch,,172.53,0,Cash on Delivery,2,5
+1634,"Oct 16, 2025",Emily Hassan,emily.hassan@yahoo.com,DE,clothing,Jeans,2,44.45,0,PayPal,7,4
+1334,03-23-2026,Noah Brown,noah.brown@outlook.com,United Arab Emirates,SPORTS,Dumbbells,1,37.88,15,cash on delivery,6,5
+1588,05/02/2026,NOAH ALI,noah.ali@yahoo.com,DE,Sport,Football,4,25.75,20,PayPal,6,5
+2149,2026-06-11,John Ali,john.aligmail.com,India,Clothing,Jacket,1,106.06,0,Paypal,7,5
+2071,"Nov 02, 2025",Hans Ibrahim,hans.ibrahim@yahoo.com,germany,Home,Blender,1,57.3,10,Paypal,5,5
+2005,19/12/2025,  Emily Smith ,emily.smith@gmail.com,Egypt,Sports,Dumbbells,1,48.18,25,PayPal,6,1
+1735,31/12/2025,john ibrahim,john.ibrahim@yahoo.com,india,Home,Blender,4,51.35,10,credit card,7,3
+2363,28/01/2025,AHMED CHEN,ahmed.chen@gmail.com,India,Electonics,Headphones,1,59.65,0,Debit Card,12,4
+1445,"Oct 26, 2025",Omar Johnson,omar.johnson@outlook.com,uae,Clothing,Sneakers,2,59.98,20,PayPal,11,5
+1570,"Sep 05, 2025",Karim Smith,,United Arab Emirates,Sports,Tent,1,123.42,0,Cash on Delivery,4,
+1584,08-29-2025,Maria Mohamed,maria.mohamed@yahoo.com,Germany,Electronics,Headphones,3,,,cash on delivery,5,4
+1533,2025-11-23,ahmed muller,ahmed.muller@gmail.com,egypt,Clothing,T-Shirt,1,21.52,0,Debit Card,7,4
+1070,"Apr 24, 2026",AISHA KHAN,aisha.khan@yahoo.com,US,Electronics,Headphones,2,5775.0,25,PayPal,3,1
+2018,07/08/2025,Priya Ali,priya.ali@gmail.com,Eygpt,Clothing,Jeans,2,41.07,5,Paypal,4,5
+1538,"Nov 21, 2025",John Chen,john.chen@yahoo.com,United States,Clothing,Jeans,1,39.96,0,Cash on Delivery,3,3
+2389,2026-02-04,Aisha Lopez,aisha.lopez@outlook.com,Eygpt,Home,Bedding Set,2,82.09,25,Credit Card,7,4
+1753,13/09/2025,Layla Hassan,,USA,Sports,Yoga Mat,1,22.91,15,PayPal,3,4
+1456,01-04-2025,Wei Brown,wei.brown@yahoo.com,Eygpt,Electronics,Headphones,1,73.03,0,cash on delivery,3,4
+1422,2026-01-24,RAJ KHAN,raj.khan@yahoo.com,DE,Clothing,T-Shirt,4,18.45,15,Credit Card,4,4
+1297,"Jan 22, 2026",Karim Smith,karim.smith@outlook.com,United Arab Emirates,Clothing,Jacket,,84.14,20,credit card,4,5
+1607,08-12-2025,  Layla Hassan ,layla.hassan@outlook.com,uae,sports,Dumbbells,5,35.5,0,Paypal,2,3
+1486,03/11/2025,Raj Ali,raj.ali@yahoo.com,uk,ELECTRONICS,Smartwatch,1,173.83,15,PayPal,11,4
+2377,22/12/2025,Maria Mohamed,maria.mohamed@outlook.com,egypt,Clothing,Jeans,1,39.61,25,Cash on Delivery,11,
+1988,"Jun 11, 2025",Emily Khan,emily.khan@yahoo.com,US,HOME,Desk Lamp,4,30.95,0,Credit Card,2,
+2310,"Jun 19, 2025",Sara Lopez,sara.lopez@yahoo.com,uk,Clothing,T-Shirt,1,,20,Paypal,4,4
+2342,"Jul 03, 2026",Yusuf Patel,yusuf.patel@yahoo.com,United Arab Emirates,Sports,Dumbbells,,35.2,15,Credit Card,3,3
+1430,01-04-2026,Yusuf Ibrahim,yusuf.ibrahim@yahoo.com,egypt,Home,Desk Lamp,1,27.06,0,Paypal,2,3
+1084,19/02/2025,Sara Chen,sara.chen@outlook.com,egypt,Home,Blender,3,64.7,15,Debit Card,5,5
+1418,2025-07-16,Mona Hassan,,USA,Home,Coffee Maker,4,70.03,15,Debit Card,3,5
+1318,07-11-2026,Ahmed Muller,ahmed.muller@yahoo.com,DE,Electronics,Webcam,6,50.02,0,Credit Card,8,3
+1325,"Dec 01, 2025",HANS KHAN,hans.khan@outlook.com,Germany,Sports,Football,1,29.67,0,Paypal,5,
+2107,"Apr 29, 2026",Emily Ibrahim,emily.ibrahim@yahoo.com,EG,Clothing,Jacket,3,102.31,0,Credit Card,5,
+1056,2026-06-24,Liam Ibrahim,liam.ibrahim@gmail.com,United States,Sports,Yoga Mat,3,22.32,5,Paypal,12,4
+1655,12/04/2026,Emily Ibrahim,emily.ibrahim@yahoo.com,uk,Sports,Dumbbells,4,40.06,0,Debit Card,3,4
+2478,04/01/2026,Wei Muller,wei.muller@gmail.com,Great Britain,Clothing,Sneakers,2,64.89,5,credit card,7,5
+2319,2025-02-24,Mona Rossi,mona.rossi@yahoo.com,United Kingdom,Sports,Tent,2,103.58,0,Paypal,7,1
+2159,2026-06-10,Karim Garcia,karim.garcia@yahoo.com,United States,Electonics,Headphones,500,$56.04,25,Paypal,2,3
+2403,31/05/2025,AHMED SINGH,ahmed.singh@outlook.com,germany,Clothing,Jacket,2,86.72,25,Credit Card,-1,4
+1819,"May 20, 2025",Maria Muller,maria.muller@outlook.com,United States,Home,Coffee Maker,1,55.7,0,Paypal,5,5
+1182,04-24-2026,raj khan,raj.khan@outlook.com,DE,Sports,Football,500,30.34,5,Credit Card,7,4
+1604,19/07/2026,Layla Garcia,layla.garcia@outlook.com,uae,Home,Coffee Maker,2,55.78,0,Cash on Delivery,3,3
+2188,"Mar 27, 2025",Aisha Ali,aisha.ali@outlook.com,United Arab Emirates,Electronics,Smartwatch,5,141.8,5,Cash on Delivery,8,5
+1251,2026-05-18,Aisha Rossi,aisha.rossi@yahoo.com,Egypt,CLOTHING,Jacket,2,92.16,25,Debit Card,2,
+1740,2025-12-25,HANS CHEN,hans.chen@gmail.com,India,Sport,Tent,,$139.82,0,cash on delivery,8,3
+2361,11/08/2026,AISHA KHAN,aisha.khan@outlook.com,UAE,Electronics,Headphones,3,63.28,10,Credit Card,3,3
+1591,"Aug 17, 2025",Wei Garcia,wei.garcia@gmail.com,india,Sports,Football,1,21.29,5,Debit Card,11,4
+1393,2026-07-14,Emily Brown,,egypt,Clothing,Jacket,1,85.11,15,cash on delivery,2,2
+1058,04-07-2026,AHMED CHEN,ahmed.chen@outlook.com,EG,Clothing,T-Shirt,1,17.59,15,PayPal,-1,3
+2355,"Feb 01, 2025",Mona Singh,,uae,Electronics,Tablet,4,38418.0,15,PayPal,5,5
+1987,06-17-2025,Emily Chen,emily.chen@gmail.com,United Arab Emirates,Home,Desk Lamp,-1,24.55,10,credit card,10,4
+1869,2025-11-27,aisha mohamed,,uae,Sports,Yoga Mat,2,23.5,25,credit card,1,4
+2429,09-30-2025,Noah Muller,noah.muller@outlook.com,United Kingdom,Home,Bedding Set,1,97.89,0,Paypal,4,3
+1609,20/07/2025,Carlos Smith,carlos.smith@gmail.com,USA,Electonics,Smartwatch,3,149.5,,Cash on Delivery,8,4
+1516,03-09-2025,maria lopez,maria.lopez@yahoo.com,UK,Sports,Yoga Mat,1,26.16,15,Paypal,10,4
+1680,30/06/2026,Karim Hassan,karim.hassan@gmail.com,usa,Electonics,Webcam,4,38.65,0,cash on delivery,3,3
+2140,20/04/2025,Fatima Patel,fatima.patel@outlook.com,United Arab Emirates,Home,Desk Lamp,1,23.85,5,Paypal,2,
+2126,2026-02-05,Fatima Johnson,fatima.johnson@gmail.com,uae,Home,Desk Lamp,,29.71,20,cash on delivery,10,1
+1574,06-30-2025,Raj Khan,raj.khan@gmail.com,USA,Electronics,Headphones,3,57.46,0,cash on delivery,7,4
+2444,2025-08-25,Priya Rossi,priya.rossi@yahoo.com,usa,Sports,Yoga Mat,,24.55,5,Cash on Delivery,2,4
+2248,"Aug 08, 2026",Wei Chen,wei.chen@outlook.com,United Kingdom,Home,Bedding Set,2,8491.0,,cash on delivery,14,3
+1641,05-23-2025,Mona Chen,mona.chen@outlook.com,IN,Home,Blender,2,56.21,10,cash on delivery,7,5
+2221,26/03/2026,Raj Ali,raj.ali@outlook.com,Egypt,Sports,Tent,1,,0,Cash on Delivery,8,
+1340,"Aug 28, 2025",Fatima Patel,fatima.patel@gmail.com,DE,ELECTRONICS,Webcam,1,43.54,0,Cash on Delivery,8,5
+1474,"Sep 08, 2025",maria muller,maria.muller@yahoo.com,india,Clothing,Jeans,6,46.57,0,Paypal,7,5
+2474,"Jun 09, 2025",Liam Muller,liam.muller@gmail.com,United States,Electonics,Smartwatch,1,152.56,25,Credit Card,5,2
+1684,08-04-2026,Omar Lopez,omar.lopez@yahoo.com,Egypt,Electronics,Smartwatch,3,170.84,0,Paypal,8,
+1912,2025-05-16,Layla Chen,layla.chen@yahoo.com,germany,Home,Coffee Maker,2,72.55,20,Debit Card,-1,5
+1945,14/01/2026,Maria Chen,maria.chen@outlook.com,germany,Sports,Tent,3,136.54,15,PayPal,3,4
+2171,"Aug 10, 2026",Noah Brown,noah.brown@yahoo.com,United Arab Emirates,Home,Coffee Maker,3,72.57,0,Paypal,4,4
+1181,"Jun 20, 2025",LAYLA ALI,,DE,Electronics,Headphones,1,57.3,20,Cash on Delivery,3,
+2103,2025-03-13,Sara Khan,sara.khan@yahoo.com,Germany,Clothing,T-Shirt,6,18.23,0,Credit Card,3,3
+1518,06-27-2025,SARA BROWN,sara.brown@yahoo.com,India,Sports,Dumbbells,3,42.14,0,Cash on Delivery,10,2
+2034,"Sep 18, 2025",yusuf ibrahim,yusuf.ibrahim@gmail.com,UAE,sports,Yoga Mat,2,19.77,5,Debit Card,5,3
+1501,18/07/2025,  Noah Ali ,noah.ali@yahoo.com,uae,clothing,Jeans,3,46.23,15,Cash on Delivery,1,2
+2111,2025-01-08,Noah Hassan,noah.hassan@outlook.com,DE,Clothing,T-Shirt,1,19.75,0,PayPal,1,5
+2025,01-17-2026,Hans Johnson,hans.johnson@gmail.com,DE,HOME,Desk Lamp,1,25.66,10,Credit Card,-1,5
+2260,2026-02-15,Hans Garcia,hans.garcia@yahoo.com,egypt,Sports,Dumbbells,2,43.74,20,Cash on Delivery,2,5
+1953,10/02/2025,aisha smith,aisha.smith@gmail.com,uk,Home,Blender,1,68.67,5,Credit Card,2,2
+1597,05-21-2025,Fatima Smith,fatima.smith@yahoo.com,UK,Sports,Football,2,28.64,0,PayPal,13,4
+2265,"Feb 13, 2025",John Rossi,john.rossi@yahoo.com,india,clothing,Jacket,2,94.49,10,Cash on Delivery,7,5
+1544,2026-01-20,Yusuf Singh,yusuf.singh@gmail.com,EG,Home,Desk Lamp,1,33.69,0,PayPal,4,5
+2275,27/07/2026,Fatima Garcia,fatima.garcia@outlook.com,United Arab Emirates,HOME,Bedding Set,4,,15,Cash on Delivery,5,3
+1388,2026-05-24,Sophie Brown,sophie.brown@gmail.com,United States,Sports,Tent,4,107.5,0,PayPal,4,5
+2303,2025-09-06,Yusuf Hassan,yusuf.hassan@outlook.com,uae,Electronics,Headphones,1,51.8,5,credit card,5,
+1233,07-08-2026,Hans Brown,,UK,HOME,Desk Lamp,1,28.34,25,Debit Card,-1,5
+1036,"Apr 13, 2025",ahmed patel,,uk,Sports,Yoga Mat,4,26.2,20,Credit Card,11,4
+1443,28/02/2026,  Raj Patel ,,India,Sports,Tent,1,104.03,0,Credit Card,3,5
+2347,2025-12-02,NOAH GARCIA,noah.garcia@yahoo.com,Egypt,Electronics,Webcam,1,47.21,5,credit card,12,5
+1825,23/01/2026,LAYLA SMITH,layla.smith@outlook.com,United Arab Emirates,Clothing,Jacket,3,90.51,0,Debit Card,12,5
+1930,"Sep 11, 2025",Fatima Hassan,fatima.hassan@gmail.com,DE,Home,Coffee Maker,1,59.84,15,credit card,5,5
+1103,"Mar 02, 2026",HANS SMITH,hans.smith@gmail.com,EG,Clothing,Jacket,2,87.14,25,Cash on Delivery,5,2
+2445,"May 13, 2026",Hans Khan,hans.khan@yahoo.com,germany,Home,Bedding Set,1,79.16,0,Credit Card,3,5
+2349,12-28-2025,Sophie Patel,sophie.patel@outlook.com,Egypt,Clothng,Sneakers,5,80.48,20,Debit Card,3,5
+1986,23/07/2025,Yusuf Ali,yusuf.ali@gmail.com,United Kingdom,home,Blender,2,52.37,0,Debit Card,5,4
+1539,"Jun 13, 2025",Sara Lopez,sara.lopez@gmail.com,india,Clothing,Jeans,2,47.59,5,Paypal,4,1
+1534,2025-05-05,John Johnson,john.johnson@gmail.com,Egypt,Sport,Dumbbells,3,37.36,20,Credit Card,3,4
+1824,"Oct 28, 2025",SOPHIE ROSSI,sophie.rossi@gmail.com,UK,Electronics,Webcam,1,55.8,10,Paypal,4,4
+1675,2025-09-23,RAJ MULLER,raj.muller@yahoo.com,IN,SPORTS,Dumbbells,1,48.36,25,Cash on Delivery,12,5
+1110,13/04/2025,Layla Mohamed,layla.mohamed@yahoo.com,United States,Home,Desk Lamp,2,26.58,10,cash on delivery,7,5
+1169,2025-12-25,  Yusuf Smith ,yusuf.smith@gmail.com,IN,Sports,Football,3,$23.14,0,cash on delivery,5,2
+1050,05-21-2025,aisha lopez,aisha.lopez@yahoo.com,DE,CLOTHING,Jacket,4,,0,credit card,4,4
+1985,"Apr 16, 2025",Karim Brown,karim.brown@outlook.com,Eygpt,Electronics,Headphones,5,59.78,20,Paypal,13,4
+1691,25/07/2026,Priya Lopez,priya.lopez@yahoo.com,UK,Electronics,Webcam,3,42.83,10,cash on delivery,6,4
+1457,15/07/2025,Aisha Hassan,aisha.hassan@yahoo.com,Great Britain,Clothing,Jeans,1,,10,cash on delivery,3,4
+1371,"Apr 26, 2025",  Emily Ali ,emily.ali@yahoo.com,EG,Electronics,Headphones,1,65.51,15,PayPal,5,5
+2379,2025-12-10,Aisha Mohamed,aisha.mohamed@yahoo.com,DE,Home,Coffee Maker,1,58.58,20,Paypal,11,2
+1468,07/11/2025,Sara Lopez,sara.lopez@gmail.com,uae,CLOTHING,Jacket,1,99.81,20,PayPal,9,5
+1467,"Sep 07, 2025",Sara Ali,sara.ali@gmail.com,UAE,Sports,Yoga Mat,2,21.67,10,PayPal,4,1
+1186,"Jan 30, 2026",Maria Patel,maria.patel@gmail.com,IN,Clothing,Sneakers,6,70.4,15,Credit Card,2,5
+2300,"Jun 22, 2025",  Yusuf Khan ,yusuf.khan@outlook.com,egypt,Clothng,Sneakers,2,63.63,15,Credit Card,3,2
+1462,"Jul 18, 2026",Carlos Ibrahim,carlos.ibrahim@yahoo.com,Eygpt,Clothing,Jacket,1,109.75,15,Debit Card,9,5
+1557,2026-05-19,Hans Lopez,hans.lopez@yahoo.com,DE,Electronics,Webcam,2,50.64,15,cash on delivery,11,5
+2182,"Apr 25, 2026",SARA CHEN,sara.chen@outlook.com,US,Clothing,Sneakers,3,74.13,0,cash on delivery,-1,5
+1783,08-25-2025,Aisha Garcia,aisha.garcia@yahoo.com,Eygpt,SPORTS,Football,,27.9,20,Debit Card,8,4
+1369,2025-01-13,FATIMA CHEN,fatima.chen@gmail.com,egypt,Clothng,T-Shirt,5,17.23,0,cash on delivery,7,1
+1132,2025-03-10,Fatima Brown,fatima.brown@yahoo.com,Eygpt,Electronics,Webcam,2,4094.0,0,Credit Card,10,4
+1271,07-15-2026,SOPHIE PATEL,sophie.patel@gmail.com,DE,CLOTHING,T-Shirt,2,18.18,15,Cash on Delivery,5,2
+1968,05/07/2025,Omar Lopez,omar.lopez@gmail.com,UK,clothing,Sneakers,5,70.48,0,Credit Card,4,2
+2010,11-19-2025,Noah Singh,noah.singhoutlook.com,Egypt,Sports,Dumbbells,6,39.36,0,credit card,4,5
+1631,12/07/2026,  Yusuf Singh ,yusuf.singh@outlook.com,DE,Electonics,Smartwatch,2,128.4,20,cash on delivery,2,5
+1232,"Mar 24, 2025",  Aisha Singh ,aisha.singhoutlook.com,US,Sports,Yoga Mat,,24.25,0,cash on delivery,9,
+2417,13/07/2026,Aisha Singh,aisha.singh@outlook.com,USA,Sports,Yoga Mat,4,18.92,5,Credit Card,3,5
+2139,"Dec 29, 2025",Wei Lopez,wei.lopez@gmail.com,DE,Home,Desk Lamp,1,28.9,5,Debit Card,3,5
+1333,"Jan 20, 2026",omar lopez,omar.lopez@yahoo.com,Egypt,Home,Coffee Maker,2,65.77,20,credit card,12,
+1949,16/08/2026,Fatima Rossi,fatima.rossi@yahoo.com,USA,Sports,Dumbbells,2,45.97,10,PayPal,1,4
+2437,24/08/2026,Karim Garcia,,United Kingdom,Electronics,Smartwatch,4,147.96,,PayPal,9,4
+2243,01/03/2026,  Karim Mohamed ,karim.mohamed@yahoo.com,US,HOME,Bedding Set,2,81.27,15,credit card,3,4
+2280,2026-04-26,Noah Lopez,noah.lopez@yahoo.com,germany,Electronics,Headphones,1,53.78,0,Cash on Delivery,8,4
+2175,2025-09-13,John Khan,john.khan@gmail.com,DE,Sports,Yoga Mat,1,26.67,0,PayPal,9,4
+1228,2025-01-11,Omar Hassan,omar.hassan@outlook.com,US,Home,Blender,2,47.5,0,Paypal,10,5
+1660,01-17-2026,Emily Johnson,emily.johnson@yahoo.com,egypt,electronics,Tablet,1,397.18,20,cash on delivery,6,5
+2263,01-18-2025,Karim Rossi,karim.rossi@yahoo.com,USA,Electonics,Headphones,5,72.2,10,Debit Card,10,5
+2146,"Feb 02, 2026",Omar Garcia,omar.garcia@gmail.com,Eygpt,Sports,Tent,2,146.99,15,Cash on Delivery,4,4
+1636,2025-06-17,  Fatima Ali ,fatima.ali@yahoo.com,United Arab Emirates,Clothing,Sneakers,2,73.38,15,Credit Card,4,3
+2357,11/12/2025,Liam Garcia,liam.garcia@gmail.com,IN,Sports,Tent,6,124.46,0,PayPal,6,5
+1488,"Mar 31, 2025",Karim Singh,karim.singh@gmail.com,Great Britain,Sports,Dumbbells,1,44.41,15,PayPal,4,5
+1729,30/01/2026,Yusuf Ibrahim,yusuf.ibrahim@gmail.com,usa,CLOTHING,Jacket,2,116.5,15,Debit Card,3,3
+1481,"Apr 25, 2025",Carlos Mohamed,carlos.mohamed@outlook.com,Great Britain,HOME,Coffee Maker,1,71.66,25,credit card,5,5
+2305,09/01/2025,Aisha Brown,aisha.brown@gmail.com,germany,Home,Coffee Maker,3,62.48,20,Cash on Delivery,3,5
+1560,2026-04-01,layla smith,layla.smith@outlook.com,Eygpt,Sports,Football,2,29.19,15,Cash on Delivery,6,
+2229,"Apr 13, 2026",LAYLA ROSSI,layla.rossi@outlook.com,UAE,Sports,Yoga Mat,2,$24.64,10,Paypal,2,5
+1087,"May 01, 2025",Maria Patel,maria.patel@gmail.com,uk,Sports,Tent,1,127.62,10,cash on delivery,4,5
+2077,11/08/2025,Ahmed Singh,ahmed.singh@yahoo.com,egypt,Sports,Dumbbells,-1,40.67,15,PayPal,-1,4
+1950,"Aug 04, 2026",Omar Mohamed,omar.mohamedoutlook.com,India,Clothing,Jacket,1,89.14,0,cash on delivery,11,2
+1404,10-22-2025,ahmed ali,ahmed.ali@outlook.com,UAE,Clothng,Jacket,1,$106.64,15,Debit Card,9,3
+1178,2025-08-23,  Wei Muller ,wei.muller@yahoo.com,UAE,Sports,Yoga Mat,2,20.25,15,Cash on Delivery,7,
+2162,05-02-2025,Ahmed Lopez,ahmed.lopez@outlook.com,IN,Sports,Yoga Mat,3,25.13,0,cash on delivery,3,3
+2220,"Mar 18, 2026",Wei Ali,wei.ali@yahoo.com,Germany,electronics,Webcam,-4,44.24,25,PayPal,4,1
+1910,"Apr 18, 2026",Omar Rossi,omar.rossi@outlook.com,United States,Sports,Tent,3,104.77,10,Debit Card,2,4
+1760,08-10-2025,john hassan,john.hassan@yahoo.com,IN,Electronics,Headphones,1,$61.90,0,Paypal,6,3
+1523,13/03/2025,Karim Brown,karim.brown@gmail.com,Egypt,Electronics,Webcam,1,$47.57,0,cash on delivery,6,
+1257,07-05-2025,  Fatima Chen ,fatima.chen@gmail.com,UK,Sports,Yoga Mat,2,$23.27,15,Debit Card,6,4
+2057,20/06/2025,Priya Khan,priya.khan@yahoo.com,uae,Sports,Tent,4,,25,Cash on Delivery,4,2
+2160,09/10/2025,Sophie Lopez,sophie.lopez@outlook.com,India,Electronics,Headphones,3,71.91,,PayPal,2,5
+2492,"Oct 06, 2025",Layla Lopez,layla.lopez@yahoo.com,usa,Sports,Dumbbells,2,35.68,25,credit card,3,3
+2432,09-24-2025,CARLOS ALI,carlos.ali@outlook.com,United Kingdom,Sports,Tent,1,147.11,0,cash on delivery,13,4
+2061,03-06-2025,maria hassan,maria.hassan@yahoo.com,India,Electronics,Headphones,4,65.8,20,PayPal,4,4
+1063,13/03/2026,Sophie Lopez,sophie.lopez@outlook.com,germany,Electronics,Headphones,2,67.11,0,Debit Card,11,3
+1678,22/05/2026,Emily Khan,emily.khan@outlook.com,United Arab Emirates,Home,Desk Lamp,2,32.53,20,Debit Card,3,4
+1082,2025-03-07,Omar Ibrahim,omar.ibrahim@yahoo.com,uae,sports,Football,1,31.18,20,credit card,4,5
+1100,01-24-2025,Layla Singh,layla.singh@outlook.com,US,Sports,Tent,2,113.13,,Paypal,3,5
+1730,"Apr 11, 2025",  John Singh ,john.singh@yahoo.com,uae,Sports,Football,2,23.46,5,credit card,9,5
+1053,"Apr 03, 2025",Sophie Mohamed,sophie.mohamed@outlook.com,IN,Clothing,Jacket,2,103.74,0,Debit Card,4,
+1770,02/02/2026,Mona Ibrahim,mona.ibrahim@yahoo.com,US,Home,Coffee Maker,1,71.83,20,credit card,7,5
+1140,2025-07-19,Fatima Brown,fatima.brown@gmail.com,US,sports,Tent,500,108.87,0,Cash on Delivery,7,4
+1650,08-29-2025,Fatima Smith,fatima.smith@yahoo.com,germany,Electronics,Tablet,2,382.6,20,Debit Card,7,4
+1005,04-25-2026,Raj Rossi,raj.rossi@outlook.com,india,Home,Desk Lamp,1,27.09,0,credit card,11,5
+1494,"May 28, 2025",Sara Brown,sara.brown@outlook.com,Egypt,Home ,Blender,6,48.78,,PayPal,12,4
+1983,2025-01-01,Layla Ibrahim,layla.ibrahim@yahoo.com,IN,Electronics,Headphones,2,,0,PayPal,3,4
+1264,19/03/2025,AISHA GARCIA,aisha.garcia@outlook.com,UAE,Electronics,Tablet,2,,25,Debit Card,4,4
+2296,07-09-2025,Noah Singh,noah.singh@yahoo.com,uae,Electronics,Tablet,2,387.87,5,Paypal,2,4
+2484,05-27-2026,Mona Ali,mona.ali@yahoo.com,uae,Clothing,T-Shirt,1,16.95,0,Credit Card,4,3
+2470,2025-05-27,Carlos Hassan,carlos.hassan@gmail.com,United Kingdom,Home,Desk Lamp,6,24.96,0,Debit Card,3,4
+2085,11-17-2025,Layla Chen,layla.chen@gmail.com,India,Sports,Tent,1,121.29,5,Debit Card,7,4
+1435,2026-06-06,JOHN IBRAHIM,john.ibrahim@outlook.com,germany,sports,Dumbbells,2,$42.14,0,credit card,3,4
+2153,"Jul 10, 2026",Priya Ali,priya.ali@gmail.com,United States,ELECTRONICS,Webcam,2,,0,Paypal,3,4
+2385,13/07/2025,Mona Brown,mona.brown@outlook.com,uae,SPORTS,Tent,1,$141.19,25,cash on delivery,7,4
+2370,09-22-2025,John Khan,john.khan@yahoo.com,Germany,Sports,Football,3,26.95,15,credit card,10,4
+1878,"Mar 23, 2025",Noah Muller,noah.mulleroutlook.com,DE,Home,Blender,4,49.36,25,cash on delivery,14,3
+2336,2026-02-13,FATIMA BROWN,fatima.brown@outlook.com,EG,home,Desk Lamp,3,$25.95,20,PayPal,4,5
+1438,22/03/2025,omar lopez,omar.lopez@yahoo.com,IN,Electronics,Tablet,1,386.21,0,Cash on Delivery,-1,
+1948,2025-06-20,Layla Garcia,layla.garcia@yahoo.com,UAE,Clothing,Sneakers,2,79.99,0,credit card,2,2
+1679,2026-03-16,Wei Khan,,india,Electronics,Webcam,500,40.81,15,Cash on Delivery,5,3
+1859,06-14-2025,SOPHIE ALI,sophie.ali@outlook.com,UAE,Sports,Yoga Mat,1,26.9,25,PayPal,6,4
+1442,2025-07-31,Karim Mohamed,karim.mohamed@outlook.com,Eygpt,ELECTRONICS,Tablet,3,388.77,0,PayPal,6,4
+1542,10/05/2026,Wei Lopez,wei.lopez@yahoo.com,UAE,Electronics,Tablet,3,365.88,5,Paypal,5,4
+2054,11-16-2025,Hans Khan,hans.khan@gmail.com,DE,Sports,Yoga Mat,2,21.17,20,Debit Card,4,
+1127,2025-04-21,Sara Chen,sara.chen@yahoo.com,germany,home,Coffee Maker,2,57.89,5,Debit Card,2,2
+2448,2025-10-16,Yusuf Mohamed,yusuf.mohamed@yahoo.com,UAE,Clothng,Jeans,3,51.58,15,Debit Card,4,3
+1754,"Aug 04, 2026",Aisha Chen,aisha.chen@gmail.com,Egypt,Clothng,Jacket,3,84.8,5,Credit Card,7,4
+2178,2025-01-25,liam singh,liam.singh@gmail.com,US,Home ,Desk Lamp,2,28.92,0,Credit Card,10,4
+1191,"Mar 23, 2025",Sara Lopez,sara.lopez@yahoo.com,EG,electronics,Headphones,1,71.03,5,Cash on Delivery,12,2
+1223,08-14-2026,Sara Hassan,sara.hassan@outlook.com,UAE,Clothing,Jacket,1,98.42,0,Credit Card,3,4
+1761,"Apr 15, 2025",Hans Lopez,hans.lopez@yahoo.com,India,Home,Desk Lamp,2,28.13,5,cash on delivery,5,5
+2078,2025-03-26,KARIM BROWN,,IN,Home,Bedding Set,1,71.07,0,Debit Card,3,5
+2037,07/04/2025,Sara Chen,sara.chen@gmail.com,uk,Electronics,Headphones,1,72.4,,cash on delivery,3,3
+1637,"May 25, 2025",AISHA BROWN,aisha.brown@gmail.com,egypt,Sports,Dumbbells,4,44.91,20,Credit Card,-1,2
+1253,11/06/2026,EMILY MULLER,emily.muller@gmail.com,United Arab Emirates,Home,Bedding Set,2,71.07,0,Debit Card,1,4
+1714,03-22-2025,  Layla Lopez ,layla.lopez@outlook.com,uk,Sports,Football,1,21.57,25,credit card,2,4
+2032,23/12/2025,Emily Ali,emily.ali@outlook.com,USA,Sports,Football,1,$23.93,0,Paypal,3,4
+2108,2026-04-28,AHMED LOPEZ,ahmed.lopez@gmail.com,UK,Clothing,T-Shirt,1,16.36,0,Credit Card,2,5
+2091,27/01/2026,Emily Hassan,emily.hassan@yahoo.com,US,Home,Desk Lamp,1,33.87,25,Debit Card,2,3
+1902,06/05/2026,John Johnson,,India,Home,Blender,4,63.54,25,PayPal,4,5
+1098,02-07-2025,Raj Mohamed,raj.mohamed@gmail.com,United Arab Emirates,Clothing,T-Shirt,2,19.36,20,PayPal,12,4
+1285,"May 12, 2026",Ahmed Rossi,ahmed.rossi@gmail.com,Germany,Home,Desk Lamp,4,24.95,20,Paypal,12,5
+1127,2025-04-21,Sara Chen,sara.chen@yahoo.com,germany,home,Coffee Maker,2,57.89,5,Debit Card,2,2
+1683,19/07/2026,LAYLA GARCIA,layla.garcia@yahoo.com,egypt,HOME,Blender,2,66.97,10,Cash on Delivery,5,4
+1374,05-23-2025,Sophie Smith,sophie.smith@outlook.com,United States,Clothing,T-Shirt,1,20.68,0,PayPal,4,1
+1796,2026-08-11,Priya Lopez,priya.lopez@gmail.com,EG,Home,Desk Lamp,1,33.65,25,Paypal,3,2
+1229,03/08/2026,layla patel,layla.patel@yahoo.com,United Arab Emirates,Home,Coffee Maker,3,73.25,15,credit card,3,5
+1962,2026-05-17,Karim Muller,karim.mullergmail.com,Egypt,Electronics,Tablet,1,285.1,15,Cash on Delivery,3,2
+2295,03/04/2026,Mona Muller,mona.muller@outlook.com,uk,Clothing,T-Shirt,1,18.0,0,PayPal,4,5
+1294,10/08/2026,Fatima Brown,fatima.brown@gmail.com,Great Britain,Electonics,Smartwatch,4,170.2,0,Debit Card,2,4
+1586,24/09/2025,Priya Ali,,United Kingdom,sports,Tent,2,119.22,10,Credit Card,6,5
+1777,"Feb 13, 2026",Emily Mohamed,emily.mohamed@outlook.com,Germany,Home,Blender,1,$54.31,,cash on delivery,6,4
+2085,11-17-2025,Layla Chen,layla.chen@gmail.com,India,Sports,Tent,1,121.29,5,Debit Card,7,4
+1396,2025-11-23,Liam Johnson,liam.johnson@yahoo.com,germany,Clothing,Jeans,1,40.1,0,Credit Card,5,
+1979,2026-01-16,Emily Smith,emily.smith@yahoo.com,uae,Electronics,Tablet,6,388.57,25,PayPal,8,
+2386,2025-10-12,Hans Garcia,hans.garcia@yahoo.com,Eygpt,Clothing,Sneakers,4,71.73,15,PayPal,9,5
+1965,"Feb 19, 2025",Liam Chen,liam.chen@gmail.com,Germany,Electronics,Webcam,2,43.98,0,Paypal,10,4
+2112,13/08/2026,Hans Mohamed,hans.mohamed@gmail.com,IN,Home,Bedding Set,1,,5,Credit Card,7,4
+2264,13/05/2026,Wei Patel,wei.patel@gmail.com,DE,Clothing,Jacket,1,82.47,0,Credit Card,4,4
+1372,2025-03-20,John Muller,john.muller@yahoo.com,Germany,Electronics,Webcam,1,55.52,0,Paypal,3,2
+1304,"Feb 01, 2025",Layla Lopez,layla.lopez@yahoo.com,USA,Electronics,Webcam,1,44.92,0,Cash on Delivery,3,1
+1578,04-14-2025,Noah Hassan,noah.hassan@yahoo.com,EG,Home,Coffee Maker,6,56.3,25,Paypal,2,4
+1134,11-25-2025,Yusuf Mohamed,yusuf.mohamed@gmail.com,DE,Sports,Football,2,29.46,0,Credit Card,2,5
+1431,"Jun 03, 2025",Omar Ali,omar.ali@gmail.com,uae,SPORTS,Yoga Mat,2,26.16,0,credit card,5,5
+2165,13/11/2025,Emily Mohamed,emily.mohamed@gmail.com,United Arab Emirates,home,Blender,3,47.74,15,credit card,5,4
+2147,25/07/2026,  Noah Muller ,noah.muller@yahoo.com,IN,Sports,Yoga Mat,1,19.59,15,Cash on Delivery,4,1
+1196,03-19-2026,fatima smith,fatima.smith@gmail.com,india,Home,Desk Lamp,2,28.26,0,Cash on Delivery,7,4
+1510,2025-05-12,Priya Patel,priya.patel@yahoo.com,US,Clothng,Sneakers,4,67.04,25,credit card,5,4
+1466,01-14-2026,Yusuf Lopez,yusuf.lopez@gmail.com,Great Britain,Electronics,Webcam,2,44.09,0,Cash on Delivery,4,1
+1882,09/11/2025,Sara Rossi,sara.rossi@outlook.com,egypt,Sports,Football,2,22.77,25,Credit Card,2,4
+1091,2025-03-24,Omar Chen,omar.chen@outlook.com,UAE,Electronics,Webcam,2,,15,Credit Card,5,5
+2419,2025-11-24,Liam Johnson,liam.johnson@yahoo.com,USA,Clothing,Jeans,2,38.98,0,PayPal,4,5
+2451,2026-05-31,Sara Muller,sara.muller@outlook.com,UAE,Sports,Dumbbells,4,,0,PayPal,6,2
+1916,02-03-2026,Priya Hassan,priya.hassan@gmail.com,DE,Sports,Football,6,31.13,0,Paypal,5,4
+2231,2026-07-28,  John Lopez ,john.lopez@yahoo.com,uae,Electronics,Smartwatch,,172.8,0,credit card,5,5
+2124,27/06/2025,  Wei Chen ,wei.chen@yahoo.com,EG,Sports,Dumbbells,1,39.06,0,Debit Card,4,5
+1871,2025-06-11,Carlos Patel,carlos.patel@outlook.com,egypt,Home,Bedding Set,2,89.99,0,credit card,2,4
+2427,"May 19, 2025",Maria Mohamed,maria.mohamed@yahoo.com,United Arab Emirates,Clothng,Jeans,2,49.1,20,Cash on Delivery,6,4
+1951,25/03/2025,Maria Johnson,maria.johnson@yahoo.com,germany,CLOTHING,Jacket,1,101.02,0,Debit Card,8,4
+1803,24/12/2025,Priya Rossi,priya.rossi@yahoo.com,usa,Clothing,Jacket,1,90.8,0,PayPal,10,
+1927,06/06/2025,LIAM ROSSI,liam.rossi@yahoo.com,Great Britain,Electronics,Headphones,2,64.99,25,Cash on Delivery,5,4
+1165,06-18-2026,Wei Mohamed,wei.mohamed@gmail.com,IN,Electronics,Tablet,5,320.17,20,credit card,4,5
+1034,"May 10, 2026",Maria Khan,maria.khan@yahoo.com,UAE,Electronics,Tablet,4,370.9,15,PayPal,10,4
+2456,2025-01-11,  Hans Chen ,hans.chen@gmail.com,india,Clothing,Sneakers,3,87.39,15,PayPal,6,3
+1798,01-24-2026,Maria Chen,maria.chenoutlook.com,India,Sports,Tent,-1,110.72,0,PayPal,5,4
+1767,11/06/2025,mona garcia,mona.garcia@yahoo.com,Germany,Electronics,Smartwatch,1,162.98,20,Cash on Delivery,3,3
+2418,2025-06-17,MARIA ALI,maria.ali@yahoo.com,United States,Clothing,Sneakers,1,73.34,0,credit card,4,4
+1575,2025-01-22,fatima smith,fatima.smith@yahoo.com,india,Home,Coffee Maker,,61.64,0,Cash on Delivery,6,3
+1856,"May 19, 2025",Emily Hassan,emily.hassan@yahoo.com,India,Home,Bedding Set,4,97.57,15,cash on delivery,7,2
+2173,14/02/2025,Maria Ali,maria.ali@gmail.com,germany,Clothing,Jeans,1,46.5,15,Cash on Delivery,7,3
+1651,"Dec 14, 2025",Noah Muller,noah.muller@outlook.com,India,Home,Desk Lamp,,34.64,20,Debit Card,13,
+1348,2025-01-12,layla ali,layla.ali@outlook.com,Eygpt,home,Desk Lamp,1,32.7,25,Cash on Delivery,14,5
+2028,"Jun 21, 2025",Sara Chen,,UK,SPORTS,Dumbbells,1,43.26,25,Paypal,3,4
+1771,2025-07-03,CARLOS SMITH,carlos.smith@outlook.com,india,Clothing,T-Shirt,2,17.33,0,credit card,2,5
+2072,04/12/2025,Priya Patel,priya.patel@yahoo.com,UK,Electronics,Tablet,1,396.25,0,PayPal,4,4
+2261,"Jul 16, 2026",HANS SINGH,hans.singh@yahoo.com,DE,Sports,Football,1,21.7,15,Paypal,8,4
+1758,"Mar 09, 2026",Liam Smith,liam.smith@yahoo.com,United States,Clothing,Jeans,1,47.62,,Cash on Delivery,1,
+2022,2026-02-01,Yusuf Johnson,yusuf.johnson@gmail.com,uae,Electronics,Webcam,3,56.08,0,Credit Card,4,
+2424,10-08-2025,Yusuf Khan,yusuf.khan@yahoo.com,EG,clothing,Jacket,3,102.2,0,credit card,4,4
+1546,27/08/2025,John Brown,john.brown@yahoo.com,EG,Sport,Yoga Mat,-3,24.59,0,credit card,1,4
+2450,"Jun 23, 2026",Hans Brown,,Eygpt,Sports,Football,1,28.89,10,credit card,4,5
+2065,21/05/2026,wei muller,wei.muller@yahoo.com,UK,Home ,Bedding Set,3,73.96,0,Credit Card,3,5
+2309,"Aug 22, 2026",Liam Singh,liam.singh@outlook.com,Great Britain,Sports,Yoga Mat,1,19.18,0,credit card,8,3
+1237,07/07/2026,Sophie Muller,sophie.muller@gmail.com,usa,Sports,Dumbbells,5,36.56,0,cash on delivery,6,
+1349,"Jul 24, 2026",Omar Brown,omar.brown@outlook.com,egypt,ELECTRONICS,Smartwatch,3,179.22,0,Debit Card,5,5
+2079,05-03-2026,Sophie Khan,sophie.khan@yahoo.com,Eygpt,Electronics,Tablet,3,313.75,10,Debit Card,6,5
+2412,"Jun 17, 2026",Karim Smith,karim.smith@yahoo.com,egypt,Home,Desk Lamp,2,29.63,15,Debit Card,4,2
+1826,24/03/2025,SOPHIE JOHNSON,sophie.johnson@outlook.com,uk,Clothing,T-Shirt,1,19.1,20,PayPal,5,5
+1085,"Jun 29, 2025",RAJ KHAN,raj.khan@yahoo.com,india,Sports,Tent,1,109.16,25,PayPal,3,3
+1242,20/02/2026,Noah Singh,noah.singhoutlook.com,DE,Home,Desk Lamp,3,27.12,5,Debit Card,7,2
+1552,07-27-2025,Ahmed Singh,ahmed.singh@gmail.com,Egypt,Sports,Tent,3,140.01,0,Paypal,3,2
+2093,12/08/2026,Sara Johnson,sara.johnson@outlook.com,United Arab Emirates,sports,Football,2,$27.40,0,Debit Card,5,2
+2092,"Jan 11, 2025",hans chen,hans.chen@outlook.com,US,Electronics,Webcam,2,,0,Cash on Delivery,6,3
+1143,2025-09-19,Karim Hassan,,Eygpt,Sport,Tent,1,$107.93,0,Debit Card,3,5
+1168,"Jun 01, 2026",JOHN MOHAMED,john.mohamed@yahoo.com,IN,electronics,Headphones,1,62.57,0,Cash on Delivery,9,5
+1705,"Jan 17, 2026",Sara Lopez,sara.lopez@outlook.com,United States,Home ,Coffee Maker,3,76.84,0,PayPal,10,1
+2232,08-08-2026,Sophie Ali,sophie.ali@yahoo.com,USA,Electronics,Headphones,6,55.53,25,Paypal,1,5
+1470,"Sep 19, 2025",Sara Singh,sara.singh@gmail.com,UK,Clothing,Jacket,3,92.3,,Cash on Delivery,6,1
+1975,07/08/2026,Maria Patel,maria.patel@gmail.com,IN,SPORTS,Tent,1,131.41,25,credit card,7,4
+1146,2025-10-02,Noah Rossi,noah.rossi@gmail.com,Great Britain,Sports,Tent,3,133.14,0,cash on delivery,2,5
+1830,"Jul 26, 2026",PRIYA PATEL,priya.patel@gmail.com,egypt,Sports,Yoga Mat,1,27.02,0,Cash on Delivery,5,4
+1425,2026-04-10,Ahmed Khan,ahmed.khan@yahoo.com,Egypt,HOME,Coffee Maker,4,68.13,20,cash on delivery,4,
+1613,2025-01-12,Ahmed Rossi,ahmed.rossi@gmail.com,uae,Electronics,Headphones,2,67.51,0,Credit Card,4,
+1938,2026-03-12,PRIYA JOHNSON,priya.johnson@outlook.com,Egypt,Sports,Dumbbells,1,35.37,0,Debit Card,3,5
+2297,2025-12-13,Aisha Brown,aisha.brown@outlook.com,UK,CLOTHING,Jacket,3,91.7,0,PayPal,3,4
+1380,18/03/2025,Mona Singh,mona.singh@gmail.com,UK,Sport,Yoga Mat,1,22.7,10,Paypal,2,3
+2214,2025-04-05,Priya Muller,priya.mulleryahoo.com,Egypt,Clothing,Jeans,1,52.32,5,Paypal,3,5
+1201,2025-05-21,Fatima Brown,fatima.brown@outlook.com,Germany,CLOTHING,Sneakers,5,86.68,15,Cash on Delivery,4,3
+1628,"Aug 10, 2026",Karim Mohamed,karim.mohamed@outlook.com,IN,sports,Yoga Mat,1,26.52,15,cash on delivery,5,4
+1391,02/01/2026,Maria Singh,maria.singh@yahoo.com,United Arab Emirates,Home,Desk Lamp,5,2688.0,0,PayPal,6,4
+1764,13/09/2025,raj khan,raj.khan@gmail.com,USA,Sports,Dumbbells,1,40.03,10,PayPal,5,4
+2251,27/01/2025,Mona Lopez,mona.lopez@yahoo.com,Egypt,electronics,Smartwatch,4,178.83,25,Credit Card,2,4
+1888,2025-12-21,Layla Lopez,layla.lopez@yahoo.com,india,Home ,Blender,1,60.0,,Credit Card,1,4
+1032,"Dec 23, 2025",Liam Lopez,liam.lopez@gmail.com,Great Britain,electronics,Webcam,1,39.84,0,Paypal,12,4
+2106,"Mar 11, 2026",RAJ CHEN,raj.chengmail.com,United States,Electronics,Smartwatch,5,180.76,0,Debit Card,9,2
+1256,10-12-2025,Noah Smith,noah.smith@outlook.com,Egypt,Electronics,Smartwatch,6,170.45,0,Credit Card,9,4
+1723,"Jul 15, 2026",Karim Smith,karim.smith@outlook.com,india,Home,Bedding Set,3,95.72,0,Paypal,2,5
+1971,03-07-2025,Noah Mohamed,noah.mohamed@outlook.com,United States,Electronics,Tablet,1,373.62,5,Paypal,2,3
+1289,2026-04-14,Layla Muller,,egypt,ELECTRONICS,Smartwatch,1,182.16,10,cash on delivery,6,5
+1572,31/07/2026,Omar Khan,omar.khan@gmail.com,Germany,Sports,Tent,5,136.76,0,credit card,4,4
+2060,04-16-2025,Mona Khan,mona.khan@gmail.com,IN,Electronics,Smartwatch,1,131.3,25,Credit Card,9,3
+1756,04/02/2025,Carlos Garcia,carlos.garcia@gmail.com,Egypt,Home,Blender,3,61.34,20,Paypal,4,
+1450,"Oct 19, 2025",Mona Patel,mona.patel@outlook.com,IN,Clothing,T-Shirt,1,1957.0,5,cash on delivery,3,3
+1075,05-07-2026,Raj Ibrahim,raj.ibrahim@outlook.com,uae,SPORTS,Tent,5,141.28,0,Paypal,3,3
+1555,"Jan 18, 2026",Priya Singh,priya.singh@gmail.com,UAE,Clothing,Sneakers,3,63.86,5,credit card,6,5
+1503,2026-03-08,Layla Rossi,layla.rossi@outlook.com,uae,home,Coffee Maker,1,72.59,15,Debit Card,2,2
+1410,11-05-2025,Omar Garcia,omar.garcia@outlook.com,Germany,Clothing,Sneakers,2,78.94,15,PayPal,4,4
+2044,"Apr 20, 2025",Ahmed Rossi,ahmed.rossi@yahoo.com,Great Britain,Electronics,Headphones,3,51.63,10,Credit Card,7,5
+2169,"Aug 29, 2025",  Fatima Patel ,fatima.patel@outlook.com,UAE,Sports,Dumbbells,1,41.94,10,cash on delivery,7,4
+1028,2026-05-18,Ahmed Mohamed,ahmed.mohamed@yahoo.com,EG,Sports,Yoga Mat,2,25.93,0,Debit Card,5,5
+2033,08/03/2026,Karim Ibrahim,karim.ibrahim@gmail.com,UAE,CLOTHING,Jeans,3,,15,cash on delivery,2,5
+1243,02-11-2025,Noah Smith,noah.smith@outlook.com,United States,Home,Blender,2,58.62,5,cash on delivery,7,
+2115,2026-07-01,Aisha Smith,aisha.smith@outlook.com,UAE,Electronics,Tablet,1,273.21,15,credit card,4,4
+1657,2026-08-23,Aisha Johnson,aisha.johnson@gmail.com,United Arab Emirates,Clothing,Jeans,5,44.01,10,PayPal,4,4
+2183,2026-05-20,PRIYA CHEN,priya.chen@yahoo.com,India,Clothng,T-Shirt,6,20.27,20,cash on delivery,4,5
+2004,"Jul 05, 2025",Raj Rossi,raj.rossi@yahoo.com,UAE,ELECTRONICS,Smartwatch,1,162.88,0,Cash on Delivery,7,
+2241,25/04/2026,Carlos Ali,carlos.ali@gmail.com,india,Sports,Football,3,29.23,0,PayPal,2,1
+2283,05-13-2025,Ahmed Muller,ahmed.muller@yahoo.com,EG,Sports,Football,2,30.03,10,Debit Card,3,
+1446,07/12/2025,Omar Ali,omar.ali@gmail.com,USA,Clothing,Sneakers,2,76.76,5,credit card,2,4
+1203,26/08/2025,AHMED LOPEZ,ahmed.lopez@yahoo.com,DE,Home,Blender,2,65.5,0,credit card,2,3
+1847,05-16-2026,Karim Patel,karim.patelyahoo.com,IN,Sports,Football,,29.41,,cash on delivery,14,
+1382,2026-07-29,john rossi,john.rossi@yahoo.com,egypt,Sports,Tent,1,134.12,25,PayPal,6,5
+1193,07-18-2026,Noah Khan,,UK,Clothing,Jacket,6,81.0,5,PayPal,8,1
+1522,2026-03-29,Priya Muller,,egypt,Home,Bedding Set,1,97.5,5,Cash on Delivery,9,2
+2070,"Jun 14, 2026",Priya Patel,priya.patel@yahoo.com,India,Home,Blender,1,65.95,0,Debit Card,6,5
+2002,2025-11-22,John Lopez,john.lopez@yahoo.com,Great Britain,SPORTS,Football,4,21.5,15,Cash on Delivery,11,4
+1556,2026-07-09,CARLOS HASSAN,carlos.hassan@yahoo.com,UAE,Electronics,Tablet,1,329.93,15,Paypal,6,1
+2434,23/02/2025,Hans Smith,hans.smith@outlook.com,India,Clothing,T-Shirt,1,21.96,20,Paypal,9,3
+1967,12-05-2025,Maria Rossi,maria.rossi@gmail.com,germany,Electronics,Webcam,2,41.38,20,PayPal,1,3
+1048,2026-07-25,Karim Ibrahim,karim.ibrahim@outlook.com,United Arab Emirates,Home,Bedding Set,4,68.2,20,Debit Card,2,5
+2350,"May 31, 2026",EMILY JOHNSON,emily.johnson@yahoo.com,india,Electronics,Headphones,5,56.64,0,PayPal,4,1
+1261,"Jan 21, 2026",SOPHIE HASSAN,sophie.hassan@outlook.com,UAE,Sports,Tent,3,108.46,25,Debit Card,7,4
+1267,"Feb 13, 2025",Ahmed Hassan,ahmed.hassan@gmail.com,Eygpt,Home,Desk Lamp,4,28.25,0,Debit Card,3,4
+2116,03/02/2025,Yusuf Muller,yusuf.muller@gmail.com,UK,Electronics,Tablet,1,290.98,0,Credit Card,7,3
+2340,15/07/2025,Layla Brown,,United Kingdom,CLOTHING,T-Shirt,4,17.89,0,Cash on Delivery,9,3
+2406,08-03-2026,Mona Chen,mona.chenyahoo.com,UAE,Clothing,Sneakers,1,80.33,20,Cash on Delivery,7,4
+1790,04-20-2025,Yusuf Singh,yusuf.singh@yahoo.com,Eygpt,Sports,Tent,2,146.81,20,PayPal,5,2
+2239,01-13-2025,Sophie Johnson,sophie.johnson@outlook.com,United Arab Emirates,Electronics,Webcam,2,55.34,20,Cash on Delivery,5,5
+1721,"Apr 19, 2026",Ahmed Patel,ahmed.patel@gmail.com,United Kingdom,clothing,T-Shirt,2,16.6,0,Paypal,2,5
+1555,"Jan 18, 2026",Priya Singh,priya.singh@gmail.com,UAE,Clothing,Sneakers,3,63.86,5,credit card,6,5
+2400,11/08/2025,karim garcia,karim.garcia@outlook.com,EG,Electonics,Headphones,1,55.98,5,cash on delivery,6,4
+1206,10/04/2026,  Sophie Ali ,sophie.ali@outlook.com,USA,Electronics,Headphones,2,67.95,0,Paypal,5,4
+2318,02-05-2025,Omar Rossi,omar.rossi@gmail.com,India,Home,Desk Lamp,1,24.36,10,Cash on Delivery,4,4
+2390,05-28-2026,John Mohamed,john.mohamed@yahoo.com,Eygpt,Home,Desk Lamp,2,27.02,25,Debit Card,5,4
+2027,"Jun 07, 2026",Ahmed Johnson,ahmed.johnson@outlook.com,EG,CLOTHING,Sneakers,5,78.62,5,Credit Card,4,3
+1482,2026-05-15,Liam Ibrahim,liam.ibrahim@yahoo.com,DE,Home,Desk Lamp,2,34.16,0,Paypal,3,2
+1621,"Jul 22, 2025",Carlos Smith,,Germany,Electronics,Headphones,2,73.04,25,credit card,7,4
+1118,08-31-2025,Wei Rossi,wei.rossi@yahoo.com,Great Britain,Home,Blender,1,48.39,0,credit card,2,3
+1708,2026-03-28,mona smith,mona.smith@gmail.com,india,Electronics,Headphones,1,73.97,0,Debit Card,9,4
+1585,01-11-2026,MONA ALI,,India,Electronics,Headphones,1,70.71,0,cash on delivery,9,5
+1047,03-03-2025,Layla Chen,layla.chen@outlook.com,UAE,Home,Bedding Set,2,79.25,5,cash on delivery,2,4
+1433,10-21-2025,LIAM ALI,liam.ali@yahoo.com,DE,Clothing,Jeans,1,54.03,,Debit Card,4,5
+1198,06-01-2025,Ahmed Lopez,ahmed.lopez@gmail.com,United Kingdom,Clothing,Jeans,3,48.09,25,Paypal,5,5
+2372,2025-10-11,Wei Patel,wei.patel@yahoo.com,usa,Clothing,T-Shirt,6,22.19,15,PayPal,1,3
+2006,"Sep 02, 2025",Aisha Hassan,aisha.hassan@yahoo.com,EG,Home,Coffee Maker,6,79.85,15,PayPal,9,5
+1726,"Mar 27, 2026",Sophie Lopez,sophie.lopez@outlook.com,USA,Electronics,Smartwatch,1,186.94,0,cash on delivery,4,4
+2364,29/09/2025,Liam Muller,liam.muller@gmail.com,United Arab Emirates,Home,Bedding Set,2,91.51,0,Paypal,5,5
+1860,08-12-2025,Ahmed Hassan,ahmed.hassan@gmail.com,Germany,Sports,Tent,4,133.63,0,credit card,3,5
+1246,10/11/2025,Wei Johnson,,uk,Sports,Dumbbells,1,43.9,10,PayPal,3,3
+2466,"Aug 14, 2025",emily hassan,emily.hassan@yahoo.com,India,Sports,Football,1,25.46,0,Credit Card,5,5
+1725,02/06/2025,John Smith,john.smith@yahoo.com,UAE,Clothing,Jacket,500,108.03,0,cash on delivery,4,4
+1855,03-17-2026,Layla Lopez,layla.lopez@gmail.com,IN,home,Coffee Maker,4,62.4,15,Cash on Delivery,6,5
+1757,05-25-2025,Fatima Muller,fatima.muller@gmail.com,Eygpt,Sports,Football,1,$21.89,0,PayPal,3,5
+1887,"Apr 27, 2026",Liam Ali,liam.ali@outlook.com,EG,Electronics,Webcam,6,,0,PayPal,8,4
+1532,01-20-2025,Fatima Johnson,fatima.johnson@yahoo.com,Great Britain,Home,Bedding Set,4,93.7,20,Paypal,4,4
+1162,10/11/2025,Mona Mohamed,mona.mohamed@yahoo.com,United Kingdom,Clothing,Sneakers,1,67.25,15,Debit Card,9,4
+2324,"Dec 19, 2025",Sophie Rossi,sophie.rossi@yahoo.com,uae,Sports,Dumbbells,2,45.16,0,Debit Card,2,4
+1502,2025-06-07,Liam Ibrahim,liam.ibrahim@gmail.com,Eygpt,Sport,Dumbbells,3,4802.0,25,Cash on Delivery,7,3
+1001,2025-04-25,  Wei Johnson ,wei.johnson@outlook.com,India,Sports,Yoga Mat,1,18.96,0,PayPal,5,5
+2208,11/01/2026,Sara Khan,sara.khan@outlook.com,Eygpt,Home,Desk Lamp,2,33.59,0,Paypal,2,5
+1010,08/06/2025,Aisha Johnson,,UK,Electronics,Webcam,4,47.3,0,Credit Card,2,4
+1797,"Dec 24, 2025",  Mona Johnson ,,EG,Home ,Coffee Maker,2,57.6,10,Credit Card,4,3
+1353,2025-04-18,Emily Brown,emily.brown@yahoo.com,EG,Home,Bedding Set,4,87.44,0,PayPal,3,5
+2129,07-29-2026,hans ibrahim,hans.ibrahim@yahoo.com,uk,Sports,Dumbbells,1,49.95,0,PayPal,4,
+1658,"Sep 17, 2025",Karim Patel,karim.patel@gmail.com,india,Electronics,Smartwatch,2,161.76,0,Debit Card,2,3
+1540,18/01/2026,Noah Mohamed,noah.mohamedgmail.com,United States,Home,Blender,5,66.77,25,Debit Card,7,4
+2043,2026-04-14,  Raj Brown ,raj.brown@gmail.com,uk,Clothing,Sneakers,1,65.44,10,Paypal,7,4
+2227,"Jun 11, 2026",Omar Singh,omar.singh@gmail.com,DE,Electronics,Smartwatch,2,168.49,15,Paypal,4,5
+1937,"Oct 10, 2025",Omar Lopez,omar.lopez@yahoo.com,UK,Electronics,Tablet,-2,,25,Cash on Delivery,5,
+1106,2026-04-08,Omar Chen,omar.chen@yahoo.com,germany,Home,Desk Lamp,4,33.53,0,cash on delivery,7,4
+1524,2025-08-18,MONA BROWN,mona.brown@outlook.com,IN,Sports,Football,1,28.11,5,Paypal,6,4
+2213,11/08/2025,Liam Chen,liam.chen@outlook.com,Germany,Clothing,Sneakers,2,84.17,25,Debit Card,2,4
+1390,22/11/2025,YUSUF JOHNSON,yusuf.johnson@gmail.com,DE,home,Blender,1,67.62,0,Cash on Delivery,-1,1
+2073,2025-11-22,Noah Muller,noah.muller@yahoo.com,DE,sports,Dumbbells,1,48.97,0,Debit Card,5,3
+1711,07-15-2026,Emily Lopez,emily.lopez@yahoo.com,United Arab Emirates,Sports,Dumbbells,1,42.64,0,credit card,4,4
+1396,2025-11-23,Liam Johnson,liam.johnson@yahoo.com,germany,Clothing,Jeans,1,40.1,0,Credit Card,5,
+1827,15/11/2025,Wei Ali,,United Arab Emirates,Electronics,Tablet,5,350.25,20,Paypal,1,5
+2036,2025-12-03,Yusuf Chen,yusuf.chen@gmail.com,india,Clothng,Sneakers,2,72.18,0,PayPal,2,5
+1296,11/02/2025,Layla Lopez,layla.lopez@yahoo.com,United States,SPORTS,Yoga Mat,1,26.94,10,cash on delivery,3,5
+1529,24/02/2026,Raj Brown,raj.brown@outlook.com,USA,Clothing,Sneakers,1,62.22,20,Cash on Delivery,4,4
+1865,28/10/2025,Sophie Brown,sophie.brown@outlook.com,Eygpt,SPORTS,Yoga Mat,2,23.47,15,Credit Card,9,3
+2428,2025-06-11,Layla Chen,,United Kingdom,Electronics,Tablet,1,322.99,15,PayPal,3,5
+2422,06/03/2025,Wei Hassan,wei.hassan@gmail.com,Egypt,Home,Desk Lamp,1,25.8,15,Debit Card,2,5
+1596,"Dec 13, 2025",Ahmed Lopez,ahmed.lopez@gmail.com,IN,ELECTRONICS,Smartwatch,2,155.91,,Paypal,2,5
+1330,03/12/2025,Wei Lopez,wei.lopez@gmail.com,United Arab Emirates,Electronics,Smartwatch,1,178.32,5,Paypal,3,2
+1154,02-03-2025,Sophie Ali,sophie.ali@outlook.com,uae,Sports,Dumbbells,3,42.17,10,cash on delivery,6,1
+1281,"Jul 10, 2025",YUSUF ALI,yusuf.ali@yahoo.com,uae,Clothing,Sneakers,2,74.26,0,Credit Card,3,4
+1046,2025-04-12,Raj Patel,raj.patel@yahoo.com,Great Britain,Sport,Tent,1,137.02,15,Debit Card,6,4
+1857,20/02/2026,aisha khan,aisha.khan@yahoo.com,USA,Electronics,Smartwatch,,175.08,10,Paypal,2,
+1622,2025-08-02,ahmed mohamed,ahmed.mohamed@yahoo.com,IN,Electronics,Smartwatch,1,168.8,25,cash on delivery,3,
+1850,2026-07-05,Noah Mohamed,noah.mohamed@outlook.com,US,Home,Desk Lamp,2,25.61,25,credit card,7,5
+2496,2025-08-14,Carlos Mohamed,carlos.mohamed@yahoo.com,uae,Sports,Yoga Mat,2,23.29,15,cash on delivery,3,
+1200,2025-01-23,Maria Ibrahim,maria.ibrahim@yahoo.com,EG,Home ,Bedding Set,1,88.01,10,Paypal,8,4
+1141,01/04/2025,Karim Chen,karim.chen@yahoo.com,Egypt,Clothing,Jacket,4,116.85,5,Credit Card,1,1
+1484,"Jan 06, 2025",Sara Chen,sara.chen@gmail.com,egypt,Clothing,Jacket,1,91.95,15,Paypal,4,4
+1217,2026-04-25,Sophie Garcia,sophie.garcia@outlook.com,United States,Home,Bedding Set,,80.55,15,cash on delivery,7,5
+1378,2026-05-11,SARA LOPEZ,sara.lopezyahoo.com,Great Britain,Clothing,Jacket,3,109.32,0,cash on delivery,6,2
+1078,"Oct 19, 2025",Raj Brown,raj.brown@gmail.com,USA,Home,Blender,2,62.83,0,Cash on Delivery,1,4
+2345,"Mar 24, 2025",mona mohamed,mona.mohamed@gmail.com,Great Britain,ELECTRONICS,Tablet,2,272.88,0,credit card,4,4
+2062,03/05/2025,KARIM MOHAMED,karim.mohamed@yahoo.com,india,HOME,Blender,,47.96,0,Cash on Delivery,10,5
+1699,22/05/2025,Liam Garcia,liam.garcia@outlook.com,Egypt,Electronics,Smartwatch,6,171.5,25,Credit Card,8,4
+2326,"Jun 22, 2026",Hans Johnson,hans.johnson@gmail.com,DE,Sports,Football,5,26.35,10,PayPal,4,4
+2211,2025-03-30,Layla Johnson,layla.johnson@outlook.com,uk,Sports,Yoga Mat,2,20.48,20,credit card,6,5
+1695,01-16-2025,Maria Singh,maria.singh@gmail.com,IN,home,Coffee Maker,2,76.15,20,cash on delivery,13,4
+1099,"Feb 05, 2026",Mona Patel,mona.patel@yahoo.com,Great Britain,Electonics,Headphones,3,70.95,15,Credit Card,3,4
+1231,2026-08-12,Priya Patel,priya.patel@yahoo.com,UAE,Clothng,T-Shirt,3,18.07,25,PayPal,2,4
+2133,"Jun 19, 2026",Emily Smith,emily.smith@yahoo.com,Egypt,clothing,Jeans,1,42.75,10,cash on delivery,1,4
+1069,11-23-2025,Fatima Smith,fatima.smith@outlook.com,Germany,Home,Coffee Maker,1,61.7,10,Debit Card,11,5
+1697,10/06/2025,Emily Brown,emily.brown@gmail.com,United States,Clothing,T-Shirt,1,$15.62,0,Paypal,3,5
+2253,07-26-2026,Ahmed Khan,ahmed.khan@outlook.com,United States,Clothing,Jeans,1,39.59,15,Paypal,2,3
+1579,06-18-2026,Ahmed Khan,ahmed.khan@outlook.com,uk,Electronics,Headphones,3,72.2,20,Cash on Delivery,7,1
+1444,2025-03-20,Priya Patel,,IN,Clothing,T-Shirt,3,20.6,5,Cash on Delivery,8,5
+1395,08-04-2026,Noah Ibrahim,noah.ibrahim@gmail.com,india,Sports,Football,4,27.29,15,Credit Card,4,2
+1033,2026-03-29,Carlos Garcia,carlos.garcia@yahoo.com,Egypt,Clothing,Jeans,1,43.84,20,cash on delivery,2,5
+1549,"Dec 02, 2025",Fatima Mohamed,fatima.mohamed@yahoo.com,UAE,Electronics,Headphones,4,72.23,0,Cash on Delivery,8,5
+2443,"Sep 27, 2025",Omar Ali,omar.ali@yahoo.com,United States,SPORTS,Football,4,$31.22,5,credit card,6,5
+2120,10-11-2025,Carlos Patel,carlos.patel@outlook.com,United Arab Emirates,Clothng,Sneakers,1,75.12,25,Paypal,3,5
+1086,07-28-2025,Omar Ibrahim,omar.ibrahim@yahoo.com,USA,HOME,Coffee Maker,2,72.77,0,Paypal,-1,5
+2041,14/06/2026,  Maria Garcia ,maria.garcia@yahoo.com,india,Sports,Football,2,28.57,15,PayPal,-1,3
+1676,09-24-2025,raj smith,raj.smith@gmail.com,United Kingdom,Sports,Football,1,25.63,0,PayPal,2,1
+2317,10-16-2025,Omar Rossi,,DE,Home,Blender,1,49.95,5,credit card,1,3
+2110,2025-07-26,Mona Lopez,mona.lopez@yahoo.com,India,Sports,Yoga Mat,3,22.45,10,Cash on Delivery,3,5
+2055,08-24-2026,Ahmed Brown,ahmed.brown@gmail.com,United States,Electronics,Smartwatch,1,161.96,20,Credit Card,9,5
+1663,25/03/2026,Carlos Ibrahim,carlos.ibrahim@outlook.com,usa,sports,Football,1,23.33,0,Paypal,4,5
+1038,04-16-2026,Ahmed Ibrahim,ahmed.ibrahim@yahoo.com,germany,Home,Coffee Maker,2,73.2,10,PayPal,3,4
+2068,"Jul 18, 2025",Ahmed Ibrahim,ahmed.ibrahim@outlook.com,Egypt,Clothing,T-Shirt,1,16.79,10,cash on delivery,8,4
+1030,"Oct 17, 2025",  Omar Singh ,omar.singh@yahoo.com,UAE,Sports,Yoga Mat,2,23.49,10,PayPal,8,2
+1017,30/10/2025,Carlos Chen,carlos.chen@yahoo.com,IN,home,Coffee Maker,1,69.5,10,Paypal,3,5
+1512,08-24-2026,AHMED MOHAMED,ahmed.mohamed@yahoo.com,Egypt,Sport,Dumbbells,1,45.72,0,Cash on Delivery,8,1
+1999,2025-08-14,Omar Hassan,omar.hassan@outlook.com,UAE,ELECTRONICS,Webcam,1,47.2,25,Paypal,5,3
+2494,2025-06-01,Raj Ali,raj.ali@gmail.com,IN,Clothing,Jacket,1,112.68,10,credit card,1,3
+2056,2025-08-10,Raj Chen,raj.chen@yahoo.com,United States,ELECTRONICS,Tablet,-3,330.08,15,Paypal,2,4
+1823,14/04/2025,Sophie Singh,,germany,Sport,Football,3,,0,cash on delivery,8,3
+1279,01-06-2025,Sara Singh,sara.singh@yahoo.com,uae,Clothing,Jeans,4,,10,cash on delivery,3,2
+2291,26/09/2025,Hans Smith,hans.smithoutlook.com,DE,Clothing,Sneakers,1,82.0,0,PayPal,4,5
+2148,12/02/2026,noah lopez,,usa,Electronics,Headphones,1,,0,cash on delivery,6,5
+1619,2025-07-16,Omar Khan,omar.khan@yahoo.com,IN,Electronics,Smartwatch,1,171.35,0,cash on delivery,8,3
+1917,2026-03-19,Emily Patel,emily.patel@yahoo.com,egypt,Electronics,Tablet,,388.65,0,Paypal,3,3
+2256,"Mar 02, 2025",john johnson,john.johnson@yahoo.com,DE,Electronics,Headphones,3,72.16,0,Cash on Delivery,5,4
+2226,22/03/2026,hans lopez,hans.lopez@gmail.com,uae,Electronics,Webcam,1,41.93,10,Paypal,6,4
+2138,29/03/2025,Emily Lopez,emily.lopez@yahoo.com,uk,Sports,Yoga Mat,2,23.12,10,cash on delivery,-1,5
+1090,2026-02-26,Ahmed Brown,,uae,Sports,Dumbbells,1,35.71,0,PayPal,3,4
+2381,03-06-2026,Raj Lopez,raj.lopez@outlook.com,Eygpt,SPORTS,Tent,6,132.77,10,PayPal,11,4
+2097,08/09/2025,Omar Mohamed,omar.mohamed@outlook.com,DE,Electronics,Smartwatch,3,,25,Credit Card,2,5
+2471,07/02/2025,John Johnson,john.johnson@outlook.com,germany,Sports,Yoga Mat,1,27.44,0,Debit Card,-1,4
+1149,2025-01-19,FATIMA CHEN,fatima.chenoutlook.com,IN,Home,Blender,2,61.15,15,cash on delivery,4,2
+1907,06-05-2026,Fatima Ibrahim,fatima.ibrahim@yahoo.com,Great Britain,HOME,Bedding Set,2,87.04,5,cash on delivery,2,5
+2398,"Feb 20, 2025",WEI LOPEZ,wei.lopez@outlook.com,United States,electronics,Webcam,1,,0,credit card,3,5
+1222,"May 28, 2025",YUSUF SMITH,yusuf.smith@outlook.com,uae,Sports,Dumbbells,,41.27,25,Debit Card,4,3
+2082,18/11/2025,maria rossi,maria.rossi@yahoo.com,EG,Sports,Football,1,29.58,0,credit card,6,4
+1553,"Dec 22, 2025",Emily Mohamed,emily.mohamed@yahoo.com,usa,Sport,Football,1,30.86,10,Paypal,9,4
+1220,01/01/2025,John Khan,john.khan@yahoo.com,US,Home,Bedding Set,5,97.39,15,Debit Card,14,
+2459,2025-03-07,Layla Singh,layla.singh@outlook.com,India,Clothing,Sneakers,1,71.37,20,Credit Card,6,5
+1195,12-09-2025,Yusuf Chen,yusuf.chen@gmail.com,uae,Electronics,Webcam,2,39.22,15,credit card,5,3
+2045,"Jul 10, 2026",AHMED SINGH,ahmed.singh@yahoo.com,uae,Clothing,Jeans,1,43.36,15,cash on delivery,5,4
+1081,27/07/2025,Emily Lopez,emily.lopez@yahoo.com,india,Electronics,Webcam,2,52.81,20,PayPal,4,2
+1921,2026-08-17,john ibrahim,john.ibrahim@yahoo.com,Eygpt,Home,Bedding Set,3,95.93,25,PayPal,2,5
+1536,09-15-2025,EMILY ALI,emily.ali@yahoo.com,india,Electronics,Webcam,3,38.47,0,cash on delivery,3,5
+1262,01-22-2026,AISHA LOPEZ,aisha.lopezoutlook.com,UK,Home,Coffee Maker,1,57.78,15,Debit Card,4,2
+1290,07/01/2025,Hans Lopez,hans.lopez@gmail.com,germany,clothing,Jeans,2,51.81,5,Paypal,2,4
+1310,10/08/2026,Priya Garcia,priya.garcia@yahoo.com,United States,Electronics,Headphones,2,54.06,,Credit Card,3,5
+1509,"Jul 16, 2025",Emily Rossi,emily.rossi@yahoo.com,DE,home,Bedding Set,1,93.71,15,Debit Card,4,5
+1687,11-12-2025,Maria Johnson,maria.johnsonoutlook.com,uk,SPORTS,Tent,4,139.6,0,Cash on Delivery,-1,4
+1884,2025-01-05,Hans Singh,hans.singh@outlook.com,germany,Electronics,Webcam,6,48.54,0,Paypal,7,5
+1305,2026-01-07,Wei Khan,,United Arab Emirates,Electronics,Tablet,2,344.85,5,Debit Card,6,
+2362,2026-05-02,Ahmed Johnson,ahmed.johnson@yahoo.com,US,Sports,Tent,6,,15,cash on delivery,3,3
+1158,2025-11-25,Layla Smith,layla.smith@outlook.com,United States,Sports,Yoga Mat,4,20.51,20,Debit Card,6,5
+1772,11/06/2026,Layla Patel,layla.patel@gmail.com,Germany,Clothing,T-Shirt,500,15.75,5,Debit Card,7,4
+1568,"Apr 21, 2025",Yusuf Chen,yusuf.chen@gmail.com,Egypt,Electronics,Tablet,2,285.76,0,Cash on Delivery,7,
+2438,"Apr 25, 2026",Ahmed Ibrahim,ahmed.ibrahim@gmail.com,EG,Clothing,Sneakers,,6413.0,10,Debit Card,8,3
+1183,"May 19, 2026",Aisha Hassan,aisha.hassan@yahoo.com,india,Clothng,Sneakers,2,84.2,5,Paypal,2,5
+1854,15/05/2025,Omar Brown,omar.brown@outlook.com,United Arab Emirates,Electronics,Smartwatch,6,$171.66,10,Debit Card,7,4
+1551,07-25-2026,Wei Hassan,wei.hassan@yahoo.com,USA,Sports,Tent,,103.44,25,Cash on Delivery,4,
+1405,"Dec 27, 2025",Mona Hassan,,EG,Clothing,Jeans,3,51.84,0,Paypal,-1,5
+1230,07/02/2026,hans ali,hans.ali@yahoo.com,DE,Home,Desk Lamp,-1,24.19,10,Cash on Delivery,7,
+1327,06/03/2025,Layla Muller,layla.muller@outlook.com,DE,Electronics,Tablet,2,313.3,5,credit card,-1,
+1867,02-04-2025,Sara Johnson,sara.johnson@yahoo.com,India,Clothng,T-Shirt,2,18.15,5,Debit Card,1,4
+2009,2025-12-12,Noah Hassan,,UAE,clothing,Jacket,1,95.98,0,credit card,2,
+1136,09/08/2026,  Maria Singh ,maria.singh@gmail.com,Egypt,Sports,Dumbbells,2,44.36,0,PayPal,3,4
+1041,01-15-2025,Raj Ali,raj.ali@outlook.com,DE,Home,Desk Lamp,2,,15,Cash on Delivery,10,3
+2086,06/07/2026,WEI MULLER,wei.muller@gmail.com,egypt,electronics,Headphones,1,57.53,25,Paypal,10,4
+1685,05/03/2025,Karim Brown,karim.brown@outlook.com,United Kingdom,Sports,Dumbbells,,35.6,15,Debit Card,4,2
+1515,2026-04-01,Karim Hassan,karim.hassan@gmail.com,UK,Home,Blender,1,59.73,0,Debit Card,4,4
+1440,08-26-2025,Hans Khan,hans.khan@yahoo.com,UK,Clothing,T-Shirt,4,22.23,10,Cash on Delivery,4,4
+1406,"Dec 08, 2025",Layla Garcia,layla.garcia@outlook.com,Germany,Clothing,Jacket,1,99.67,20,Debit Card,4,5
+1931,2025-06-19,PRIYA SINGH,priya.singh@outlook.com,UK,Clothing,Jacket,3,112.59,,Paypal,6,2
+1354,10/01/2025,John Smith,john.smith@outlook.com,United Arab Emirates,CLOTHING,Sneakers,1,79.29,15,Cash on Delivery,7,4
+2481,03-29-2025,Ahmed Hassan,,United States,Sports,Tent,3,111.16,0,credit card,3,4
+1447,"Jul 30, 2026",Raj Khan,raj.khan@outlook.com,DE,Electonics,Headphones,1,61.22,0,Cash on Delivery,7,
+2249,"Nov 14, 2025",Karim Garcia,karim.garcia@gmail.com,egypt,Sports,Tent,1,114.46,20,Debit Card,7,4
+2205,03-08-2026,Sara Khan,sara.khan@outlook.com,Egypt,Clothing,T-Shirt,5,16.92,0,PayPal,6,3
+1513,01/05/2026,LIAM SMITH,liam.smith@yahoo.com,Great Britain,Electronics,Smartwatch,1,143.13,15,credit card,13,4
+2067,"Apr 07, 2025",Liam Singh,liam.singh@yahoo.com,india,Sports,Tent,3,118.68,,Paypal,2,4
+1973,03-30-2025,HANS BROWN,hans.brown@outlook.com,egypt,Clothing,Jeans,1,39.5,25,Credit Card,5,5
+2442,08-15-2025,Omar Patel,omar.patel@outlook.com,DE,clothing,Jacket,,86.87,0,credit card,-1,
+2199,02-04-2026,Emily Brown,emily.brown@gmail.com,Great Britain,Electronics,Tablet,1,291.73,5,Credit Card,8,3
+1155,30/03/2026,Noah Muller,noah.muller@outlook.com,US,SPORTS,Dumbbells,1,$49.74,,Credit Card,7,2
+1744,06-05-2026,Fatima Johnson,fatima.johnson@outlook.com,EG,Home,Coffee Maker,1,56.42,0,Cash on Delivery,7,5
+1915,02/07/2026,Ahmed Mohamed,ahmed.mohamed@yahoo.com,uae,Electronics,Webcam,4,49.73,25,PayPal,5,5
+2476,2026-08-11,Layla Rossi,layla.rossi@gmail.com,EG,SPORTS,Tent,3,144.87,15,Credit Card,2,
+2380,2025-11-28,Wei Ibrahim,wei.ibrahim@gmail.com,UAE,Home,Blender,5,65.63,0,Paypal,4,
+1179,12-09-2025,Noah Lopez,noah.lopez@yahoo.com,United Kingdom,Clothing,Jacket,3,,25,Debit Card,7,4
+1750,02/01/2026,Mona Patel,mona.patel@yahoo.com,india,Electonics,Smartwatch,1,149.58,0,cash on delivery,4,5
+1129,2026-01-05,Yusuf Ali,yusuf.ali@outlook.com,Egypt,Clothing,Jeans,6,49.74,25,Cash on Delivery,8,4
+1709,10/08/2026,yusuf lopez,yusuf.lopez@yahoo.com,Eygpt,Electronics,Smartwatch,1,186.14,10,credit card,8,
+2325,"Jan 06, 2026",mona singh,mona.singh@outlook.com,UK,Clothng,Jacket,4,96.0,25,Paypal,7,5
+1384,27/03/2025,Omar Garcia,omar.garcia@yahoo.com,DE,Clothing,Jacket,1,87.74,20,Paypal,3,5
+1785,2025-06-24,  Maria Brown ,maria.brown@gmail.com,US,home,Bedding Set,1,74.98,0,credit card,1,3
+1072,12/06/2026,Liam Ibrahim,liam.ibrahim@gmail.com,uk,sports,Football,1,26.0,15,cash on delivery,6,
+1052,27/06/2025,Omar Smith,omar.smith@outlook.com,india,Home,Bedding Set,1,72.83,25,cash on delivery,6,
+1883,04/12/2025,sara brown,,germany,Sports,Yoga Mat,1,24.18,20,credit card,2,5
+1643,2025-07-11,Karim Khan,,uae,SPORTS,Tent,2,131.3,0,Credit Card,8,4
+2392,14/07/2025,MARIA ROSSI,maria.rossi@gmail.com,india,Electronics,Webcam,2,44.62,15,PayPal,3,4
+1818,2025-04-08,  Raj Smith ,raj.smith@outlook.com,uae,Electronics,Smartwatch,3,182.74,25,PayPal,5,5
+1309,02-23-2025,FATIMA CHEN,fatima.chen@yahoo.com,uae,electronics,Webcam,3,45.16,0,credit card,3,5
+2223,2025-01-08,Omar Mohamed,omar.mohamed@outlook.com,United States,Sport,Tent,3,145.54,0,Debit Card,6,5
+1814,19/05/2026,Ahmed Lopez,ahmed.lopez@gmail.com,Egypt,Electronics,Headphones,500,64.17,10,PayPal,7,5
+2150,2025-09-26,Hans Singh,hans.singh@yahoo.com,germany,Home,Coffee Maker,1,57.08,0,Cash on Delivery,7,4
+1652,2025-08-26,Maria Smith,maria.smith@gmail.com,egypt,Electronics,Tablet,1,315.51,5,Paypal,6,4
+1355,2025-11-17,Omar Ali,,United Arab Emirates,sports,Yoga Mat,2,27.17,0,Paypal,4,4
+1889,07-07-2026,  Ahmed Muller ,ahmed.muller@outlook.com,India,Clothing,Sneakers,1,70.52,0,Credit Card,3,4
+2207,10-30-2025,Hans Lopez,hans.lopez@outlook.com,EG,Home,Blender,1,61.89,0,credit card,4,4
+2119,09-13-2025,Liam Garcia,liam.garcia@gmail.com,UAE,Electronics,Webcam,2,49.4,0,Credit Card,7,4
+2194,"Apr 18, 2026",Liam Garcia,liam.garcia@outlook.com,UK,Clothing,Jacket,5,80.91,0,PayPal,6,4
+2202,"Jan 01, 2026",Carlos Hassan,carlos.hassan@yahoo.com,United States,Home,Coffee Maker,1,79.24,0,Debit Card,7,1
+1704,19/07/2026,Wei Ali,wei.ali@outlook.com,United Kingdom,Clothing,Jeans,2,49.11,0,PayPal,4,5
+1392,"Aug 01, 2025",Layla Khan,layla.khan@yahoo.com,egypt,Sports,Tent,2,$144.71,25,Debit Card,7,
+1260,"Mar 11, 2025",Ahmed Smith,ahmed.smith@outlook.com,India,Electronics,Webcam,1,52.52,25,PayPal,4,
+1190,02-24-2026,Layla Ali,layla.aligmail.com,USA,Clothing,T-Shirt,1,18.79,20,cash on delivery,6,4
+2455,"May 09, 2026",Carlos Ali,carlos.ali@gmail.com,UAE,Home,Blender,4,55.3,0,Paypal,3,4
+1547,11/02/2026,JOHN BROWN,john.brown@outlook.com,india,Sports,Dumbbells,3,47.36,10,credit card,3,4
+2010,11-19-2025,Noah Singh,noah.singhoutlook.com,Egypt,Sports,Dumbbells,6,39.36,0,credit card,4,5
+2089,14/07/2026,Liam Muller,liam.muller@yahoo.com,Great Britain,home,Bedding Set,1,80.08,5,Paypal,3,5
+1817,08-11-2026,john hassan,john.hassan@yahoo.com,EG,Clothing,Jacket,1,109.73,20,Credit Card,1,4
+2152,24/05/2025,Fatima Muller,fatima.muller@gmail.com,usa,Home,Bedding Set,1,95.06,0,cash on delivery,3,5
+1074,16/06/2026,Raj Lopez,raj.lopez@yahoo.com,usa,home,Bedding Set,4,89.63,10,PayPal,5,3
+1765,2026-03-30,Aisha Brown,aisha.brown@yahoo.com,UK,Home,Coffee Maker,1,55.79,15,credit card,5,4
+2276,"Dec 11, 2025",Emily Khan,emily.khan@yahoo.com,United Kingdom,home,Coffee Maker,4,57.12,10,credit card,2,3
+1321,2025-07-23,  Fatima Garcia ,,EG,Electronics,Smartwatch,5,147.11,20,Paypal,2,2
+1746,02/04/2025,Aisha Ali,aisha.ali@outlook.com,india,Sports,Tent,2,121.49,25,Credit Card,3,3
+1018,03-28-2025,Priya Singh,priya.singh@yahoo.com,US,Clothing,Jeans,1,40.9,25,cash on delivery,5,5
+2020,11-14-2025,Sara Smith,sara.smith@outlook.com,egypt,Electronics,Tablet,3,273.09,5,Credit Card,3,5
+2316,"Mar 24, 2026",Sara Chen,,egypt,Electronics,Headphones,2,71.39,5,Debit Card,8,5
+2394,2025-09-14,Sophie Singh,sophie.singh@gmail.com,Egypt,Electonics,Webcam,4,40.57,10,cash on delivery,6,4
+1023,2025-07-24,  Karim Smith ,karim.smith@yahoo.com,usa,Home,Bedding Set,2,73.37,0,Debit Card,7,3
+1903,2025-05-25,John Johnson,john.johnson@gmail.com,Egypt,Sports,Dumbbells,3,37.65,,PayPal,3,3
+1062,12-06-2025,Layla Muller,layla.muller@yahoo.com,germany,Clothing,Sneakers,1,,10,Debit Card,7,5
+1245,"Oct 28, 2025",raj ibrahim,raj.ibrahim@yahoo.com,EG,Clothing,T-Shirt,4,15.46,15,cash on delivery,4,4
+1646,02/12/2025,Raj Muller,raj.muller@yahoo.com,Germany,Clothing,Sneakers,1,85.99,5,Paypal,3,4
+1226,"Feb 27, 2026",Maria Singh,maria.singh@outlook.com,UK,Home,Desk Lamp,2,24.39,25,cash on delivery,3,5
+2440,06-08-2025,omar smith,omar.smith@yahoo.com,Great Britain,Sports,Yoga Mat,2,19.42,15,credit card,7,5
+1274,"Jul 13, 2025",Emily Chen,emily.chen@gmail.com,india,Clothing,Jacket,2,102.9,0,Credit Card,1,3
+1763,"Jul 21, 2026",Karim Hassan,,germany,Electronics,Smartwatch,1,163.4,10,PayPal,6,3
+1681,"Jul 29, 2025",  Layla Johnson ,,United States,Electronics,Tablet,2,$313.12,20,PayPal,3,5
+1731,24/09/2025,Sara Muller,sara.muller@gmail.com,uae,Sport,Tent,6,103.34,10,cash on delivery,4,4
+1608,"Jan 07, 2025",Carlos Muller,carlos.muller@yahoo.com,US,Electronics,Webcam,5,50.78,25,credit card,5,3
+1789,2025-06-29,noah muller,,india,Clothing,Jacket,1,106.75,0,Debit Card,4,4
+2487,07-01-2025,  John Ibrahim ,john.ibrahim@outlook.com,United Arab Emirates,Electronics,Webcam,1,39.62,0,Cash on Delivery,6,
+2143,2025-04-16,omar khan,omar.khan@outlook.com,EG,Electronics,Smartwatch,1,182.81,10,Paypal,2,5
+1909,2026-07-16,Layla Lopez,layla.lopez@outlook.com,Egypt,Electronics,Smartwatch,2,168.6,0,Cash on Delivery,2,3
+1775,08/07/2026,noah ibrahim,noah.ibrahim@outlook.com,india,Home,Desk Lamp,4,28.35,25,Paypal,4,
+1458,"Aug 23, 2026",John Brown,john.brown@outlook.com,United Arab Emirates,Clothing,Jacket,2,107.34,10,PayPal,2,5
+1238,"Jan 30, 2025",PRIYA ALI,priya.ali@gmail.com,Great Britain,CLOTHING,Jacket,1,89.49,5,Cash on Delivery,2,5
+1383,"Dec 17, 2025",Carlos Patel,,usa,Clothing,Jeans,1,44.01,20,credit card,2,
+2454,02/03/2026,  Emily Smith ,emily.smith@yahoo.com,Great Britain,Sports,Yoga Mat,1,23.92,0,Debit Card,6,4
+1928,04-30-2026,Ahmed Ibrahim,ahmed.ibrahim@gmail.com,germany,Electronics,Headphones,5,61.37,15,Paypal,4,5
+1682,02/02/2025,AISHA GARCIA,aisha.garcia@outlook.com,DE,Sports,Yoga Mat,,25.5,10,cash on delivery,-1,4
+1066,2025-05-13,Omar Garcia,omar.garcia@outlook.com,DE,Electonics,Smartwatch,2,185.84,25,cash on delivery,4,4
+2064,01/02/2025,Wei Khan,,United Kingdom,Clothing,Jacket,,99.46,25,Debit Card,1,3
+1492,12-30-2025,AISHA ROSSI,aisha.rossi@outlook.com,Eygpt,Sports,Yoga Mat,,27.07,15,Debit Card,1,5
+1139,07-05-2025,layla khan,layla.khan@yahoo.com,US,Electronics,Smartwatch,3,148.82,10,Cash on Delivery,4,
+2135,03-26-2025,John Khan,john.khan@yahoo.com,uk,Home,Blender,1,47.08,10,credit card,6,3
+1749,06/03/2026,Fatima Ibrahim,fatima.ibrahim@outlook.com,UK,Electronics,Webcam,1,42.65,5,Paypal,4,1
+1025,"Jul 06, 2026",Sophie Chen,sophie.chen@outlook.com,EG,Sports,Dumbbells,2,46.01,20,Debit Card,3,4
+2127,"Jun 14, 2025",Hans Smith,hans.smith@gmail.com,Germany,ELECTRONICS,Headphones,5,67.16,10,credit card,4,4
+1956,23/06/2025,John Ali,john.ali@gmail.com,United Kingdom,Home,Desk Lamp,3,28.4,0,credit card,4,4
+1151,"May 07, 2025",Sophie Singh,sophie.singh@outlook.com,IN,Electronics,Webcam,2,53.35,0,Paypal,6,3
+1890,"Jun 05, 2025",Liam Smith,liam.smith@yahoo.com,Great Britain,clothing,Jeans,1,51.25,20,Cash on Delivery,2,2
+2026,"Mar 15, 2025",YUSUF MULLER,yusuf.muller@yahoo.com,United Kingdom,Home,Blender,,49.23,20,Debit Card,3,5
+1342,2026-05-19,  Liam Rossi ,liam.rossi@outlook.com,United Arab Emirates,Sports,Tent,3,133.39,20,cash on delivery,7,3
+1459,"Aug 01, 2026",MONA IBRAHIM,mona.ibrahim@outlook.com,egypt,sports,Tent,2,118.07,0,Cash on Delivery,3,4
+1686,08-18-2026,Emily Hassan,emily.hassan@yahoo.com,Great Britain,Sports,Tent,1,121.7,20,cash on delivery,3,1
+1454,"Feb 01, 2025",Karim Singh,karim.singh@gmail.com,India,Electonics,Tablet,4,275.69,0,PayPal,6,3
+2333,08/08/2025,Mona Johnson,mona.johnson@yahoo.com,IN,Electronics,Headphones,3,53.14,0,credit card,8,3
+2158,2026-04-05,raj garcia,raj.garcia@yahoo.com,DE,Clothng,Sneakers,2,76.67,,Credit Card,5,4
+1844,"Oct 03, 2025",Omar Hassan,omar.hassan@gmail.com,egypt,Electronics,Webcam,2,54.88,0,credit card,9,5
+1234,16/02/2025,john hassan,john.hassan@gmail.com,Eygpt,Clothing,T-Shirt,1,,25,Debit Card,5,4
+2285,12/08/2025,WEI ROSSI,wei.rossigmail.com,usa,Home ,Blender,2,65.88,20,Paypal,3,5
+1322,02/05/2026,Karim Mohamed,karim.mohamed@outlook.com,germany,CLOTHING,T-Shirt,2,22.44,20,PayPal,5,
+1569,04/09/2025,Maria Mohamed,maria.mohamed@yahoo.com,United States,Electonics,Tablet,1,369.58,20,credit card,3,4
+1367,10-29-2025,Sara Singh,sara.singh@yahoo.com,US,Electronics,Headphones,3,68.34,10,credit card,9,4
+2458,26/01/2026,Liam Smith,liam.smith@gmail.com,Egypt,Clothing,T-Shirt,4,22.25,0,credit card,6,4
+1480,04/04/2025,Omar Ibrahim,omar.ibrahim@outlook.com,usa,Sports,Yoga Mat,3,23.43,15,Cash on Delivery,7,2
+1665,08-06-2026,John Muller,john.muller@yahoo.com,usa,Electronics,Smartwatch,2,144.03,15,credit card,5,4
+1009,2026-03-30,Sara Singh,sara.singh@gmail.com,United States,Sports,Tent,4,125.11,0,Cash on Delivery,2,1
+1587,2025-03-23,mona ibrahim,mona.ibrahim@gmail.com,UAE,Home,Bedding Set,2,90.01,25,credit card,4,2
+1662,19/02/2025,  John Ali ,john.ali@gmail.com,germany,sports,Dumbbells,2,3486.0,0,Debit Card,2,
+1832,18/07/2025,Carlos Ibrahim,carlos.ibrahim@gmail.com,DE,Electronics,Webcam,,49.09,15,Paypal,8,3
+1892,18/12/2025,fatima johnson,fatima.johnson@gmail.com,EG,Sports,Dumbbells,1,36.35,25,Paypal,6,4
+2423,"Dec 27, 2025",Mona Chen,mona.chen@outlook.com,UAE,CLOTHING,Jacket,2,112.27,0,cash on delivery,3,3
+2374,2025-12-19,sara hassan,sara.hassan@gmail.com,EG,Clothing,Jacket,3,116.99,20,Credit Card,11,4
+1885,06-17-2025,Maria Ali,maria.ali@yahoo.com,Germany,Electronics,Headphones,2,62.91,0,Debit Card,2,5
+1114,01-31-2025,Yusuf Garcia,yusuf.garcia@yahoo.com,Eygpt,Sports,Football,4,2180.0,0,Cash on Delivery,4,3
+1317,2025-09-29,NOAH IBRAHIM,noah.ibrahim@outlook.com,United Kingdom,Electonics,Headphones,1,52.71,5,Paypal,3,5
+1277,2025-06-02,MARIA SMITH,maria.smith@yahoo.com,Eygpt,Electonics,Webcam,3,44.67,25,Debit Card,4,2
+1192,04-19-2025,Sophie Patel,sophie.patel@gmail.com,DE,Home,Blender,2,58.5,15,Cash on Delivery,9,4
+1464,2026-06-14,SOPHIE MULLER,sophie.muller@outlook.com,Germany,CLOTHING,Jacket,2,85.64,25,Debit Card,1,5
+1966,13/02/2026,Karim Rossi,karim.rossi@yahoo.com,Germany,Home,Desk Lamp,-3,29.75,5,Paypal,7,
+2278,2025-06-10,Wei Mohamed,wei.mohamedgmail.com,Germany,Sports,Football,3,29.51,0,Cash on Delivery,3,4
+1061,12-27-2025,Emily Rossi,emily.rossi@yahoo.com,United States,Electonics,Webcam,1,38.92,5,Credit Card,9,
+1528,2025-01-22,Sara Lopez,sara.lopez@yahoo.com,UAE,Clothing,Jacket,1,112.7,15,Debit Card,5,5
+1487,2025-09-19,John Ali,john.ali@yahoo.com,Egypt,home,Desk Lamp,6,30.14,15,cash on delivery,7,4
+1133,06-26-2025,Fatima Smith,,United Kingdom,electronics,Webcam,4,54.83,0,cash on delivery,3,5
+1805,"Jan 29, 2025",John Patel,john.patel@yahoo.com,United States,Clothing,Jacket,2,$83.72,10,Credit Card,7,3
+1379,02-08-2025,Emily Smith,emily.smith@gmail.com,UAE,CLOTHING,Jeans,1,52.09,15,Debit Card,4,3
+2359,05-10-2025,Aisha Rossi,aisha.rossi@yahoo.com,india,sports,Yoga Mat,1,$19.71,0,Cash on Delivery,4,4
+1068,2026-08-01,AHMED ALI,ahmed.ali@outlook.com,usa,Electronics,Webcam,2,54.25,10,PayPal,4,5
+1719,2025-02-02,Yusuf Rossi,yusuf.rossi@yahoo.com,IN,Sports,Football,1,23.68,0,cash on delivery,2,4
+1656,"Jul 06, 2025",Layla Singh,layla.singh@gmail.com,DE,Clothing,Jeans,5,55.47,15,cash on delivery,3,3
+1221,2026-01-03,AISHA ROSSI,aisha.rossi@yahoo.com,Great Britain,Sports,Tent,1,122.89,0,Credit Card,4,3
+1801,"Oct 12, 2025",Wei Rossi,wei.rossi@yahoo.com,Great Britain,clothing,Sneakers,1,62.95,5,cash on delivery,1,5
+1044,29/05/2025,Raj Garcia,,EG,Clothing,Jacket,1,81.35,0,cash on delivery,7,4
+2271,01/05/2025,  Emily Smith ,emily.smith@outlook.com,Germany,Home,Coffee Maker,1,60.63,10,Cash on Delivery,7,5
+1893,21/05/2025,Omar Khan,,IN,HOME,Blender,2,59.43,25,credit card,7,5
+1419,2025-05-22,Sophie Chen,sophie.chen@gmail.com,india,Electronics,Headphones,1,62.97,15,credit card,1,5
+1092,2025-10-15,Emily Ibrahim,emily.ibrahim@gmail.com,United Arab Emirates,Electronics,Tablet,1,292.79,20,credit card,6,4
+2339,"Nov 11, 2025",Karim Brown,karim.brown@outlook.com,UK,Clothing,Sneakers,3,64.73,0,PayPal,3,4
+2414,2025-09-04,  Noah Smith ,noah.smith@gmail.com,uae,Clothing,T-Shirt,1,17.4,0,Credit Card,2,4
+2050,"Sep 08, 2025",Sophie Brown,sophie.brown@gmail.com,IN,sports,Tent,2,114.72,15,cash on delivery,5,5
+1958,06-01-2026,John Rossi,john.rossi@yahoo.com,usa,SPORTS,Dumbbells,,$46.17,15,Credit Card,1,
+1787,2025-12-11,Priya Rossi,priya.rossi@yahoo.com,germany,Home,Bedding Set,3,83.09,5,PayPal,4,3
+1580,01/10/2025,John Muller,john.muller@gmail.com,USA,Electonics,Tablet,1,273.55,,PayPal,5,4
+1111,"Sep 03, 2025",  Fatima Ali ,fatima.ali@outlook.com,EG,Home,Blender,4,55.26,20,cash on delivery,4,
+1858,2026-03-31,John Chen,john.chen@yahoo.com,EG,Sports,Dumbbells,2,36.96,10,credit card,6,1
+1688,14/06/2025,layla smith,layla.smith@gmail.com,germany,Sports,Football,3,25.26,0,Debit Card,4,2
+1259,2026-02-18,Maria Rossi,maria.rossi@yahoo.com,IN,home,Coffee Maker,3,64.51,20,cash on delivery,-1,4
+1989,"Jul 03, 2026",John Ibrahim,john.ibrahim@gmail.com,United States,Sports,Tent,5,124.52,0,Credit Card,-1,5
+1559,"Jun 14, 2026",Emily Ibrahim,emily.ibrahimgmail.com,Germany,Clothing,T-Shirt,2,16.73,0,Paypal,4,5
+1863,"Dec 20, 2025",liam muller,liam.muller@yahoo.com,egypt,Home,Bedding Set,1,92.73,5,Credit Card,4,5
+1633,2025-12-09,Sara Ali,sara.ali@gmail.com,UK,Home,Desk Lamp,3,28.88,5,Debit Card,9,5
+2046,"Feb 23, 2026",Mona Muller,,uae,Home ,Blender,2,64.25,25,cash on delivery,8,
+1653,18/05/2026,Hans Rossi,hans.rossi@gmail.com,DE,home,Coffee Maker,1,59.14,15,cash on delivery,8,
+1137,"Jun 18, 2026",MONA ALI,mona.ali@outlook.com,IN,Home ,Bedding Set,2,89.9,15,cash on delivery,13,4
+2177,17/06/2026,Maria Chen,maria.chen@outlook.com,usa,Electronics,Smartwatch,,184.32,0,Cash on Delivery,5,4
+1476,10/05/2026,Wei Ali,wei.ali@outlook.com,Germany,Home,Bedding Set,2,77.45,25,Paypal,6,4
+2312,02-18-2025,  John Johnson ,,uae,Electronics,Webcam,1,39.03,0,Credit Card,5,4
+1812,10/05/2025,Sophie Chen,sophie.chen@gmail.com,germany,electronics,Smartwatch,3,$153.80,0,cash on delivery,12,2
+1148,2025-06-02,Ahmed Singh,ahmed.singh@outlook.com,USA,Sports,Football,6,23.66,0,Cash on Delivery,4,4
+1505,"Feb 13, 2026",Ahmed Johnson,ahmed.johnson@gmail.com,Great Britain,Electronics,Webcam,1,53.54,15,cash on delivery,4,5
+1639,13/12/2025,Mona Muller,mona.mulleroutlook.com,IN,sports,Tent,6,134.68,25,Cash on Delivery,-1,2
+1713,25/02/2025,EMILY SINGH,emily.singh@outlook.com,uk,Electronics,Smartwatch,4,187.39,0,Credit Card,3,
+1295,"May 26, 2026",Sophie Patel,sophie.patel@yahoo.com,United States,Clothing,Sneakers,1,$79.41,0,PayPal,6,4
+1071,07-21-2026,Omar Chen,omar.chen@outlook.com,uae,Electronics,Smartwatch,1,186.0,15,credit card,5,
+1898,2026-02-23,yusuf rossi,yusuf.rossi@outlook.com,Great Britain,Clothing,Sneakers,2,,,Paypal,3,5
+1344,05-31-2025,John Patel,john.pateloutlook.com,IN,ELECTRONICS,Tablet,3,399.6,25,credit card,6,3
+1278,23/08/2026,Mona Hassan,mona.hassan@outlook.com,usa,ELECTRONICS,Tablet,3,275.32,0,Debit Card,4,4
+1815,"May 02, 2025",Ahmed Hassan,ahmed.hassan@gmail.com,UAE,clothing,Jeans,1,50.59,25,PayPal,7,4
+2488,"Mar 21, 2026",Layla Garcia,layla.garcia@gmail.com,Eygpt,Electronics,Tablet,3,330.25,15,cash on delivery,3,5
+1834,06-10-2025,Carlos Patel,carlos.patel@gmail.com,India,HOME,Bedding Set,1,84.11,0,Cash on Delivery,3,2
+1998,2026-03-11,Maria Muller,maria.muller@gmail.com,India,Clothing,Jeans,2,50.39,0,Paypal,-1,5
+1207,03/06/2025,John Smith,john.smith@gmail.com,germany,Clothing,T-Shirt,6,21.77,0,Cash on Delivery,5,3
+2289,23/04/2025,Carlos Khan,carlos.khan@yahoo.com,UK,Clothing,Jeans,5,47.22,25,Credit Card,1,
+2122,01-10-2026,Liam Brown,liam.brown@gmail.com,UK,Home ,Blender,2,,10,Credit Card,11,4
+2049,"Feb 17, 2026",maria johnson,maria.johnson@gmail.com,US,Sport,Tent,3,106.26,0,Cash on Delivery,4,3
+1432,04-12-2026,  Layla Patel ,layla.patel@outlook.com,EG,Electronics,Tablet,2,355.63,25,cash on delivery,7,3
+1603,2026-02-28,Aisha Smith,,India,Sports,Football,1,24.28,,credit card,6,3
+2409,"Feb 17, 2026",KARIM HASSAN,karim.hassan@yahoo.com,germany,Sports,Tent,3,$131.16,5,Paypal,4,5
+1049,2025-03-28,John Smith,john.smith@gmail.com,United Arab Emirates,Sports,Tent,1,121.88,0,credit card,3,2
+2245,2026-02-10,Sophie Johnson,sophie.johnson@outlook.com,DE,CLOTHING,Sneakers,2,73.89,10,cash on delivery,2,5
+2167,30/04/2025,Carlos Chen,,India,Home,Coffee Maker,3,66.5,0,Credit Card,6,4
+1323,"Nov 01, 2025",Karim Rossi,karim.rossi@gmail.com,IN,sports,Tent,3,120.46,0,credit card,4,5
+1940,2025-02-04,EMILY JOHNSON,emily.johnson@outlook.com,uae,home,Desk Lamp,5,,0,Debit Card,2,
+1366,2025-10-02,EMILY JOHNSON,emily.johnson@gmail.com,United Kingdom,Home,Desk Lamp,1,31.0,5,Debit Card,5,1
+1606,2025-11-29,Liam Lopez,liam.lopez@gmail.com,DE,Electronics,Headphones,4,53.48,5,credit card,4,1
+1757,05-25-2025,Fatima Muller,fatima.muller@gmail.com,Eygpt,Sports,Football,1,$21.89,0,PayPal,3,5
+1019,"Apr 20, 2025",Maria Smith,,USA,Sports,Dumbbells,3,46.82,15,PayPal,11,5
+1668,"Sep 15, 2025",Layla Smith,,Egypt,Electonics,Headphones,1,51.93,20,Paypal,5,2
+1437,10/02/2025,Ahmed Khan,ahmed.khan@gmail.com,india,SPORTS,Dumbbells,1,47.3,0,cash on delivery,6,5
+2468,20/05/2025,Yusuf Rossi,yusuf.rossi@gmail.com,India,Electronics,Tablet,1,338.01,0,Credit Card,7,
+1900,2026-04-24,Liam Patel,,uae,Sports,Tent,5,148.29,20,Cash on Delivery,5,4
+1211,2026-02-28,Liam Lopez,liam.lopez@outlook.com,United Arab Emirates,HOME,Desk Lamp,2,27.25,15,Cash on Delivery,7,2
+1960,2025-04-24,Noah Rossi,noah.rossi@gmail.com,United States,Clothing,Jeans,2,43.36,25,Cash on Delivery,3,
+2411,2026-04-30,wei khan,wei.khan@outlook.com,Great Britain,Sport,Tent,,,10,Cash on Delivery,5,5
+2179,"Jun 11, 2025",karim smith,karim.smith@yahoo.com,United States,Sports,Yoga Mat,4,26.32,0,Debit Card,9,
+1918,"Mar 27, 2026",Hans Garcia,hans.garcia@yahoo.com,EG,ELECTRONICS,Webcam,6,51.53,0,Credit Card,3,4
+1319,17/11/2025,Yusuf Muller,yusuf.muller@yahoo.com,India,Home,Blender,1,59.46,0,Debit Card,4,5
+1227,"Apr 05, 2026",Liam Brown,liam.brown@gmail.com,Great Britain,Home,Bedding Set,4,76.65,10,Debit Card,6,4
+1897,2026-07-25,Raj Ali,raj.ali@outlook.com,India,Home,Bedding Set,1,92.39,20,cash on delivery,2,
+1002,09/06/2025,LIAM ALI,liam.ali@gmail.com,UK,Sports,Yoga Mat,1,27.26,10,Credit Card,8,4
+2499,"Jun 03, 2026",SOPHIE MULLER,sophie.muller@outlook.com,India,SPORTS,Football,1,26.31,20,credit card,3,5
+1303,12-17-2025,  Sophie Garcia ,sophie.garcia@yahoo.com,india,Electronics,Smartwatch,1,166.29,25,Debit Card,1,1
+1722,2026-01-10,Yusuf Ali,yusuf.ali@outlook.com,UK,Home ,Coffee Maker,2,73.2,0,Credit Card,4,4
+1953,10/02/2025,aisha smith,aisha.smith@gmail.com,uk,Home,Blender,1,68.67,5,Credit Card,2,2
+2013,"Mar 22, 2025",Aisha Lopez,aisha.lopez@yahoo.com,DE,ELECTRONICS,Webcam,1,40.69,0,Paypal,4,3
+1813,26/06/2026,Fatima Mohamed,fatima.mohamed@outlook.com,United Kingdom,HOME,Bedding Set,1,84.32,0,credit card,4,2
+2397,06-09-2025,carlos patel,carlos.patel@gmail.com,EG,Electronics,Smartwatch,2,130.72,15,PayPal,11,
+1838,"Aug 24, 2025",SARA JOHNSON,sara.johnson@yahoo.com,egypt,Sports,Football,4,29.46,15,Cash on Delivery,6,5
+1204,"Mar 26, 2026",Liam Rossi,liam.rossi@gmail.com,IN,sports,Football,,25.19,0,Debit Card,5,4
+1412,2026-08-22,carlos brown,carlos.brown@outlook.com,uae,Clothing,Jacket,3,104.62,0,Debit Card,7,4
+1248,11/08/2026,Mona Patel,mona.patel@yahoo.com,Germany,Clothing,T-Shirt,2,$17.52,5,Cash on Delivery,-1,2
+1602,01-13-2026,Yusuf Chen,yusuf.chen@outlook.com,UAE,Clothing,Sneakers,4,69.39,5,credit card,4,5
+1096,"Dec 04, 2025",Liam Chen,liam.chen@outlook.com,United Kingdom,Sports,Football,1,23.03,15,Debit Card,3,5
+1121,13/03/2026,Noah Johnson,noah.johnson@yahoo.com,egypt,Home,Coffee Maker,2,65.96,0,Paypal,-1,4
+1773,2025-08-29,Noah Brown,noah.brown@yahoo.com,uae,Electronics,Headphones,2,61.83,20,Cash on Delivery,2,4
+1718,12/08/2025,NOAH ROSSI,noah.rossi@yahoo.com,United Kingdom,Sports,Dumbbells,2,38.57,10,Paypal,3,2
+1324,"May 21, 2026",Raj Ali,raj.ali@gmail.com,Great Britain,sports,Dumbbells,2,38.04,,credit card,1,4
+1126,2026-08-05,Emily Mohamed,emily.mohamed@outlook.com,Germany,Home,Desk Lamp,6,26.47,0,cash on delivery,6,
+1527,"Jan 29, 2026",EMILY KHAN,emily.khan@gmail.com,United Kingdom,sports,Dumbbells,1,36.41,5,Credit Card,8,3
+1042,2025-04-29,Maria Ibrahim,maria.ibrahim@yahoo.com,uae,Sports,Dumbbells,3,48.17,25,Paypal,5,5
+2435,04-09-2026,Emily Hassan,emily.hassan@outlook.com,United Kingdom,Home,Coffee Maker,2,55.61,25,Debit Card,2,5
+1460,09-07-2025,Noah Mohamed,,USA,Sports,Tent,5,139.16,20,Paypal,5,3
+1593,"Sep 21, 2025",Emily Ibrahim,emily.ibrahim@outlook.com,uk,Electonics,Headphones,4,74.59,0,Debit Card,11,2
+1974,07-07-2026,MONA SMITH,mona.smith@gmail.com,United Arab Emirates,Home,Coffee Maker,,60.99,0,credit card,3,
+1219,2025-06-27,Mona Rossi,mona.rossi@outlook.com,Eygpt,clothing,Jacket,1,117.07,0,cash on delivery,6,4
+2301,12-14-2025,Noah Lopez,noah.lopez@yahoo.com,uk,Sports,Dumbbells,2,49.33,5,cash on delivery,3,5
+1005,04-25-2026,Raj Rossi,raj.rossi@outlook.com,india,Home,Desk Lamp,1,27.09,0,credit card,11,5
+1822,"Mar 27, 2026",Maria Rossi,,India,Home,Blender,2,46.9,5,PayPal,12,4
+2497,"Nov 08, 2025",Liam Garcia,liam.garcia@gmail.com,Germany,HOME,Desk Lamp,2,30.25,0,Paypal,5,4
+1664,09/02/2026,LIAM ROSSI,liam.rossi@outlook.com,india,Sports,Dumbbells,4,34.27,5,Paypal,6,4
+2144,02-21-2026,  Noah Smith ,noah.smith@gmail.com,United States,home,Blender,4,66.7,0,Cash on Delivery,3,5
+1247,08/07/2025,RAJ PATEL,raj.patel@yahoo.com,DE,Clothng,Jacket,1,85.37,25,cash on delivery,7,5
+1942,2025-03-19,Carlos Garcia,carlos.garcia@gmail.com,United States,Home,Blender,5,58.12,0,PayPal,7,3
+2015,03-02-2025,Liam Hassan,liam.hassan@outlook.com,United States,SPORTS,Tent,4,112.92,0,Paypal,11,3
+2420,2025-03-18,Liam Hassan,liam.hassanyahoo.com,United Kingdom,Home,Coffee Maker,2,79.41,5,PayPal,-1,4
+1881,2025-06-26,Priya Rossi,priya.rossi@outlook.com,United States,ELECTRONICS,Smartwatch,2,186.96,0,cash on delivery,1,2
+1113,01/03/2025,Omar Ibrahim,,uae,Clothng,T-Shirt,1,15.39,0,cash on delivery,2,5
+2209,01-30-2026,SOPHIE JOHNSON,sophie.johnson@outlook.com,egypt,Home,Blender,,50.54,0,PayPal,7,3
+2463,08-05-2026,Wei Patel,wei.patel@outlook.com,US,Home ,Bedding Set,4,74.07,10,PayPal,7,4
+2327,"Jan 31, 2026",Layla Smith,layla.smith@gmail.com,Eygpt,Home,Coffee Maker,1,,20,cash on delivery,7,2
+1727,07-09-2026,Omar Mohamed,omar.mohamed@gmail.com,USA,sports,Tent,1,102.67,20,credit card,5,4
+1293,2026-03-09,Sara Rossi,sara.rossi@outlook.com,UAE,Sports,Football,1,26.97,15,cash on delivery,13,5
+2426,"May 30, 2026",Emily Khan,emily.khan@outlook.com,US,Sports,Yoga Mat,5,20.14,0,PayPal,9,4
+2203,"Apr 06, 2026",sara garcia,sara.garcia@yahoo.com,EG,Sports,Football,2,25.25,5,Paypal,5,5
+1385,"Aug 08, 2026",Ahmed Brown,ahmed.brown@outlook.com,IN,CLOTHING,Jacket,4,105.98,15,cash on delivery,1,5
+1661,2025-04-06,John Singh,john.singh@outlook.com,UAE,Electronics,Tablet,1,297.45,5,Cash on Delivery,2,5
+2436,"Oct 07, 2025",Liam Singh,liam.singh@yahoo.com,DE,Clothing,Jeans,1,38.77,25,PayPal,5,5
+1123,27/02/2025,Mona Rossi,mona.rossi@yahoo.com,United States,Clothing,Jacket,3,111.39,0,Credit Card,6,4
+1138,02-18-2026,JOHN PATEL,john.patel@yahoo.com,germany,Sports,Yoga Mat,6,23.83,5,Debit Card,3,5
+1992,01-24-2026,Carlos Muller,carlos.muller@gmail.com,Egypt,HOME,Blender,3,68.4,25,PayPal,1,5
+2366,"Jan 29, 2025",Liam Hassan,liam.hassan@outlook.com,uae,Sports,Dumbbells,3,39.77,10,Debit Card,10,4
+1499,2026-07-31,Raj Lopez,raj.lopez@outlook.com,United Kingdom,Electronics,Smartwatch,4,165.59,5,Debit Card,8,5
+2367,2025-09-09,Aisha Chen,,IN,Clothing,Sneakers,2,67.83,25,cash on delivery,4,4
+2439,24/12/2025,Liam Chen,liam.chen@yahoo.com,usa,sports,Football,2,21.63,20,Paypal,10,5
+2148,12/02/2026,noah lopez,,usa,Electronics,Headphones,1,,0,cash on delivery,6,5
+1946,"Jul 27, 2025",Hans Ibrahim,hans.ibrahim@yahoo.com,usa,Sports,Dumbbells,2,45.92,5,Paypal,3,3
+2042,01-23-2025,Emily Muller,emily.muller@outlook.com,india,Home,Coffee Maker,4,77.18,5,PayPal,5,5
+1751,"Dec 10, 2025",Noah Ibrahim,noah.ibrahim@outlook.com,uk,Home,Blender,1,53.51,0,Debit Card,7,4
+1913,04-03-2026,Priya Muller,priya.muller@outlook.com,EG,Electonics,Webcam,1,45.14,0,credit card,2,5
+1565,28/07/2026,HANS LOPEZ,hans.lopez@yahoo.com,IN,Electronics,Tablet,5,352.53,10,PayPal,5,3
+1659,26/07/2026,JOHN SMITH,john.smith@outlook.com,Great Britain,Electronics,Smartwatch,4,137.9,10,Paypal,7,4
+2293,19/06/2025,Noah Rossi,,USA,SPORTS,Yoga Mat,1,25.77,0,PayPal,7,5
+1836,05-06-2025,Hans Johnson,hans.johnson@yahoo.com,egypt,electronics,Webcam,1,54.59,0,cash on delivery,2,4
+1892,18/12/2025,fatima johnson,fatima.johnson@gmail.com,EG,Sports,Dumbbells,1,36.35,25,Paypal,6,4
+1400,05-17-2026,Liam Muller,liam.muller@gmail.com,UAE,Home ,Blender,3,61.26,5,cash on delivery,6,2
+2413,2025-01-29,Fatima Mohamed,fatima.mohamed@yahoo.com,United States,Sports,Tent,3,130.92,0,credit card,2,5
+1984,2025-07-15,Wei Brown,wei.brown@yahoo.com,India,Clothing,T-Shirt,1,19.8,20,Cash on Delivery,5,4
+2222,12-26-2025,Emily Patel,emily.patel@gmail.com,usa,Sports,Yoga Mat,4,27.4,5,credit card,3,5
+2315,"Jul 26, 2025",Omar Ibrahim,,US,Sports,Football,1,24.57,25,PayPal,11,5
+1236,"Oct 18, 2025",hans patel,hans.patel@gmail.com,Germany,Clothing,T-Shirt,,19.59,0,PayPal,5,5
+1768,2026-01-22,  Liam Singh ,liam.singhoutlook.com,UK,CLOTHING,Jeans,1,51.28,0,credit card,1,4
+1075,05-07-2026,Raj Ibrahim,raj.ibrahim@outlook.com,uae,SPORTS,Tent,5,141.28,0,Paypal,3,3
+2228,23/10/2025,Maria Lopez,maria.lopez@gmail.com,India,Clothing,Sneakers,2,64.23,25,Paypal,6,
+2180,"Jul 03, 2026",Emily Ibrahim,emily.ibrahim@gmail.com,USA,Electronics,Smartwatch,2,152.78,0,cash on delivery,-1,3
+1995,07-06-2026,Wei Rossi,wei.rossi@gmail.com,US,Electronics,Headphones,3,$70.46,0,credit card,1,4
+2457,"May 18, 2026",Noah Chen,noah.chen@yahoo.com,UK,electronics,Tablet,,384.62,0,PayPal,3,5
+2206,2026-07-16,Sara Brown,sara.brown@gmail.com,germany,CLOTHING,Jacket,1,96.09,25,Paypal,4,4
+1530,08-04-2026,Liam Ali,liam.ali@gmail.com,United Arab Emirates,Clothing,T-Shirt,3,22.45,,credit card,12,4
+1548,2025-04-26,fatima muller,fatima.muller@gmail.com,United Arab Emirates,clothing,Jacket,1,94.47,5,Paypal,5,5
+1423,16/01/2025,SARA ALI,,United Kingdom,Home,Blender,2,60.08,0,PayPal,6,2
+1929,"May 31, 2025",Maria Ali,maria.ali@outlook.com,egypt,electronics,Tablet,5,343.58,10,Debit Card,6,5
+1316,08-12-2025,Yusuf Ibrahim,yusuf.ibrahim@gmail.com,India,Clothing,T-Shirt,2,17.42,5,credit card,5,4
+1626,"Apr 22, 2025",Hans Chen,hans.chen@outlook.com,india,Home,Desk Lamp,1,25.1,0,credit card,7,5
+1677,2026-02-17,omar ibrahim,omar.ibrahim@yahoo.com,usa,Clothing,Sneakers,1,$79.83,25,Credit Card,6,2
+2356,15/07/2025,Mona Smith,mona.smith@outlook.com,Germany,Home,Coffee Maker,1,,0,PayPal,7,5
+2031,2026-03-01,Yusuf Mohamed,yusuf.mohamed@yahoo.com,India,Electronics,Smartwatch,,159.03,0,Cash on Delivery,-1,5
+2151,06/03/2025,ahmed smith,ahmed.smith@yahoo.com,DE,Clothing,Sneakers,1,73.69,0,PayPal,4,4
+1686,08-18-2026,Emily Hassan,emily.hassan@yahoo.com,Great Britain,Sports,Tent,1,121.7,20,cash on delivery,3,1
+1362,04-23-2025,Noah Garcia,noah.garcia@outlook.com,egypt,Electronics,Headphones,3,52.25,5,cash on delivery,3,3
+1331,2025-01-07,Hans Ali,hans.ali@gmail.com,United States,Electronics,Smartwatch,4,163.06,5,Paypal,3,2
+1658,"Sep 17, 2025",Karim Patel,karim.patel@gmail.com,india,Electronics,Smartwatch,2,161.76,0,Debit Card,2,3
+2074,02/05/2026,Emily Ibrahim,emily.ibrahim@gmail.com,UAE,Home,Blender,2,57.3,0,credit card,5,4
+1842,04/05/2026,Fatima Patel,fatima.patel@yahoo.com,UAE,Clothing,Jeans,1,46.93,0,Debit Card,8,5
+2197,06-15-2025,Aisha Khan,aisha.khan@yahoo.com,egypt,Electronics,Smartwatch,,160.12,0,Debit Card,5,4
+1326,05/02/2025,SOPHIE PATEL,sophie.patel@outlook.com,uae,Electonics,Webcam,2,50.68,,Paypal,-1,
+1996,"May 27, 2025",Layla Chen,layla.chen@gmail.com,uae,Clothng,Jeans,2,44.01,,Debit Card,4,
+2244,"Jan 25, 2026",Maria Singh,maria.singh@gmail.com,Germany,Clothing,Jeans,1,55.3,,Cash on Delivery,-1,3
+1911,07-04-2026,Fatima Hassan,fatima.hassan@yahoo.com,india,Sports,Dumbbells,2,48.14,0,Cash on Delivery,8,5
+1083,2025-01-04,Aisha Khan,aisha.khan@outlook.com,United States,Sports,Football,1,22.8,0,cash on delivery,1,
+1640,08/07/2026,Omar Singh,omar.singh@gmail.com,UAE,Electronics,Webcam,3,50.47,0,Debit Card,7,4
+1866,01-12-2026,Omar Brown,omar.brown@outlook.com,egypt,Sports,Tent,1,146.38,0,Cash on Delivery,1,4
+2489,2025-07-04,Noah Muller,noah.muller@gmail.com,United Arab Emirates,CLOTHING,T-Shirt,4,21.38,0,credit card,2,5
+1105,11-28-2025,  Aisha Mohamed ,aisha.mohamed@outlook.com,egypt,Sports,Yoga Mat,4,27.43,0,Cash on Delivery,6,3
+1252,"Jan 06, 2026",Mona Chen,mona.chen@outlook.com,EG,Electronics,Tablet,1,292.84,15,Credit Card,4,5
+1489,14/03/2026,  Wei Rossi ,wei.rossi@outlook.com,uae,Clothing,Jacket,3,114.69,0,cash on delivery,3,
+1306,08/10/2025,Ahmed Patel,ahmed.patel@outlook.com,Germany,Sports,Yoga Mat,1,26.21,20,Credit Card,3,5
+1093,03-19-2025,Karim Muller,karim.muller@outlook.com,EG,sports,Tent,2,112.95,20,Paypal,4,5
+1841,2026-03-05,Liam Mohamed,liam.mohamed@yahoo.com,United Kingdom,Home,Coffee Maker,3,66.96,25,credit card,4,
